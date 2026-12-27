@@ -54,7 +54,7 @@ All computed, design v3.2.
 
 `python making/readme.py` writes this block and the list of weak spots below from the result files.
 
-**The nearest rivals** ([`validation/benchmarks.md`](validation/benchmarks.md)). NSK publishes 110 N·m from at most 1.0 kg in 80 x 79 mm. A builder claims about 131 N·m per kilogram for a self-made knee of 80 x 67 mm. Both speak of machines that exist. Ours is a calculation. The average real actuator at this torque gives about 80, by a survey of 103 ([arXiv 2609.38405](https://arxiv.org/abs/2609.38405)). That we claim nearly twice the average is a fair reason to doubt us until one is built.
+**The nearest rivals** ([`validation/benchmarks.md`](validation/benchmarks.md)). NSK publishes 110 N·m from at most 1.0 kg in 80 x 79 mm. A [design published on 22 December 2026](https://grantgao.net/g1-actuator/) has the same 140 N·m in 80 x 67 mm; [an article](https://agientry.com/en/articles/grant-gao-autonomous-knee-actuator) gives it 131 N·m per kilogram. Its author writes that the sums have not been tried on hardware yet. So only NSK's exists. Ours is a calculation. The average real actuator at this torque gives about 80, by a survey of 103 ([arXiv 2609.38405](https://arxiv.org/abs/2609.38405)). That we claim nearly twice the average is a fair reason to doubt us until one is built.
 
 **What it taught us**
 
@@ -165,6 +165,12 @@ python remix.py --torque 60 --diameter 70 --length 60 --speed 12 --mass-robot 35
 ```
 
 For a first answer without solids, `pip install -r requirements-first.txt` is enough (numpy, scipy, numba): add `--no-cad --minutes 1`. A check that fails says FAIL. `remixes/example/` shows what you get.
+
+## The other knee
+
+The same question was given out twice. The other answer is [**seven-seconds**](https://github.com/tangle-discovery/seven-seconds), a sister with other gears and another motor. Neither is a version of the other. Hers gives the same 140 N·m from 751 g with its drive board, for a robot of 45 kg. It holds that for 7 seconds where this one holds 14, and its teeth take a landing of 210 N·m where these take 290. Its README has [one table](https://github.com/tangle-discovery/seven-seconds#the-other-knee) of where the two agree, where they differ and which one is better at what.
+
+If you want to have parts made, start there: it has a drawing sheet for most of its made parts and says what to send to which workshop. If you want a knee that forgives more, stay here.
 
 ## If you want to go on
 
