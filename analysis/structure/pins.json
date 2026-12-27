@@ -1,0 +1,104 @@
+{
+ "design": "v3.2",
+ "stage1": {
+  "part": "stage1.pin",
+  "E_GPa": 208,
+  "pins": 3,
+  "pin_mm": [
+   8,
+   5.6
+  ],
+  "cage_mm": [
+   8,
+   11,
+   10
+  ],
+  "cases": {
+   "145 Nm": {
+    "load_N": 918.8269180413721,
+    "shear_MPa": 35.842119081415724,
+    "bending_MPa": 54.72538316122199,
+    "ovalling_MPa": [
+     133.30629232862987,
+     176.79664232927357
+    ],
+    "needle_contact_MPa": 1762.0356531085488,
+    "needles_assumed": 10,
+    "plate_bearing_MPa": 38.2844549183905,
+    "safety": {
+     "pin_wall": 7.092178165937007,
+     "needle_contact": 5.153361389297244,
+     "plate": 35.26235394699345
+    }
+   },
+   "290 Nm": {
+    "load_N": 1837.6538360827442,
+    "shear_MPa": 71.68423816283145,
+    "bending_MPa": 109.45076632244398,
+    "ovalling_MPa": [
+     266.61258465725973,
+     353.59328465854713
+    ],
+    "needle_contact_MPa": 2491.894718011044,
+    "needles_assumed": 10,
+    "plate_bearing_MPa": 76.568909836781,
+    "safety": {
+     "pin_wall": 3.5460890829685034,
+     "needle_contact": 2.5766806946486214,
+     "plate": 17.631176973496725
+    }
+   }
+  }
+ },
+ "stage2": {
+  "part": "stage2.pin",
+  "E_GPa": 208,
+  "pins": 5,
+  "pin_mm": [
+   10,
+   7.0
+  ],
+  "cage_mm": [
+   10,
+   14,
+   10
+  ],
+  "cases": {
+   "145 Nm": {
+    "load_N": 2013.888888888889,
+    "shear_MPa": 50.277705334041016,
+    "bending_MPa": 60.06329898965974,
+    "ovalling_MPa": [
+     233.74505528146815,
+     310.0029279409991
+    ],
+    "needle_contact_MPa": 2271.0151700385272,
+    "needles_assumed": 10,
+    "plate_bearing_MPa": 40.27777777777778,
+    "safety": {
+     "pin_wall": 4.471632262880101,
+     "needle_contact": 3.1022722791291866,
+     "plate": 30.83586206896552
+    }
+   },
+   "290 Nm": {
+    "load_N": 4027.777777777778,
+    "shear_MPa": 100.55541066808203,
+    "bending_MPa": 120.12659797931948,
+    "ovalling_MPa": [
+     467.4901105629363,
+     620.0058558819982
+    ],
+    "needle_contact_MPa": 3211.700453823526,
+    "needles_assumed": 10,
+    "plate_bearing_MPa": 80.55555555555556,
+    "safety": {
+     "pin_wall": 2.2358161314400506,
+     "needle_contact": 1.5511361395645928,
+     "plate": 15.41793103448276
+    }
+   }
+  }
+ },
+ "src": "computed by hand formulas; planet sharing, needle count, load spread and strengths assumed"
+}

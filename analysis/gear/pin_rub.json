@@ -1,0 +1,26 @@
+{
+ "what": "The pin holes of carrier 2 against two old test programmes in which metal rubbed on this very titanium, instead of against a bar cut by a rule of thumb.\npython pin_rub.py run <ti|al> <mesh_mm>   solves pin_hole.py's model once (104 N\u00b7m, 16 um press; ti at 90 C, al at 20 C) and keeps the worst point by two measures -> pin_rub_<metal>_<mesh>.json\npython pin_rub.py                          compares them with the tests -> pin_rub.json\nTests, read on the page images:  LOCKHEED LR 25317 (1972, AD0743515), tables II and III: polished sheet, pads of the same metal pressed on, load from 0.1 to 1 of the maximum.\n    Ti-6Al-4V mill-annealed: 35 ksi ran 4 and 5 million cycles without failing (pads at 3 and 6 ksi); 50 ksi failed at 0.53 and 0.62 million; without pads 115 ksi did not fail (figure 6).   7075-T6: 15 ksi ran 2.4 million; 20 ksi failed at 0.61 million.\n  KAMAN R-850, USAAVLABS TR 70-49A (1970, AD0880289), table V: annealed Ti-6Al-4V lugs, steel liners pressed in at 0.001 of the diameter (ours: 0.0008 to 0.0016), 10 million cycles, holes shot-peened (ours are not).\n    alternating tangential stress at the hole that half / one in ten / one in a thousand would not survive (the last two at 90 % confidence): 25.1 / 16.6 / 10.0 ksi, said to hold whatever the steady stress up to 85 ksi.",
+ "cases": [
+  {
+   "metal": "ti",
+   "mesh_mm": 0.8,
+   "ndof": 99306,
+   "press_left_um": 18.0,
+   "torque_Nm": 104,
+   "swt_MPa": 81.0,
+   "at_half_swing_MPa": 37.9,
+   "at_highest_MPa": 172.8,
+   "largest_half_swing_MPa": 65.3,
+   "there_highest_MPa": 0.6,
+   "where": "front 280 deg 0.08 mm",
+   "rubbed_and_survived_swt_MPa": 161.9,
+   "factor_rubbed_unpeened": 2.0,
+   "pulling_half_swing_MPa": 57.3,
+   "factor_lugs": {
+    "half fail": 3.02,
+    "one in ten": 2.0,
+    "one in a thousand": 1.2
+   }
+  }
+ ]
+}

@@ -1,0 +1,388 @@
+{
+ "design": "remix-my-ankle",
+ "pull_force": {
+  "design": "v3",
+  "side_N_at_worst_offset": 21.764773390516368,
+  "side_N_touching": 156.79520422147507,
+  "axial_N": 217.36822100267855,
+  "matches_this_design": false,
+  "src": "tolerances/result.json"
+ },
+ "total_minutes": 1040,
+ "hands_on_minutes": 920,
+ "critical_path": [
+  "rjoin",
+  "mag",
+  "bal",
+  "rotorin",
+  "close",
+  "car2in",
+  "test"
+ ],
+ "note": "minutes = hands-on work, wait = cure or cool. Steps with no shared \"after\" can run in parallel.",
+ "fixture": {
+  "name": "Rotor guide",
+  "mandrel_mm": 5.95,
+  "span_mm": 50.9,
+  "src": "mandrel stiffness: cad/NOTES.md"
+ },
+ "steps": [
+  {
+   "id": "wind",
+   "name": "Wind and fit the coils",
+   "text": "Line the slots. Wind 30 coils straight onto the teeth, passing the wire through the slot openings from the bore. Join the star point and check each phase for resistance and insulation.",
+   "parts": [
+    "coil",
+    "insul"
+   ],
+   "after": [],
+   "minutes": 150,
+   "wait_minutes": 0,
+   "start": 0,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": false
+  },
+  {
+   "id": "stator",
+   "name": "Shrink the stator into the housing",
+   "text": "Heat the housing to 150 C, drop the stator against the locating plug, let it cool. Feed the gauge wires’ groove with a pull-through cord.",
+   "parts": [
+    "housing",
+    "plate",
+    "stator",
+    "wire.phase"
+   ],
+   "after": [
+    "wind"
+   ],
+   "minutes": 30,
+   "wait_minutes": 30,
+   "start": 150,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": false
+  },
+  {
+   "id": "pot",
+   "name": "Pot the stator",
+   "text": "Vacuum pot against a plug in the bore. Cure, then grind the bore to size, true to the carrier bearing seat.",
+   "parts": [
+    "potting"
+   ],
+   "after": [
+    "stator"
+   ],
+   "minutes": 60,
+   "wait_minutes": 360,
+   "start": 210,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": false
+  },
+  {
+   "id": "ring1",
+   "name": "Bolt ring gear 1 to the bulkhead",
+   "text": "From the rear, through the stator bore. Check runout on the pitch circle.",
+   "parts": [
+    "stage1.ring",
+    "screw.ring1"
+   ],
+   "after": [
+    "pot"
+   ],
+   "minutes": 15,
+   "wait_minutes": 0,
+   "start": 630,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": false
+  },
+  {
+   "id": "rjoin",
+   "name": "Join sun shaft, web and ring",
+   "text": "Bond the web on the sun shaft, drill and fit three joint-line dowels, bond the rotor ring, turn it true on the bearing seats.",
+   "parts": [
+    "stage1.sun",
+    "shaft",
+    "rotor",
+    "dowel.web"
+   ],
+   "after": [],
+   "minutes": 60,
+   "wait_minutes": 120,
+   "start": 0,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": true
+  },
+  {
+   "id": "mag",
+   "name": "Bond the magnets",
+   "text": "Main magnets first, in a pitch jig, then the side magnets under a clamp ring: they push outward until the epoxy cures. 64 magnets. Check polarity with a viewer film.",
+   "parts": [
+    "magN",
+    "magS",
+    "magX",
+    "glue"
+   ],
+   "after": [
+    "rjoin"
+   ],
+   "minutes": 180,
+   "wait_minutes": 480,
+   "start": 180,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": true
+  },
+  {
+   "id": "bal",
+   "name": "Finish the rotor",
+   "text": "Grind the magnet face, bond the encoder ring, press the front bearing on the shaft, balance.",
+   "parts": [
+    "ring.rotor",
+    "rbrg2.in"
+   ],
+   "after": [
+    "mag"
+   ],
+   "minutes": 60,
+   "wait_minutes": 30,
+   "start": 840,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": true
+  },
+  {
+   "id": "car1",
+   "name": "Build carrier 1",
+   "text": "Slide each planet with its needles and washers in from the side, push the pin through. Press the carrier bearing on over sun 2. Grease.",
+   "parts": [
+    "stage1.carrier",
+    "stage2.sun",
+    "stage1.planet",
+    "stage1.pin",
+    "stage1.needles",
+    "stage1.washer",
+    "cbrg",
+    "wave"
+   ],
+   "after": [],
+   "minutes": 45,
+   "wait_minutes": 60,
+   "start": 0,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": false
+  },
+  {
+   "id": "car1in",
+   "name": "Fit carrier 1 from the rear",
+   "text": "Turn it to mesh with ring 1 until its bearing seats in the bulkhead.",
+   "parts": [
+    "grease"
+   ],
+   "after": [
+    "ring1",
+    "car1"
+   ],
+   "minutes": 10,
+   "wait_minutes": 0,
+   "start": 645,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": false
+  },
+  {
+   "id": "gauge",
+   "name": "Gauge ring gear 2",
+   "text": "Bond four shear gauges on the neck, wire the bridge, seal it, calibrate against a torque arm.",
+   "parts": [
+    "gauge"
+   ],
+   "after": [],
+   "minutes": 90,
+   "wait_minutes": 720,
+   "start": 0,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": false
+  },
+  {
+   "id": "ring2",
+   "name": "Bolt ring gear 2 to the bulkhead",
+   "text": "From the front. The dowels, already pressed in its rear face, enter the reamed holes. Lead the wires through the groove to the rear. Tighten 10 M3 screws in a star pattern; faces must be free of oil.",
+   "parts": [
+    "stage2.ring",
+    "screw.ring2",
+    "dowel.ring2"
+   ],
+   "after": [
+    "gauge",
+    "pot",
+    "car1in"
+   ],
+   "minutes": 25,
+   "wait_minutes": 0,
+   "start": 810,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": false
+  },
+  {
+   "id": "cover",
+   "name": "Build the rear cover",
+   "text": "Drop the board over the three bearing fingers, screw it down, press the rear bearing ring in, join the cables.",
+   "parts": [
+    "cover",
+    "encoder",
+    "screw.pcb",
+    "rbrg",
+    "wire.signal"
+   ],
+   "after": [],
+   "minutes": 25,
+   "wait_minutes": 0,
+   "start": 0,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": false
+  },
+  {
+   "id": "rotorin",
+   "name": "Guide the rotor in",
+   "text": "The magnets pull hard: about 217 N along the axis, up to 157 N sideways (computed for v3). Plug the output-bearing bore from the front; the plug holds a 6 mm ground mandrel on the machine axis, passing through carrier 1. A plate on the rear face carries the other end and a jacking screw. Slide the hollow sun over the mandrel and let the screw lower the rotor. Turn it by hand as sun 1 meets the planets. The rotor cannot touch the stator while the mandrel is in.",
+   "parts": [
+    "magN",
+    "magS",
+    "magX",
+    "rotor",
+    "shaft",
+    "stage1.sun",
+    "ring.rotor",
+    "rbrg2"
+   ],
+   "after": [
+    "bal",
+    "ring2",
+    "car1in"
+   ],
+   "minutes": 20,
+   "wait_minutes": 0,
+   "start": 930,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": true
+  },
+  {
+   "id": "close",
+   "name": "Fit the rear cover",
+   "text": "Slide the rear bearing onto the shaft while the mandrel still holds it, fit six M2 screws from the side. Only then draw the mandrel out to the front.",
+   "parts": [
+    "cover",
+    "screw.cover"
+   ],
+   "after": [
+    "rotorin",
+    "cover"
+   ],
+   "minutes": 10,
+   "wait_minutes": 0,
+   "start": 950,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": true
+  },
+  {
+   "id": "car2",
+   "name": "Build the output module",
+   "text": "Fit planets, needles, washers and pins in carrier 2, bond in the output-angle tube, press on the output bearing, clamp it with the output flange.",
+   "parts": [
+    "stage2.carrier",
+    "stage2.planet",
+    "stage2.pin",
+    "stage2.needles",
+    "stage2.washer",
+    "tube",
+    "obrg",
+    "output",
+    "screw.output"
+   ],
+   "after": [],
+   "minutes": 60,
+   "wait_minutes": 60,
+   "start": 0,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": false
+  },
+  {
+   "id": "car2in",
+   "name": "Fit the output module from the front",
+   "text": "Grease, pass the tube through both suns, mesh with sun 2 and ring 2, seat the bearing. Screw in the lock ring with a pin spanner.",
+   "parts": [
+    "lock"
+   ],
+   "after": [
+    "close",
+    "car2"
+   ],
+   "minutes": 20,
+   "wait_minutes": 0,
+   "start": 960,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": true
+  },
+  {
+   "id": "test",
+   "name": "Run in and calibrate",
+   "text": "Turn slowly both ways, map the encoder errors, zero the torque bridge, measure play at the output and torque per amp.",
+   "parts": [],
+   "after": [
+    "car2in"
+   ],
+   "minutes": 60,
+   "wait_minutes": 0,
+   "start": 980,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": true
+  }
+ ]
+}

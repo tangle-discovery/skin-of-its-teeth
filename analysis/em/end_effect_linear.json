@@ -1,0 +1,25 @@
+{
+ "note": "3D open-circuit end effect: tooth flux per metre of a short stack divided by the 2D value.\nRun: python end_effect.py design   (design.json, saturated; feeds end_effect.json)\n     python end_effect.py          (length and overhang trend on two test machines, linear iron)\nTotal magnetic scalar potential H=-grad(phi), P2 tetrahedra, linear iron (mu_r 2000).\nModel: one tooth facing one pole, tooth pitch taken equal to the pole pitch (true ratio 22/24), so planes of symmetry leave half a\npole, half a tooth and half the stack. phi=0 on the plane between poles (field crosses it), natural condition on the pole centre plane\nand at mid stack; box ends 15 mm beyond the iron axially and radially. The 2D reference is the same section, same formulation.",
+ "inputs": {
+  "Br": 1.4,
+  "mur": 1.05,
+  "mu_iron": 2000
+ },
+ "ratio": {
+  "in_parallel": {
+   "flux2D_half_tooth_Wb_per_m": 0.00327578662453134,
+   "flush": {
+    "8": 0.9750570793103241,
+    "12": 0.9833460652652306,
+    "16": 0.9874998880807551,
+    "24": 0.9916539920479855
+   },
+   "overhang_1mm": {
+    "8": 1.1400886566772288,
+    "12": 1.0934761145684229,
+    "16": 1.0701764475515032,
+    "24": 1.046797248896749
+   }
+  }
+ }
+}

@@ -1,0 +1,316 @@
+{
+ "src": "computed; bearing preload assumed",
+ "ring1_1_lobes": {
+  "hand_free_ring_Hz": null,
+  "held_flange_mesh_0.8": [
+   27014,
+   62555
+  ],
+  "held_flange_mesh_0.4": [
+   26993,
+   62534
+  ],
+  "held_at_the_screws_only": [
+   25770,
+   35213
+  ],
+  "planets_in_mesh_as_springs": [
+   32815,
+   71226
+  ]
+ },
+ "ring1_2_lobes": {
+  "hand_free_ring_Hz": 2219,
+  "held_flange_mesh_0.8": [
+   21569,
+   72822
+  ],
+  "held_flange_mesh_0.4": [
+   21539,
+   72747
+  ],
+  "held_at_the_screws_only": [
+   19845,
+   40452
+  ],
+  "planets_in_mesh_as_springs": [
+   29123,
+   74828
+  ]
+ },
+ "ring1_3_lobes": {
+  "hand_free_ring_Hz": 6276,
+  "held_flange_mesh_0.8": [
+   19709,
+   72729
+  ],
+  "held_flange_mesh_0.4": [
+   19673,
+   72648
+  ],
+  "held_at_the_screws_only": [
+   18055,
+   49513
+  ],
+  "planets_in_mesh_as_springs": [
+   27846,
+   74851
+  ]
+ },
+ "ring1_4_lobes": {
+  "hand_free_ring_Hz": 12033,
+  "held_flange_mesh_0.8": [
+   21494,
+   74452
+  ],
+  "held_flange_mesh_0.4": [
+   21460,
+   74357
+  ],
+  "held_at_the_screws_only": [
+   20344,
+   60392
+  ],
+  "planets_in_mesh_as_springs": [
+   29209,
+   76776
+  ]
+ },
+ "ring2_1_lobes": {
+  "hand_free_ring_Hz": null,
+  "held_flange_mesh_0.8": [
+   17271,
+   29126
+  ],
+  "held_flange_mesh_0.4": [
+   17252,
+   28791
+  ],
+  "held_at_the_screws_only": [
+   11146,
+   17834
+  ],
+  "planets_in_mesh_as_springs": [
+   23160,
+   31104
+  ]
+ },
+ "ring2_2_lobes": {
+  "hand_free_ring_Hz": 1610,
+  "held_flange_mesh_0.8": [
+   12788,
+   31802
+  ],
+  "held_flange_mesh_0.4": [
+   12745,
+   31476
+  ],
+  "held_at_the_screws_only": [
+   7240,
+   21529
+  ],
+  "planets_in_mesh_as_springs": [
+   20467,
+   33498
+  ]
+ },
+ "ring2_3_lobes": {
+  "hand_free_ring_Hz": 4553,
+  "held_flange_mesh_0.8": [
+   11149,
+   35791
+  ],
+  "held_flange_mesh_0.4": [
+   11085,
+   35470
+  ],
+  "held_at_the_screws_only": [
+   7388,
+   28736
+  ],
+  "planets_in_mesh_as_springs": [
+   19400,
+   37427
+  ]
+ },
+ "ring2_4_lobes": {
+  "hand_free_ring_Hz": 8730,
+  "held_flange_mesh_0.8": [
+   12398,
+   40353
+  ],
+  "held_flange_mesh_0.4": [
+   12324,
+   40034
+  ],
+  "held_at_the_screws_only": [
+   10674,
+   37359
+  ],
+  "planets_in_mesh_as_springs": [
+   20123,
+   42058
+  ]
+ },
+ "rotor_0_lobes, soft bearings, 5 N/um": {
+  "mesh_0.8": [
+   481,
+   2465
+  ],
+  "mesh_0.4": [
+   481,
+   2450
+  ],
+  "without_magnet_pull": [
+   481,
+   2465
+  ]
+ },
+ "rotor_1_lobes, soft bearings, 5 N/um": {
+  "mesh_0.8": [
+   493,
+   1379,
+   5405
+  ],
+  "mesh_0.4": [
+   488,
+   1376,
+   5387
+  ],
+  "without_magnet_pull": [
+   512,
+   1424,
+   5405
+  ],
+  "hand_rigid_rotor_on_two_springs_Hz": 1657
+ },
+ "rotor_0_lobes, light spring preload, 40 N/um": {
+  "mesh_0.8": [
+   867,
+   3837
+  ],
+  "mesh_0.4": [
+   863,
+   3827
+  ],
+  "without_magnet_pull": [
+   867,
+   3837
+  ]
+ },
+ "rotor_1_lobes, light spring preload, 40 N/um": {
+  "mesh_0.8": [
+   541,
+   3400,
+   10659
+  ],
+  "mesh_0.4": [
+   535,
+   3394,
+   10597
+  ],
+  "without_magnet_pull": [
+   562,
+   3419,
+   10659
+  ],
+  "hand_rigid_rotor_on_two_springs_Hz": 4781
+ },
+ "housing_0_lobes, as is": {
+  "mesh_1.2": [
+   1727,
+   6204,
+   7619
+  ],
+  "mesh_0.8": [
+   1716,
+   6192,
+   7570
+  ]
+ },
+ "housing_1_lobes, as is": {
+  "mesh_1.2": [
+   3598,
+   5093,
+   6936
+  ],
+  "mesh_0.8": [
+   3582,
+   5090,
+   6918
+  ]
+ },
+ "housing_2_lobes, as is": {
+  "mesh_1.2": [
+   5655,
+   6283,
+   7619
+  ],
+  "mesh_0.8": [
+   5653,
+   6240,
+   7561
+  ]
+ },
+ "housing_3_lobes, as is": {
+  "mesh_1.2": [
+   6858,
+   9787,
+   13426
+  ],
+  "mesh_0.8": [
+   6793,
+   9731,
+   13425
+  ]
+ },
+ "housing_0_lobes, with 370 g of shank bracket on the output": {
+  "mesh_1.2": [
+   1727,
+   4319,
+   6230
+  ],
+  "mesh_0.8": [
+   1716,
+   4314,
+   6219
+  ]
+ },
+ "housing_1_lobes, with 370 g of shank bracket on the output": {
+  "mesh_1.2": [
+   3049,
+   3598,
+   5760
+  ],
+  "mesh_0.8": [
+   3047,
+   3582,
+   5755
+  ]
+ },
+ "housing_2_lobes, with 370 g of shank bracket on the output": {
+  "mesh_1.2": [
+   3327,
+   6283,
+   7618
+  ],
+  "mesh_0.8": [
+   3326,
+   6240,
+   7560
+  ]
+ },
+ "housing_3_lobes, with 370 g of shank bracket on the output": {
+  "mesh_1.2": [
+   6858,
+   7873,
+   9786
+  ],
+  "mesh_0.8": [
+   6793,
+   7872,
+   9731
+  ]
+ },
+ "rotor_2_lobes": "see rotor_ring.json"
+}

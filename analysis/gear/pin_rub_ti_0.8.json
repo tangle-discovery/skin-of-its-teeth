@@ -1,0 +1,13 @@
+{
+ "metal": "ti",
+ "mesh_mm": 0.8,
+ "ndof": 99306,
+ "press_left_um": 18.0,
+ "torque_Nm": 104,
+ "swt_MPa": 81.0,
+ "at_half_swing_MPa": 37.9,
+ "at_highest_MPa": 172.8,
+ "largest_half_swing_MPa": 65.3,
+ "there_highest_MPa": 0.6,
+ "where": "front 280 deg 0.08 mm"
+}

@@ -1,0 +1,101 @@
+[
+ {
+  "kind": "planets",
+  "cap_Nm": null,
+  "crank_inertia_x": 1.0,
+  "mass_g": 917,
+  "ratio": 22.67,
+  "blow_Nm": 290,
+  "gears_sized_for_Nm": 290.0,
+  "felt_inertia": 0.024,
+  "gear_side_inertia": 0.0006
+ },
+ {
+  "kind": "cycloid",
+  "cap_Nm": null,
+  "crank_inertia_x": 1.0,
+  "mass_g": 1141,
+  "ratio": 26.0,
+  "blow_Nm": 373,
+  "gears_sized_for_Nm": 400.0,
+  "felt_inertia": 0.039,
+  "gear_side_inertia": 0.0051
+ },
+ {
+  "kind": "planets",
+  "cap_Nm": 240.0,
+  "crank_inertia_x": 1.0,
+  "mass_g": 912,
+  "ratio": 18.136,
+  "blow_Nm": 253,
+  "gears_sized_for_Nm": 253.75,
+  "felt_inertia": 0.019,
+  "gear_side_inertia": 0.0004
+ },
+ {
+  "kind": "cycloid",
+  "cap_Nm": 240.0,
+  "crank_inertia_x": 1.0,
+  "mass_g": 1082,
+  "ratio": 32.0,
+  "blow_Nm": 359,
+  "gears_sized_for_Nm": 400.0,
+  "felt_inertia": 0.049,
+  "gear_side_inertia": 0.0065
+ },
+ {
+  "kind": "planets",
+  "cap_Nm": 200.0,
+  "crank_inertia_x": 1.0,
+  "mass_g": 896,
+  "ratio": 22.67,
+  "blow_Nm": 233,
+  "gears_sized_for_Nm": 253.75,
+  "felt_inertia": 0.024,
+  "gear_side_inertia": 0.0006
+ },
+ {
+  "kind": "cycloid",
+  "cap_Nm": 200.0,
+  "crank_inertia_x": 1.0,
+  "mass_g": 994,
+  "ratio": 32.0,
+  "blow_Nm": 333,
+  "gears_sized_for_Nm": 340.0,
+  "felt_inertia": 0.049,
+  "gear_side_inertia": 0.0068
+ },
+ {
+  "kind": "cycloid",
+  "cap_Nm": null,
+  "crank_inertia_x": 0.5,
+  "mass_g": 1141,
+  "ratio": 26.0,
+  "blow_Nm": 373,
+  "gears_sized_for_Nm": 400.0,
+  "felt_inertia": 0.039,
+  "gear_side_inertia": 0.0026
+ },
+ {
+  "kind": "cycloid",
+  "cap_Nm": 240.0,
+  "crank_inertia_x": 0.5,
+  "mass_g": 975,
+  "ratio": 50.0,
+  "blow_Nm": 389,
+  "gears_sized_for_Nm": 400.0,
+  "felt_inertia": 0.085,
+  "gear_side_inertia": 0.0079
+ },
+ {
+  "kind": "cycloid",
+  "cap_Nm": 200.0,
+  "crank_inertia_x": 0.5,
+  "mass_g": 939,
+  "ratio": 44.0,
+  "blow_Nm": 327,
+  "gears_sized_for_Nm": 340.0,
+  "felt_inertia": 0.071,
+  "gear_side_inertia": 0.0055
+ }
+]

@@ -1,0 +1,2244 @@
+[
+ {
+  "id": "ILM50x08",
+  "maker": "TQ-RoboDrive",
+  "series": "ILM",
+  "kind": "published",
+  "topology": "inner rotor, surface magnets, segmented stator",
+  "dimensions": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p4",
+   "stator_od_m": 0.05,
+   "winding_head_od_m": 0.0476,
+   "pcb_od_m": 0.0482,
+   "total_length_m": 0.0164,
+   "rotor_length_m": 0.0099,
+   "rotor_bore_m": 0.03,
+   "rotor_od_m": null,
+   "stator_bore_m": null,
+   "mechanical_gap_m": null,
+   "lamination_stack_m": null,
+   "note": "Stack length is not published. The name suffix (e.g. x26) is close to it but TQ does not say so."
+  },
+  "layout": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2",
+   "pole_pairs": 10,
+   "slots": null,
+   "turns_per_coil": null,
+   "magnet_grade": null
+  },
+  "electrical_star_serial": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p3",
+   "kt_Nm_per_A_peak_phase": 0.058,
+   "kt_definition": "torque / line-current amplitude (peak of sine), star, 20 C, at rated current",
+   "R_line_line_ohm_20C": 0.54,
+   "L_line_line_H": 0.00049,
+   "motor_constant_Nm_per_sqrtW_20C": 0.091,
+   "rated_current_A_peak": 5.1,
+   "copper_loss_at_rated_W_20C": 10.5,
+   "rated_voltage_V": 48,
+   "no_load_speed_rpm_at_48V": 6710,
+   "no_load_speed_note": "TQ: 'theoretical'"
+  },
+  "torque": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2",
+   "continuous_Nm": 0.3,
+   "continuous_condition": "not stated beyond 'thermal behavior strongly dependent on installation'; stator -40..125 C",
+   "peak_Nm": 0.96,
+   "peak_definition": "torque at which T(i) falls 20% below the linear line (a saturation limit, not a thermal or a time limit)",
+   "rated_power_W": 209,
+   "max_mech_speed_rpm": 12000
+  },
+  "cogging_torque_Nm": null,
+  "no_load_loss": null,
+  "mass": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2",
+   "kit_kg": 0.087,
+   "stator_kg": null,
+   "rotor_kg": null
+  },
+  "rotor_inertia_kgm2": {
+   "value": 5.4e-06,
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2"
+  },
+  "torque_current_curve": {
+   "kind": "measured",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x08_Rev201.pdf p3 (T/I diagram, star-serial, 22 C)",
+   "method": "orange-pixel centroid scaled on the plot's own dashed reference lines",
+   "error": "+-1% of full scale in torque (+-1 px), +-1% in current",
+   "i_A_peak": [
+    5.1,
+    7.67,
+    10.2,
+    12.73,
+    15.3,
+    17.83,
+    20.4
+   ],
+   "T_Nm": [
+    0.296,
+    0.438,
+    0.564,
+    0.68,
+    0.788,
+    0.878,
+    0.958
+   ],
+   "peak_current_A_peak": 20.5
+  },
+  "internals_from_photo": {
+   "kind": "measured",
+   "src": "ILM85 photo, https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2 image",
+   "slots": 18,
+   "slots_error": "0: stator segment seams sit 20.8 deg apart in the photo (perspective), 20 deg is 18 slots",
+   "slots_applies": "counted on one size only; assumed the same for the other 10-pole-pair sizes",
+   "tooth_face_over_slot_pitch_at_bore": 0.675,
+   "tooth_face_error": 0.03,
+   "winding": "one coil per tooth (concentrated)",
+   "magnets": "20 separate blocks, shallow rounded top, visible gaps, glued on a thin steel ring"
+  },
+  "consistency": {
+   "kind": "computed",
+   "copper_loss_0p75_Ipk2_RLL_W": 10.53,
+   "over_published": 1.003,
+   "km_from_kt_R": 0.0911382,
+   "km_over_published": 1.002,
+   "no_load_rpm_from_kt": 6844,
+   "n0_over_published": 1.02
+  }
+ },
+ {
+  "id": "ILM50x14",
+  "maker": "TQ-RoboDrive",
+  "series": "ILM",
+  "kind": "published",
+  "topology": "inner rotor, surface magnets, segmented stator",
+  "dimensions": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p4",
+   "stator_od_m": 0.05,
+   "winding_head_od_m": 0.0476,
+   "pcb_od_m": 0.0482,
+   "total_length_m": 0.0226,
+   "rotor_length_m": 0.0161,
+   "rotor_bore_m": 0.03,
+   "rotor_od_m": 0.0358,
+   "stator_bore_m": 0.0363,
+   "mechanical_gap_m": 0.00025,
+   "lamination_stack_m": null,
+   "note": "Stack length is not published. The name suffix (e.g. x26) is close to it but TQ does not say so.",
+   "rotor_od_tol_m": 0.00012,
+   "stator_bore_tol_m": [
+    5e-05,
+    -0.0001
+   ],
+   "stator_shoulder_length_m": 0.0148,
+   "drawing_src": "https://www.tq-group.com/filedownloads/files/products/robodrive/drawing/drawing_ilm50x14_rev.0101.pdf p1",
+   "shoulder_note": "19.8 - 5 mm on the drawing; upper bound for the stack"
+  },
+  "layout": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2",
+   "pole_pairs": 10,
+   "slots": null,
+   "turns_per_coil": null,
+   "magnet_grade": null
+  },
+  "electrical_star_serial": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p3",
+   "kt_Nm_per_A_peak_phase": 0.103,
+   "kt_definition": "torque / line-current amplitude (peak of sine), star, 20 C, at rated current",
+   "R_line_line_ohm_20C": 0.77,
+   "L_line_line_H": 0.00085,
+   "motor_constant_Nm_per_sqrtW_20C": 0.136,
+   "rated_current_A_peak": 5.3,
+   "copper_loss_at_rated_W_20C": 16,
+   "rated_voltage_V": 48,
+   "no_load_speed_rpm_at_48V": 3849,
+   "no_load_speed_note": "TQ: 'theoretical'"
+  },
+  "torque": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2",
+   "continuous_Nm": 0.54,
+   "continuous_condition": "not stated beyond 'thermal behavior strongly dependent on installation'; stator -40..125 C",
+   "peak_Nm": 1.75,
+   "peak_definition": "torque at which T(i) falls 20% below the linear line (a saturation limit, not a thermal or a time limit)",
+   "rated_power_W": 219,
+   "max_mech_speed_rpm": 12000
+  },
+  "cogging_torque_Nm": null,
+  "no_load_loss": null,
+  "mass": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2",
+   "kit_kg": 0.135,
+   "stator_kg": null,
+   "rotor_kg": null
+  },
+  "rotor_inertia_kgm2": {
+   "value": 9e-06,
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2"
+  },
+  "torque_current_curve": {
+   "kind": "measured",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM50x14_Rev201.pdf p3 (T/I diagram, star-serial, 22 C)",
+   "method": "orange-pixel centroid scaled on the plot's own dashed reference lines",
+   "error": "+-1% of full scale in torque (+-1 px), +-1% in current",
+   "i_A_peak": [
+    5.3,
+    7.93,
+    10.6,
+    13.27,
+    15.9,
+    18.53,
+    21.2
+   ],
+   "T_Nm": [
+    0.542,
+    0.794,
+    1.028,
+    1.245,
+    1.431,
+    1.601,
+    1.748
+   ],
+   "peak_current_A_peak": 21.2
+  },
+  "internals_from_photo": {
+   "kind": "measured",
+   "src": "ILM85 photo, https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2 image",
+   "slots": 18,
+   "slots_error": "0: stator segment seams sit 20.8 deg apart in the photo (perspective), 20 deg is 18 slots",
+   "slots_applies": "counted on one size only; assumed the same for the other 10-pole-pair sizes",
+   "tooth_face_over_slot_pitch_at_bore": 0.675,
+   "tooth_face_error": 0.03,
+   "winding": "one coil per tooth (concentrated)",
+   "magnets": "20 separate blocks, shallow rounded top, visible gaps, glued on a thin steel ring"
+  },
+  "consistency": {
+   "kind": "computed",
+   "copper_loss_0p75_Ipk2_RLL_W": 16.22,
+   "over_published": 1.014,
+   "km_from_kt_R": 0.135538,
+   "km_over_published": 0.997,
+   "no_load_rpm_from_kt": 3854,
+   "n0_over_published": 1.001
+  }
+ },
+ {
+  "id": "ILM70x10",
+  "maker": "TQ-RoboDrive",
+  "series": "ILM",
+  "kind": "published",
+  "topology": "inner rotor, surface magnets, segmented stator",
+  "dimensions": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p4",
+   "stator_od_m": 0.069,
+   "winding_head_od_m": 0.066,
+   "pcb_od_m": 0.0674,
+   "total_length_m": 0.0227,
+   "rotor_length_m": 0.0127,
+   "rotor_bore_m": 0.042,
+   "rotor_od_m": null,
+   "stator_bore_m": null,
+   "mechanical_gap_m": null,
+   "lamination_stack_m": null,
+   "note": "Stack length is not published. The name suffix (e.g. x26) is close to it but TQ does not say so."
+  },
+  "layout": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2",
+   "pole_pairs": 10,
+   "slots": null,
+   "turns_per_coil": null,
+   "magnet_grade": null
+  },
+  "electrical_star_serial": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p3",
+   "kt_Nm_per_A_peak_phase": 0.109,
+   "kt_definition": "torque / line-current amplitude (peak of sine), star, 20 C, at rated current",
+   "R_line_line_ohm_20C": 0.47,
+   "L_line_line_H": 0.00091,
+   "motor_constant_Nm_per_sqrtW_20C": 0.184,
+   "rated_current_A_peak": 6.1,
+   "copper_loss_at_rated_W_20C": 13.1,
+   "rated_voltage_V": 48,
+   "no_load_speed_rpm_at_48V": 3650,
+   "no_load_speed_note": "TQ: 'theoretical'"
+  },
+  "torque": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2",
+   "continuous_Nm": 0.66,
+   "continuous_condition": "not stated beyond 'thermal behavior strongly dependent on installation'; stator -40..125 C",
+   "peak_Nm": 2.13,
+   "peak_definition": "torque at which T(i) falls 20% below the linear line (a saturation limit, not a thermal or a time limit)",
+   "rated_power_W": 250,
+   "max_mech_speed_rpm": 10000
+  },
+  "cogging_torque_Nm": null,
+  "no_load_loss": null,
+  "mass": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2",
+   "kit_kg": 0.22,
+   "stator_kg": null,
+   "rotor_kg": null
+  },
+  "rotor_inertia_kgm2": {
+   "value": 1.96e-05,
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2"
+  },
+  "torque_current_curve": {
+   "kind": "measured",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM70x10_Rev201.pdf p3 (T/I diagram, star-serial, 22 C)",
+   "method": "orange-pixel centroid scaled on the plot's own dashed reference lines",
+   "error": "+-1% of full scale in torque (+-1 px), +-1% in current",
+   "i_A_peak": [
+    6.1,
+    9.15,
+    12.2,
+    15.25,
+    18.3,
+    21.35,
+    24.4
+   ],
+   "T_Nm": [
+    0.662,
+    0.972,
+    1.256,
+    1.52,
+    1.753,
+    1.954,
+    2.127
+   ],
+   "peak_current_A_peak": 24.4
+  },
+  "internals_from_photo": {
+   "kind": "measured",
+   "src": "ILM85 photo, https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2 image",
+   "slots": 18,
+   "slots_error": "0: stator segment seams sit 20.8 deg apart in the photo (perspective), 20 deg is 18 slots",
+   "slots_applies": "counted on one size only; assumed the same for the other 10-pole-pair sizes",
+   "tooth_face_over_slot_pitch_at_bore": 0.675,
+   "tooth_face_error": 0.03,
+   "winding": "one coil per tooth (concentrated)",
+   "magnets": "20 separate blocks, shallow rounded top, visible gaps, glued on a thin steel ring"
+  },
+  "consistency": {
+   "kind": "computed",
+   "copper_loss_0p75_Ipk2_RLL_W": 13.12,
+   "over_published": 1.001,
+   "km_from_kt_R": 0.183589,
+   "km_over_published": 0.998,
+   "no_load_rpm_from_kt": 3642,
+   "n0_over_published": 0.998
+  }
+ },
+ {
+  "id": "ILM70x18",
+  "maker": "TQ-RoboDrive",
+  "series": "ILM",
+  "kind": "published",
+  "topology": "inner rotor, surface magnets, segmented stator",
+  "dimensions": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p4",
+   "stator_od_m": 0.069,
+   "winding_head_od_m": 0.066,
+   "pcb_od_m": 0.0674,
+   "total_length_m": 0.0305,
+   "rotor_length_m": 0.0207,
+   "rotor_bore_m": 0.042,
+   "rotor_od_m": null,
+   "stator_bore_m": null,
+   "mechanical_gap_m": null,
+   "lamination_stack_m": null,
+   "note": "Stack length is not published. The name suffix (e.g. x26) is close to it but TQ does not say so."
+  },
+  "layout": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2",
+   "pole_pairs": 10,
+   "slots": null,
+   "turns_per_coil": null,
+   "magnet_grade": null
+  },
+  "electrical_star_serial": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p3",
+   "kt_Nm_per_A_peak_phase": 0.187,
+   "kt_definition": "torque / line-current amplitude (peak of sine), star, 20 C, at rated current",
+   "R_line_line_ohm_20C": 0.66,
+   "L_line_line_H": 0.00146,
+   "motor_constant_Nm_per_sqrtW_20C": 0.266,
+   "rated_current_A_peak": 6.7,
+   "copper_loss_at_rated_W_20C": 22.2,
+   "rated_voltage_V": 48,
+   "no_load_speed_rpm_at_48V": 2110,
+   "no_load_speed_note": "TQ: 'theoretical'"
+  },
+  "torque": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2",
+   "continuous_Nm": 1.25,
+   "continuous_condition": "not stated beyond 'thermal behavior strongly dependent on installation'; stator -40..125 C",
+   "peak_Nm": 4.05,
+   "peak_definition": "torque at which T(i) falls 20% below the linear line (a saturation limit, not a thermal or a time limit)",
+   "rated_power_W": 277,
+   "max_mech_speed_rpm": 10000
+  },
+  "cogging_torque_Nm": null,
+  "no_load_loss": null,
+  "mass": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2",
+   "kit_kg": 0.33,
+   "stator_kg": null,
+   "rotor_kg": null
+  },
+  "rotor_inertia_kgm2": {
+   "value": 3.21e-05,
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2"
+  },
+  "torque_current_curve": {
+   "kind": "measured",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM70x18_Rev201.pdf p3 (T/I diagram, star-serial, 22 C)",
+   "method": "orange-pixel centroid scaled on the plot's own dashed reference lines",
+   "error": "+-1% of full scale in torque (+-1 px), +-1% in current",
+   "i_A_peak": [
+    6.7,
+    10.05,
+    13.4,
+    16.75,
+    20.1,
+    23.45,
+    26.8
+   ],
+   "T_Nm": [
+    1.248,
+    1.838,
+    2.379,
+    2.88,
+    3.323,
+    3.701,
+    4.035
+   ],
+   "peak_current_A_peak": 26.9
+  },
+  "internals_from_photo": {
+   "kind": "measured",
+   "src": "ILM85 photo, https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2 image",
+   "slots": 18,
+   "slots_error": "0: stator segment seams sit 20.8 deg apart in the photo (perspective), 20 deg is 18 slots",
+   "slots_applies": "counted on one size only; assumed the same for the other 10-pole-pair sizes",
+   "tooth_face_over_slot_pitch_at_bore": 0.675,
+   "tooth_face_error": 0.03,
+   "winding": "one coil per tooth (concentrated)",
+   "magnets": "20 separate blocks, shallow rounded top, visible gaps, glued on a thin steel ring"
+  },
+  "consistency": {
+   "kind": "computed",
+   "copper_loss_0p75_Ipk2_RLL_W": 22.22,
+   "over_published": 1.001,
+   "km_from_kt_R": 0.26579,
+   "km_over_published": 0.999,
+   "no_load_rpm_from_kt": 2123,
+   "n0_over_published": 1.006
+  }
+ },
+ {
+  "id": "ILM85x04",
+  "maker": "TQ-RoboDrive",
+  "series": "ILM",
+  "kind": "published",
+  "topology": "inner rotor, surface magnets, segmented stator",
+  "dimensions": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p4",
+   "stator_od_m": 0.085,
+   "winding_head_od_m": 0.081,
+   "pcb_od_m": 0.0834,
+   "total_length_m": 0.0177,
+   "rotor_length_m": 0.0071,
+   "rotor_bore_m": 0.052,
+   "rotor_od_m": null,
+   "stator_bore_m": null,
+   "mechanical_gap_m": null,
+   "lamination_stack_m": null,
+   "note": "Stack length is not published. The name suffix (e.g. x26) is close to it but TQ does not say so."
+  },
+  "layout": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2",
+   "pole_pairs": 10,
+   "slots": null,
+   "turns_per_coil": null,
+   "magnet_grade": null
+  },
+  "electrical_star_serial": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p3",
+   "kt_Nm_per_A_peak_phase": 0.043,
+   "kt_definition": "torque / line-current amplitude (peak of sine), star, 20 C, at rated current",
+   "R_line_line_ohm_20C": 0.14,
+   "L_line_line_H": 0.0002,
+   "motor_constant_Nm_per_sqrtW_20C": 0.133,
+   "rated_current_A_peak": 7.2,
+   "copper_loss_at_rated_W_20C": 5.4,
+   "rated_voltage_V": 48,
+   "no_load_speed_rpm_at_48V": 7900,
+   "no_load_speed_note": "7900 is the mechanical limit; the extended sheet gives the electrical value, 9183"
+  },
+  "torque": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2",
+   "continuous_Nm": 0.3,
+   "continuous_condition": "not stated beyond 'thermal behavior strongly dependent on installation'; stator -40..125 C",
+   "peak_Nm": 0.99,
+   "peak_definition": "torque at which T(i) falls 20% below the linear line (a saturation limit, not a thermal or a time limit)",
+   "rated_power_W": 284,
+   "max_mech_speed_rpm": 7900
+  },
+  "cogging_torque_Nm": null,
+  "no_load_loss": null,
+  "mass": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2",
+   "kit_kg": 0.21,
+   "stator_kg": null,
+   "rotor_kg": null
+  },
+  "rotor_inertia_kgm2": {
+   "value": 2.76e-05,
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2"
+  },
+  "torque_current_curve": {
+   "kind": "measured",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM85x04_Rev201.pdf p3 (T/I diagram, star-serial, 22 C)",
+   "method": "orange-pixel centroid scaled on the plot's own dashed reference lines",
+   "error": "+-1% of full scale in torque (+-1 px), +-1% in current",
+   "i_A_peak": [
+    7.2,
+    10.78,
+    14.4,
+    18.02,
+    21.6,
+    25.18,
+    28.8
+   ],
+   "T_Nm": [
+    0.293,
+    0.435,
+    0.569,
+    0.693,
+    0.803,
+    0.901,
+    0.988
+   ],
+   "peak_current_A_peak": 28.8
+  },
+  "internals_from_photo": {
+   "kind": "measured",
+   "src": "ILM85 photo, https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2 image",
+   "slots": 18,
+   "slots_error": "0: stator segment seams sit 20.8 deg apart in the photo (perspective), 20 deg is 18 slots",
+   "slots_applies": "counted on one size only; assumed the same for the other 10-pole-pair sizes",
+   "tooth_face_over_slot_pitch_at_bore": 0.675,
+   "tooth_face_error": 0.03,
+   "winding": "one coil per tooth (concentrated)",
+   "magnets": "20 separate blocks, shallow rounded top, visible gaps, glued on a thin steel ring"
+  },
+  "consistency": {
+   "kind": "computed",
+   "copper_loss_0p75_Ipk2_RLL_W": 5.44,
+   "over_published": 1.008,
+   "km_from_kt_R": 0.132701,
+   "km_over_published": 0.998,
+   "no_load_rpm_from_kt": 9232,
+   "n0_over_published": 1.005
+  }
+ },
+ {
+  "id": "ILM85x13",
+  "maker": "TQ-RoboDrive",
+  "series": "ILM",
+  "kind": "published",
+  "topology": "inner rotor, surface magnets, segmented stator",
+  "dimensions": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p4",
+   "stator_od_m": 0.085,
+   "winding_head_od_m": 0.081,
+   "pcb_od_m": 0.0834,
+   "total_length_m": 0.0269,
+   "rotor_length_m": 0.0157,
+   "rotor_bore_m": 0.052,
+   "rotor_od_m": null,
+   "stator_bore_m": null,
+   "mechanical_gap_m": null,
+   "lamination_stack_m": null,
+   "note": "Stack length is not published. The name suffix (e.g. x26) is close to it but TQ does not say so."
+  },
+  "layout": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2",
+   "pole_pairs": 10,
+   "slots": null,
+   "turns_per_coil": null,
+   "magnet_grade": null
+  },
+  "electrical_star_serial": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p3",
+   "kt_Nm_per_A_peak_phase": 0.134,
+   "kt_definition": "torque / line-current amplitude (peak of sine), star, 20 C, at rated current",
+   "R_line_line_ohm_20C": 0.22,
+   "L_line_line_H": 0.00056,
+   "motor_constant_Nm_per_sqrtW_20C": 0.33,
+   "rated_current_A_peak": 10.8,
+   "copper_loss_at_rated_W_20C": 19.3,
+   "rated_voltage_V": 48,
+   "no_load_speed_rpm_at_48V": 2938,
+   "no_load_speed_note": "TQ: 'theoretical'"
+  },
+  "torque": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2",
+   "continuous_Nm": 1.44,
+   "continuous_condition": "not stated beyond 'thermal behavior strongly dependent on installation'; stator -40..125 C",
+   "peak_Nm": 4.66,
+   "peak_definition": "torque at which T(i) falls 20% below the linear line (a saturation limit, not a thermal or a time limit)",
+   "rated_power_W": 443,
+   "max_mech_speed_rpm": 7900
+  },
+  "cogging_torque_Nm": null,
+  "no_load_loss": null,
+  "mass": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2",
+   "kit_kg": 0.4,
+   "stator_kg": null,
+   "rotor_kg": null
+  },
+  "rotor_inertia_kgm2": {
+   "value": 6.1e-05,
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2"
+  },
+  "torque_current_curve": {
+   "kind": "measured",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM85x13_Rev201.pdf p3 (T/I diagram, star-serial, 22 C)",
+   "method": "orange-pixel centroid scaled on the plot's own dashed reference lines",
+   "error": "+-1% of full scale in torque (+-1 px), +-1% in current",
+   "i_A_peak": [
+    10.8,
+    16.2,
+    21.6,
+    27.0,
+    32.4,
+    37.8,
+    43.2
+   ],
+   "T_Nm": [
+    1.442,
+    2.121,
+    2.748,
+    3.314,
+    3.829,
+    4.275,
+    4.643
+   ],
+   "peak_current_A_peak": 43.2
+  },
+  "internals_from_photo": {
+   "kind": "measured",
+   "src": "ILM85 photo, https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2 image",
+   "slots": 18,
+   "slots_error": "0: stator segment seams sit 20.8 deg apart in the photo (perspective), 20 deg is 18 slots",
+   "slots_applies": "counted on one size only; assumed the same for the other 10-pole-pair sizes",
+   "tooth_face_over_slot_pitch_at_bore": 0.675,
+   "tooth_face_error": 0.03,
+   "winding": "one coil per tooth (concentrated)",
+   "magnets": "20 separate blocks, shallow rounded top, visible gaps, glued on a thin steel ring"
+  },
+  "consistency": {
+   "kind": "computed",
+   "copper_loss_0p75_Ipk2_RLL_W": 19.25,
+   "over_published": 0.997,
+   "km_from_kt_R": 0.329885,
+   "km_over_published": 1.0,
+   "no_load_rpm_from_kt": 2962,
+   "n0_over_published": 1.008
+  }
+ },
+ {
+  "id": "ILM85x23",
+  "maker": "TQ-RoboDrive",
+  "series": "ILM",
+  "kind": "published",
+  "topology": "inner rotor, surface magnets, segmented stator",
+  "dimensions": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p4",
+   "stator_od_m": 0.085,
+   "winding_head_od_m": 0.081,
+   "pcb_od_m": 0.0834,
+   "total_length_m": 0.0369,
+   "rotor_length_m": 0.0251,
+   "rotor_bore_m": 0.052,
+   "rotor_od_m": null,
+   "stator_bore_m": null,
+   "mechanical_gap_m": null,
+   "lamination_stack_m": null,
+   "note": "Stack length is not published. The name suffix (e.g. x26) is close to it but TQ does not say so."
+  },
+  "layout": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2",
+   "pole_pairs": 10,
+   "slots": null,
+   "turns_per_coil": null,
+   "magnet_grade": null
+  },
+  "electrical_star_serial": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p3",
+   "kt_Nm_per_A_peak_phase": 0.229,
+   "kt_definition": "torque / line-current amplitude (peak of sine), star, 20 C, at rated current",
+   "R_line_line_ohm_20C": 0.3,
+   "L_line_line_H": 0.00093,
+   "motor_constant_Nm_per_sqrtW_20C": 0.48,
+   "rated_current_A_peak": 11.3,
+   "copper_loss_at_rated_W_20C": 28.7,
+   "rated_voltage_V": 48,
+   "no_load_speed_rpm_at_48V": 1728,
+   "no_load_speed_note": "TQ: 'theoretical'"
+  },
+  "torque": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2",
+   "continuous_Nm": 2.57,
+   "continuous_condition": "not stated beyond 'thermal behavior strongly dependent on installation'; stator -40..125 C",
+   "peak_Nm": 8.31,
+   "peak_definition": "torque at which T(i) falls 20% below the linear line (a saturation limit, not a thermal or a time limit)",
+   "rated_power_W": 465,
+   "max_mech_speed_rpm": 7900
+  },
+  "cogging_torque_Nm": null,
+  "no_load_loss": null,
+  "mass": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2",
+   "kit_kg": 0.62,
+   "stator_kg": null,
+   "rotor_kg": null
+  },
+  "rotor_inertia_kgm2": {
+   "value": 9.8e-05,
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2"
+  },
+  "torque_current_curve": {
+   "kind": "measured",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM85x23_Rev201.pdf p3 (T/I diagram, star-serial, 22 C)",
+   "method": "orange-pixel centroid scaled on the plot's own dashed reference lines",
+   "error": "+-1% of full scale in torque (+-1 px), +-1% in current",
+   "i_A_peak": [
+    11.3,
+    16.95,
+    22.6,
+    28.25,
+    33.9,
+    39.55,
+    45.2
+   ],
+   "T_Nm": [
+    2.562,
+    3.772,
+    4.881,
+    5.9,
+    6.817,
+    7.614,
+    8.29
+   ],
+   "peak_current_A_peak": 45.3
+  },
+  "internals_from_photo": {
+   "kind": "measured",
+   "src": "ILM85 photo, https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2 image",
+   "slots": 18,
+   "slots_error": "0: stator segment seams sit 20.8 deg apart in the photo (perspective), 20 deg is 18 slots",
+   "slots_applies": "counted on one size only; assumed the same for the other 10-pole-pair sizes",
+   "tooth_face_over_slot_pitch_at_bore": 0.675,
+   "tooth_face_error": 0.03,
+   "winding": "one coil per tooth (concentrated)",
+   "magnets": "20 separate blocks, shallow rounded top, visible gaps, glued on a thin steel ring"
+  },
+  "consistency": {
+   "kind": "computed",
+   "copper_loss_0p75_Ipk2_RLL_W": 28.73,
+   "over_published": 1.001,
+   "km_from_kt_R": 0.482774,
+   "km_over_published": 1.006,
+   "no_load_rpm_from_kt": 1733,
+   "n0_over_published": 1.003
+  }
+ },
+ {
+  "id": "ILM85x26",
+  "maker": "TQ-RoboDrive",
+  "series": "ILM",
+  "kind": "published",
+  "topology": "inner rotor, surface magnets, segmented stator",
+  "dimensions": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p4",
+   "stator_od_m": 0.085,
+   "winding_head_od_m": 0.081,
+   "pcb_od_m": 0.0834,
+   "total_length_m": 0.0403,
+   "rotor_length_m": 0.0272,
+   "rotor_bore_m": 0.052,
+   "rotor_od_m": 0.06056,
+   "stator_bore_m": 0.0616,
+   "mechanical_gap_m": 0.00052,
+   "lamination_stack_m": null,
+   "note": "Stack length is not published. The name suffix (e.g. x26) is close to it but TQ does not say so.",
+   "rotor_od_tol_m": 0.00012,
+   "stator_bore_tol_m": [
+    5e-05,
+    -0.0001
+   ],
+   "stator_shoulder_length_m": 0.027,
+   "drawing_src": "https://www.tq-group.com/filedownloads/files/products/robodrive/drawing/drawing_ilm85x26_rev.0101.pdf p1",
+   "bore_note": "61.6 is the bore of the moulded stator. In the photo the tooth steel looks flush with the moulding, so magnetic gap ~ mechanical gap; TQ does not state it.",
+   "shoulder_note": "35.5 - 8.5 mm on the drawing: length of the 85 mm cylinder. Upper bound for the lamination stack."
+  },
+  "layout": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2",
+   "pole_pairs": 10,
+   "slots": null,
+   "turns_per_coil": null,
+   "magnet_grade": null
+  },
+  "electrical_star_serial": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p3",
+   "kt_Nm_per_A_peak_phase": 0.253,
+   "kt_definition": "torque / line-current amplitude (peak of sine), star, 20 C, at rated current",
+   "R_line_line_ohm_20C": 0.32,
+   "L_line_line_H": 0.00104,
+   "motor_constant_Nm_per_sqrtW_20C": 0.52,
+   "rated_current_A_peak": 11.5,
+   "copper_loss_at_rated_W_20C": 31.7,
+   "rated_voltage_V": 48,
+   "no_load_speed_rpm_at_48V": 1560,
+   "no_load_speed_note": "TQ: 'theoretical'"
+  },
+  "torque": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2",
+   "continuous_Nm": 2.9,
+   "continuous_condition": "not stated beyond 'thermal behavior strongly dependent on installation'; stator -40..125 C",
+   "peak_Nm": 9.37,
+   "peak_definition": "torque at which T(i) falls 20% below the linear line (a saturation limit, not a thermal or a time limit)",
+   "rated_power_W": 470,
+   "max_mech_speed_rpm": 7900
+  },
+  "cogging_torque_Nm": null,
+  "no_load_loss": null,
+  "mass": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2",
+   "kit_kg": 0.67,
+   "stator_kg": null,
+   "rotor_kg": null
+  },
+  "rotor_inertia_kgm2": {
+   "value": 0.000106,
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2"
+  },
+  "torque_current_curve": {
+   "kind": "measured",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/extended_data-sheets/DRVA_DB-ILM-Kits_ILM85x26_Rev201.pdf p3 (T/I diagram, star-serial, 22 C)",
+   "method": "orange-pixel centroid scaled on the plot's own dashed reference lines",
+   "error": "+-1% of full scale in torque (+-1 px), +-1% in current",
+   "i_A_peak": [
+    11.5,
+    17.22,
+    23.0,
+    28.78,
+    34.5,
+    40.22,
+    46.0
+   ],
+   "T_Nm": [
+    2.888,
+    4.23,
+    5.481,
+    6.641,
+    7.664,
+    8.551,
+    9.336
+   ],
+   "peak_current_A_peak": 46.2
+  },
+  "internals_from_photo": {
+   "kind": "measured",
+   "src": "ILM85 photo, https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2 image",
+   "slots": 18,
+   "slots_error": "0: stator segment seams sit 20.8 deg apart in the photo (perspective), 20 deg is 18 slots",
+   "slots_applies": "counted on one size only; assumed the same for the other 10-pole-pair sizes",
+   "tooth_face_over_slot_pitch_at_bore": 0.675,
+   "tooth_face_error": 0.03,
+   "winding": "one coil per tooth (concentrated)",
+   "magnets": "20 separate blocks, shallow rounded top, visible gaps, glued on a thin steel ring"
+  },
+  "internals_from_drawing": {
+   "kind": "measured",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/drawing/drawing_ilm85x26_rev.0101.pdf p1, rotor side view, 1500 dpi",
+   "method": "magnet edges in side view at x = h sin(18k) +- w/2 cos(18k)",
+   "magnet_width_m": 0.0077,
+   "magnet_width_error_m": 0.0002,
+   "magnet_foot_radius_m": 0.0275,
+   "magnet_foot_radius_error_m": 0.0003,
+   "magnet_thickness_m": 0.0028,
+   "magnet_thickness_error_m": 0.0004,
+   "rotor_ring_thickness_m": 0.0015,
+   "rotor_ring_thickness_error_m": 0.0004,
+   "edge_x_mm": [
+    3.89,
+    4.81,
+    5.78,
+    13.01,
+    14.64,
+    20.62,
+    22.11,
+    26.49,
+    27.45,
+    29.86
+   ],
+   "drawing_scale_check": "overall width reads 59.7 mm at outer magnet corners; crown 60.56 mm is dimensioned"
+  },
+  "consistency": {
+   "kind": "computed",
+   "copper_loss_0p75_Ipk2_RLL_W": 31.74,
+   "over_published": 1.001,
+   "km_from_kt_R": 0.516434,
+   "km_over_published": 0.993,
+   "no_load_rpm_from_kt": 1569,
+   "n0_over_published": 1.006
+  }
+ },
+ {
+  "id": "ILM115x25",
+  "maker": "TQ-RoboDrive",
+  "series": "ILM",
+  "kind": "published",
+  "topology": "inner rotor, surface magnets, segmented stator",
+  "dimensions": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p4",
+   "stator_od_m": 0.115,
+   "winding_head_od_m": 0.11,
+   "pcb_od_m": 0.1124,
+   "total_length_m": 0.0387,
+   "rotor_length_m": 0.0271,
+   "rotor_bore_m": 0.074,
+   "rotor_od_m": null,
+   "stator_bore_m": null,
+   "mechanical_gap_m": null,
+   "lamination_stack_m": null,
+   "note": "Stack length is not published. The name suffix (e.g. x26) is close to it but TQ does not say so."
+  },
+  "layout": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2",
+   "pole_pairs": 15,
+   "slots": null,
+   "turns_per_coil": null,
+   "magnet_grade": null
+  },
+  "electrical_star_serial": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p3",
+   "kt_Nm_per_A_peak_phase": 0.281,
+   "kt_definition": "torque / line-current amplitude (peak of sine), star, 20 C, at rated current",
+   "R_line_line_ohm_20C": 0.14,
+   "L_line_line_H": 0.0006,
+   "motor_constant_Nm_per_sqrtW_20C": 0.87,
+   "rated_current_A_peak": 14,
+   "copper_loss_at_rated_W_20C": 20.9,
+   "rated_voltage_V": 48,
+   "no_load_speed_rpm_at_48V": 1400,
+   "no_load_speed_note": "TQ: 'theoretical'"
+  },
+  "torque": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2",
+   "continuous_Nm": 3.9,
+   "continuous_condition": "not stated beyond 'thermal behavior strongly dependent on installation'; stator -40..125 C",
+   "peak_Nm": 12.7,
+   "peak_definition": "torque at which T(i) falls 20% below the linear line (a saturation limit, not a thermal or a time limit)",
+   "rated_power_W": 570,
+   "max_mech_speed_rpm": 2800
+  },
+  "cogging_torque_Nm": null,
+  "no_load_loss": null,
+  "mass": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2",
+   "kit_kg": 1.07,
+   "stator_kg": null,
+   "rotor_kg": null
+  },
+  "rotor_inertia_kgm2": {
+   "value": 0.000393,
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM_EN_Rev0414_Web.pdf p2"
+  },
+  "consistency": {
+   "kind": "computed",
+   "copper_loss_0p75_Ipk2_RLL_W": 20.58,
+   "over_published": 0.985,
+   "km_from_kt_R": 0.867185,
+   "km_over_published": 0.997,
+   "no_load_rpm_from_kt": 1413,
+   "n0_over_published": 1.009
+  }
+ },
+ {
+  "id": "ILM-E50x08",
+  "maker": "TQ-RoboDrive",
+  "series": "ILM-E",
+  "kind": "published",
+  "topology": "inner rotor, surface magnets, segmented stator",
+  "dimensions": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p4",
+   "stator_od_m": 0.05,
+   "winding_head_od_m": 0.048,
+   "pcb_od_m": 0.0482,
+   "total_length_m": 0.01625,
+   "rotor_length_m": 0.0102,
+   "rotor_bore_m": 0.03,
+   "rotor_od_m": null,
+   "stator_bore_m": null,
+   "mechanical_gap_m": null,
+   "lamination_stack_m": null,
+   "note": "Stack length is not published. The name suffix (e.g. x26) is close to it but TQ does not say so."
+  },
+  "layout": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2",
+   "pole_pairs": 10,
+   "slots": null,
+   "turns_per_coil": null,
+   "magnet_grade": null
+  },
+  "electrical_star_serial": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p3",
+   "kt_Nm_per_A_peak_phase": 0.062,
+   "kt_definition": "torque / line-current amplitude (peak of sine), star, 20 C, at rated current",
+   "R_line_line_ohm_20C": 0.604,
+   "L_line_line_H": 0.000477,
+   "motor_constant_Nm_per_sqrtW_20C": 0.092,
+   "rated_current_A_peak": 5.19,
+   "copper_loss_at_rated_W_20C": 12.2,
+   "rated_voltage_V": 48,
+   "no_load_speed_rpm_at_48V": 6422,
+   "no_load_speed_note": "TQ: 'theoretical'"
+  },
+  "torque": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2",
+   "continuous_Nm": 0.32,
+   "continuous_condition": "not stated beyond 'thermal behavior strongly dependent on installation'; stator -40..125 C",
+   "peak_Nm": 1.03,
+   "peak_definition": "torque at which T(i) falls 20% below the linear line (a saturation limit, not a thermal or a time limit)",
+   "rated_power_W": 215,
+   "max_mech_speed_rpm": 12000
+  },
+  "cogging_torque_Nm": null,
+  "no_load_loss": null,
+  "mass": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2",
+   "kit_kg": 0.076,
+   "stator_kg": null,
+   "rotor_kg": null
+  },
+  "rotor_inertia_kgm2": {
+   "value": 5.6e-06,
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2"
+  },
+  "internals_from_photo": {
+   "kind": "measured",
+   "src": "ILM-E photo (size not legible), https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2 image",
+   "slots": 18,
+   "slots_error": "0: stator segment seams sit 20.3 deg apart in the photo (perspective), 20 deg is 18 slots",
+   "slots_applies": "counted on one size only; assumed the same for the other 10-pole-pair sizes",
+   "tooth_face_over_slot_pitch_at_bore": 0.735,
+   "tooth_face_error": 0.03,
+   "winding": "one coil per tooth (concentrated)",
+   "magnets": "20 separate blocks, shallow rounded top, visible gaps, glued on a thin steel ring"
+  },
+  "consistency": {
+   "kind": "computed",
+   "copper_loss_0p75_Ipk2_RLL_W": 12.2,
+   "over_published": 1.0,
+   "km_from_kt_R": 0.0921176,
+   "km_over_published": 1.001,
+   "no_load_rpm_from_kt": 6403,
+   "n0_over_published": 0.997
+  }
+ },
+ {
+  "id": "ILM-E50x14",
+  "maker": "TQ-RoboDrive",
+  "series": "ILM-E",
+  "kind": "published",
+  "topology": "inner rotor, surface magnets, segmented stator",
+  "dimensions": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p4",
+   "stator_od_m": 0.05,
+   "winding_head_od_m": 0.048,
+   "pcb_od_m": 0.0482,
+   "total_length_m": 0.02225,
+   "rotor_length_m": 0.0162,
+   "rotor_bore_m": 0.03,
+   "rotor_od_m": null,
+   "stator_bore_m": null,
+   "mechanical_gap_m": null,
+   "lamination_stack_m": null,
+   "note": "Stack length is not published. The name suffix (e.g. x26) is close to it but TQ does not say so."
+  },
+  "layout": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2",
+   "pole_pairs": 10,
+   "slots": null,
+   "turns_per_coil": null,
+   "magnet_grade": null
+  },
+  "electrical_star_serial": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p3",
+   "kt_Nm_per_A_peak_phase": 0.105,
+   "kt_definition": "torque / line-current amplitude (peak of sine), star, 20 C, at rated current",
+   "R_line_line_ohm_20C": 0.841,
+   "L_line_line_H": 0.000802,
+   "motor_constant_Nm_per_sqrtW_20C": 0.13,
+   "rated_current_A_peak": 5.1,
+   "copper_loss_at_rated_W_20C": 16.4,
+   "rated_voltage_V": 48,
+   "no_load_speed_rpm_at_48V": 3768,
+   "no_load_speed_note": "TQ: 'theoretical'"
+  },
+  "torque": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2",
+   "continuous_Nm": 0.53,
+   "continuous_condition": "not stated beyond 'thermal behavior strongly dependent on installation'; stator -40..125 C",
+   "peak_Nm": 1.72,
+   "peak_definition": "torque at which T(i) falls 20% below the linear line (a saturation limit, not a thermal or a time limit)",
+   "rated_power_W": 209,
+   "max_mech_speed_rpm": 12000
+  },
+  "cogging_torque_Nm": null,
+  "no_load_loss": null,
+  "mass": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2",
+   "kit_kg": 0.13475,
+   "stator_kg": null,
+   "rotor_kg": null
+  },
+  "rotor_inertia_kgm2": {
+   "value": 9.3e-06,
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2"
+  },
+  "internals_from_photo": {
+   "kind": "measured",
+   "src": "ILM-E photo (size not legible), https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2 image",
+   "slots": 18,
+   "slots_error": "0: stator segment seams sit 20.3 deg apart in the photo (perspective), 20 deg is 18 slots",
+   "slots_applies": "counted on one size only; assumed the same for the other 10-pole-pair sizes",
+   "tooth_face_over_slot_pitch_at_bore": 0.735,
+   "tooth_face_error": 0.03,
+   "winding": "one coil per tooth (concentrated)",
+   "magnets": "20 separate blocks, shallow rounded top, visible gaps, glued on a thin steel ring"
+  },
+  "consistency": {
+   "kind": "computed",
+   "copper_loss_0p75_Ipk2_RLL_W": 16.41,
+   "over_published": 1.0,
+   "km_from_kt_R": 0.132209,
+   "km_over_published": 1.017,
+   "no_load_rpm_from_kt": 3781,
+   "n0_over_published": 1.003
+  }
+ },
+ {
+  "id": "ILM-E70x10",
+  "maker": "TQ-RoboDrive",
+  "series": "ILM-E",
+  "kind": "published",
+  "topology": "inner rotor, surface magnets, segmented stator",
+  "dimensions": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p4",
+   "stator_od_m": 0.069,
+   "winding_head_od_m": 0.0672,
+   "pcb_od_m": 0.0674,
+   "total_length_m": 0.0217,
+   "rotor_length_m": 0.0122,
+   "rotor_bore_m": 0.042,
+   "rotor_od_m": null,
+   "stator_bore_m": null,
+   "mechanical_gap_m": null,
+   "lamination_stack_m": null,
+   "note": "Stack length is not published. The name suffix (e.g. x26) is close to it but TQ does not say so."
+  },
+  "layout": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2",
+   "pole_pairs": 10,
+   "slots": null,
+   "turns_per_coil": null,
+   "magnet_grade": null
+  },
+  "electrical_star_serial": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p3",
+   "kt_Nm_per_A_peak_phase": 0.112,
+   "kt_definition": "torque / line-current amplitude (peak of sine), star, 20 C, at rated current",
+   "R_line_line_ohm_20C": 0.498,
+   "L_line_line_H": 0.000886,
+   "motor_constant_Nm_per_sqrtW_20C": 0.182,
+   "rated_current_A_peak": 5.62,
+   "copper_loss_at_rated_W_20C": 11.8,
+   "rated_voltage_V": 48,
+   "no_load_speed_rpm_at_48V": 3560,
+   "no_load_speed_note": "TQ: 'theoretical'"
+  },
+  "torque": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2",
+   "continuous_Nm": 0.62,
+   "continuous_condition": "not stated beyond 'thermal behavior strongly dependent on installation'; stator -40..125 C",
+   "peak_Nm": 2.01,
+   "peak_definition": "torque at which T(i) falls 20% below the linear line (a saturation limit, not a thermal or a time limit)",
+   "rated_power_W": 231,
+   "max_mech_speed_rpm": 10000
+  },
+  "cogging_torque_Nm": null,
+  "no_load_loss": null,
+  "mass": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2",
+   "kit_kg": 0.1622,
+   "stator_kg": null,
+   "rotor_kg": null
+  },
+  "rotor_inertia_kgm2": {
+   "value": 2.32e-05,
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2"
+  },
+  "internals_from_photo": {
+   "kind": "measured",
+   "src": "ILM-E photo (size not legible), https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2 image",
+   "slots": 18,
+   "slots_error": "0: stator segment seams sit 20.3 deg apart in the photo (perspective), 20 deg is 18 slots",
+   "slots_applies": "counted on one size only; assumed the same for the other 10-pole-pair sizes",
+   "tooth_face_over_slot_pitch_at_bore": 0.735,
+   "tooth_face_error": 0.03,
+   "winding": "one coil per tooth (concentrated)",
+   "magnets": "20 separate blocks, shallow rounded top, visible gaps, glued on a thin steel ring"
+  },
+  "consistency": {
+   "kind": "computed",
+   "copper_loss_0p75_Ipk2_RLL_W": 11.8,
+   "over_published": 1.0,
+   "km_from_kt_R": 0.183262,
+   "km_over_published": 1.007,
+   "no_load_rpm_from_kt": 3544,
+   "n0_over_published": 0.996
+  }
+ },
+ {
+  "id": "ILM-E70x18",
+  "maker": "TQ-RoboDrive",
+  "series": "ILM-E",
+  "kind": "published",
+  "topology": "inner rotor, surface magnets, segmented stator",
+  "dimensions": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p4",
+   "stator_od_m": 0.069,
+   "winding_head_od_m": 0.0672,
+   "pcb_od_m": 0.0674,
+   "total_length_m": 0.0297,
+   "rotor_length_m": 0.0208,
+   "rotor_bore_m": 0.042,
+   "rotor_od_m": null,
+   "stator_bore_m": null,
+   "mechanical_gap_m": null,
+   "lamination_stack_m": null,
+   "note": "Stack length is not published. The name suffix (e.g. x26) is close to it but TQ does not say so."
+  },
+  "layout": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2",
+   "pole_pairs": 10,
+   "slots": null,
+   "turns_per_coil": null,
+   "magnet_grade": null
+  },
+  "electrical_star_serial": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p3",
+   "kt_Nm_per_A_peak_phase": 0.198,
+   "kt_definition": "torque / line-current amplitude (peak of sine), star, 20 C, at rated current",
+   "R_line_line_ohm_20C": 0.713,
+   "L_line_line_H": 0.001454,
+   "motor_constant_Nm_per_sqrtW_20C": 0.271,
+   "rated_current_A_peak": 6.14,
+   "copper_loss_at_rated_W_20C": 20.2,
+   "rated_voltage_V": 48,
+   "no_load_speed_rpm_at_48V": 1992,
+   "no_load_speed_note": "TQ: 'theoretical'"
+  },
+  "torque": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2",
+   "continuous_Nm": 1.2,
+   "continuous_condition": "not stated beyond 'thermal behavior strongly dependent on installation'; stator -40..125 C",
+   "peak_Nm": 3.92,
+   "peak_definition": "torque at which T(i) falls 20% below the linear line (a saturation limit, not a thermal or a time limit)",
+   "rated_power_W": 251,
+   "max_mech_speed_rpm": 10000
+  },
+  "cogging_torque_Nm": null,
+  "no_load_loss": null,
+  "mass": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2",
+   "kit_kg": 0.292,
+   "stator_kg": null,
+   "rotor_kg": null
+  },
+  "rotor_inertia_kgm2": {
+   "value": 3.27e-05,
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2"
+  },
+  "internals_from_photo": {
+   "kind": "measured",
+   "src": "ILM-E photo (size not legible), https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2 image",
+   "slots": 18,
+   "slots_error": "0: stator segment seams sit 20.3 deg apart in the photo (perspective), 20 deg is 18 slots",
+   "slots_applies": "counted on one size only; assumed the same for the other 10-pole-pair sizes",
+   "tooth_face_over_slot_pitch_at_bore": 0.735,
+   "tooth_face_error": 0.03,
+   "winding": "one coil per tooth (concentrated)",
+   "magnets": "20 separate blocks, shallow rounded top, visible gaps, glued on a thin steel ring"
+  },
+  "consistency": {
+   "kind": "computed",
+   "copper_loss_0p75_Ipk2_RLL_W": 20.16,
+   "over_published": 0.998,
+   "km_from_kt_R": 0.270763,
+   "km_over_published": 0.999,
+   "no_load_rpm_from_kt": 2005,
+   "n0_over_published": 1.006
+  }
+ },
+ {
+  "id": "ILM-E85x13",
+  "maker": "TQ-RoboDrive",
+  "series": "ILM-E",
+  "kind": "published",
+  "topology": "inner rotor, surface magnets, segmented stator",
+  "dimensions": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p4",
+   "stator_od_m": 0.085,
+   "winding_head_od_m": 0.0828,
+   "pcb_od_m": 0.0834,
+   "total_length_m": 0.0257,
+   "rotor_length_m": 0.0158,
+   "rotor_bore_m": 0.052,
+   "rotor_od_m": null,
+   "stator_bore_m": null,
+   "mechanical_gap_m": null,
+   "lamination_stack_m": null,
+   "note": "Stack length is not published. The name suffix (e.g. x26) is close to it but TQ does not say so."
+  },
+  "layout": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2",
+   "pole_pairs": 10,
+   "slots": null,
+   "turns_per_coil": null,
+   "magnet_grade": null
+  },
+  "electrical_star_serial": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p3",
+   "kt_Nm_per_A_peak_phase": 0.141,
+   "kt_definition": "torque / line-current amplitude (peak of sine), star, 20 C, at rated current",
+   "R_line_line_ohm_20C": 0.228,
+   "L_line_line_H": 0.000566,
+   "motor_constant_Nm_per_sqrtW_20C": 0.342,
+   "rated_current_A_peak": 9.79,
+   "copper_loss_at_rated_W_20C": 16.4,
+   "rated_voltage_V": 48,
+   "no_load_speed_rpm_at_48V": 2810,
+   "no_load_speed_note": "TQ: 'theoretical'"
+  },
+  "torque": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2",
+   "continuous_Nm": 1.37,
+   "continuous_condition": "not stated beyond 'thermal behavior strongly dependent on installation'; stator -40..125 C",
+   "peak_Nm": 4.43,
+   "peak_definition": "torque at which T(i) falls 20% below the linear line (a saturation limit, not a thermal or a time limit)",
+   "rated_power_W": 404,
+   "max_mech_speed_rpm": 7900
+  },
+  "cogging_torque_Nm": null,
+  "no_load_loss": null,
+  "mass": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2",
+   "kit_kg": 0.356,
+   "stator_kg": null,
+   "rotor_kg": null
+  },
+  "rotor_inertia_kgm2": {
+   "value": 6.21e-05,
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2"
+  },
+  "internals_from_photo": {
+   "kind": "measured",
+   "src": "ILM-E photo (size not legible), https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2 image",
+   "slots": 18,
+   "slots_error": "0: stator segment seams sit 20.3 deg apart in the photo (perspective), 20 deg is 18 slots",
+   "slots_applies": "counted on one size only; assumed the same for the other 10-pole-pair sizes",
+   "tooth_face_over_slot_pitch_at_bore": 0.735,
+   "tooth_face_error": 0.03,
+   "winding": "one coil per tooth (concentrated)",
+   "magnets": "20 separate blocks, shallow rounded top, visible gaps, glued on a thin steel ring"
+  },
+  "consistency": {
+   "kind": "computed",
+   "copper_loss_0p75_Ipk2_RLL_W": 16.39,
+   "over_published": 0.999,
+   "km_from_kt_R": 0.340974,
+   "km_over_published": 0.997,
+   "no_load_rpm_from_kt": 2815,
+   "n0_over_published": 1.002
+  }
+ },
+ {
+  "id": "ILM-E85x23",
+  "maker": "TQ-RoboDrive",
+  "series": "ILM-E",
+  "kind": "published",
+  "topology": "inner rotor, surface magnets, segmented stator",
+  "dimensions": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p4",
+   "stator_od_m": 0.085,
+   "winding_head_od_m": 0.0828,
+   "pcb_od_m": 0.0834,
+   "total_length_m": 0.0357,
+   "rotor_length_m": 0.0252,
+   "rotor_bore_m": 0.052,
+   "rotor_od_m": null,
+   "stator_bore_m": null,
+   "mechanical_gap_m": null,
+   "lamination_stack_m": null,
+   "note": "Stack length is not published. The name suffix (e.g. x26) is close to it but TQ does not say so."
+  },
+  "layout": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2",
+   "pole_pairs": 10,
+   "slots": null,
+   "turns_per_coil": null,
+   "magnet_grade": null
+  },
+  "electrical_star_serial": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p3",
+   "kt_Nm_per_A_peak_phase": 0.247,
+   "kt_definition": "torque / line-current amplitude (peak of sine), star, 20 C, at rated current",
+   "R_line_line_ohm_20C": 0.322,
+   "L_line_line_H": 0.000938,
+   "motor_constant_Nm_per_sqrtW_20C": 0.503,
+   "rated_current_A_peak": 10.5,
+   "copper_loss_at_rated_W_20C": 26.7,
+   "rated_voltage_V": 48,
+   "no_load_speed_rpm_at_48V": 1606,
+   "no_load_speed_note": "TQ: 'theoretical'"
+  },
+  "torque": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2",
+   "continuous_Nm": 2.58,
+   "continuous_condition": "not stated beyond 'thermal behavior strongly dependent on installation'; stator -40..125 C",
+   "peak_Nm": 8.31,
+   "peak_definition": "torque at which T(i) falls 20% below the linear line (a saturation limit, not a thermal or a time limit)",
+   "rated_power_W": 433,
+   "max_mech_speed_rpm": 7900
+  },
+  "cogging_torque_Nm": null,
+  "no_load_loss": null,
+  "mass": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2",
+   "kit_kg": 0.6298,
+   "stator_kg": null,
+   "rotor_kg": null
+  },
+  "rotor_inertia_kgm2": {
+   "value": 0.000108,
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2"
+  },
+  "internals_from_photo": {
+   "kind": "measured",
+   "src": "ILM-E photo (size not legible), https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2 image",
+   "slots": 18,
+   "slots_error": "0: stator segment seams sit 20.3 deg apart in the photo (perspective), 20 deg is 18 slots",
+   "slots_applies": "counted on one size only; assumed the same for the other 10-pole-pair sizes",
+   "tooth_face_over_slot_pitch_at_bore": 0.735,
+   "tooth_face_error": 0.03,
+   "winding": "one coil per tooth (concentrated)",
+   "magnets": "20 separate blocks, shallow rounded top, visible gaps, glued on a thin steel ring"
+  },
+  "consistency": {
+   "kind": "computed",
+   "copper_loss_0p75_Ipk2_RLL_W": 26.63,
+   "over_published": 0.997,
+   "km_from_kt_R": 0.502618,
+   "km_over_published": 0.999,
+   "no_load_rpm_from_kt": 1607,
+   "n0_over_published": 1.001
+  }
+ },
+ {
+  "id": "ILM-E85x26",
+  "maker": "TQ-RoboDrive",
+  "series": "ILM-E",
+  "kind": "published",
+  "topology": "inner rotor, surface magnets, segmented stator",
+  "dimensions": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p4",
+   "stator_od_m": 0.085,
+   "winding_head_od_m": 0.0828,
+   "pcb_od_m": 0.0834,
+   "total_length_m": 0.0387,
+   "rotor_length_m": 0.0272,
+   "rotor_bore_m": 0.052,
+   "rotor_od_m": null,
+   "stator_bore_m": null,
+   "mechanical_gap_m": null,
+   "lamination_stack_m": null,
+   "note": "Stack length is not published. The name suffix (e.g. x26) is close to it but TQ does not say so."
+  },
+  "layout": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2",
+   "pole_pairs": 10,
+   "slots": null,
+   "turns_per_coil": null,
+   "magnet_grade": null
+  },
+  "electrical_star_serial": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p3",
+   "kt_Nm_per_A_peak_phase": 0.271,
+   "kt_definition": "torque / line-current amplitude (peak of sine), star, 20 C, at rated current",
+   "R_line_line_ohm_20C": 0.351,
+   "L_line_line_H": 0.001042,
+   "motor_constant_Nm_per_sqrtW_20C": 0.528,
+   "rated_current_A_peak": 10.6,
+   "copper_loss_at_rated_W_20C": 29.6,
+   "rated_voltage_V": 48,
+   "no_load_speed_rpm_at_48V": 1464,
+   "no_load_speed_note": "TQ: 'theoretical'"
+  },
+  "torque": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2",
+   "continuous_Nm": 2.84,
+   "continuous_condition": "not stated beyond 'thermal behavior strongly dependent on installation'; stator -40..125 C",
+   "peak_Nm": 9.2,
+   "peak_definition": "torque at which T(i) falls 20% below the linear line (a saturation limit, not a thermal or a time limit)",
+   "rated_power_W": 436,
+   "max_mech_speed_rpm": 7900
+  },
+  "cogging_torque_Nm": null,
+  "no_load_loss": null,
+  "mass": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2",
+   "kit_kg": 0.712,
+   "stator_kg": null,
+   "rotor_kg": null
+  },
+  "rotor_inertia_kgm2": {
+   "value": 0.0001286,
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2"
+  },
+  "internals_from_photo": {
+   "kind": "measured",
+   "src": "ILM-E photo (size not legible), https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2 image",
+   "slots": 18,
+   "slots_error": "0: stator segment seams sit 20.3 deg apart in the photo (perspective), 20 deg is 18 slots",
+   "slots_applies": "counted on one size only; assumed the same for the other 10-pole-pair sizes",
+   "tooth_face_over_slot_pitch_at_bore": 0.735,
+   "tooth_face_error": 0.03,
+   "winding": "one coil per tooth (concentrated)",
+   "magnets": "20 separate blocks, shallow rounded top, visible gaps, glued on a thin steel ring"
+  },
+  "consistency": {
+   "kind": "computed",
+   "copper_loss_0p75_Ipk2_RLL_W": 29.58,
+   "over_published": 0.999,
+   "km_from_kt_R": 0.528184,
+   "km_over_published": 1.0,
+   "no_load_rpm_from_kt": 1465,
+   "n0_over_published": 1.001
+  }
+ },
+ {
+  "id": "ILM-E85x30",
+  "maker": "TQ-RoboDrive",
+  "series": "ILM-E",
+  "kind": "published",
+  "topology": "inner rotor, surface magnets, segmented stator",
+  "dimensions": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p4",
+   "stator_od_m": 0.085,
+   "winding_head_od_m": 0.0828,
+   "pcb_od_m": 0.0834,
+   "total_length_m": 0.0427,
+   "rotor_length_m": 0.0312,
+   "rotor_bore_m": 0.052,
+   "rotor_od_m": null,
+   "stator_bore_m": null,
+   "mechanical_gap_m": null,
+   "lamination_stack_m": null,
+   "note": "Stack length is not published. The name suffix (e.g. x26) is close to it but TQ does not say so."
+  },
+  "layout": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2",
+   "pole_pairs": 10,
+   "slots": null,
+   "turns_per_coil": null,
+   "magnet_grade": null
+  },
+  "electrical_star_serial": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p3",
+   "kt_Nm_per_A_peak_phase": 0.309,
+   "kt_definition": "torque / line-current amplitude (peak of sine), star, 20 C, at rated current",
+   "R_line_line_ohm_20C": 0.389,
+   "L_line_line_H": 0.001191,
+   "motor_constant_Nm_per_sqrtW_20C": 0.571,
+   "rated_current_A_peak": 10.8,
+   "copper_loss_at_rated_W_20C": 33.9,
+   "rated_voltage_V": 48,
+   "no_load_speed_rpm_at_48V": 1286,
+   "no_load_speed_note": "TQ: 'theoretical'"
+  },
+  "torque": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2",
+   "continuous_Nm": 3.3,
+   "continuous_condition": "not stated beyond 'thermal behavior strongly dependent on installation'; stator -40..125 C",
+   "peak_Nm": 10.6,
+   "peak_definition": "torque at which T(i) falls 20% below the linear line (a saturation limit, not a thermal or a time limit)",
+   "rated_power_W": 444,
+   "max_mech_speed_rpm": 7900
+  },
+  "cogging_torque_Nm": null,
+  "no_load_loss": null,
+  "mass": {
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2",
+   "kit_kg": 0.822,
+   "stator_kg": null,
+   "rotor_kg": null
+  },
+  "rotor_inertia_kgm2": {
+   "value": 0.000148,
+   "kind": "published",
+   "src": "https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2"
+  },
+  "internals_from_photo": {
+   "kind": "measured",
+   "src": "ILM-E photo (size not legible), https://www.tq-group.com/filedownloads/files/products/robodrive/data-sheets/en/DRVA_DB_Servo-Kits_ILM-E_EN_Rev0107_Web.pdf p2 image",
+   "slots": 18,
+   "slots_error": "0: stator segment seams sit 20.3 deg apart in the photo (perspective), 20 deg is 18 slots",
+   "slots_applies": "counted on one size only; assumed the same for the other 10-pole-pair sizes",
+   "tooth_face_over_slot_pitch_at_bore": 0.735,
+   "tooth_face_error": 0.03,
+   "winding": "one coil per tooth (concentrated)",
+   "magnets": "20 separate blocks, shallow rounded top, visible gaps, glued on a thin steel ring"
+  },
+  "consistency": {
+   "kind": "computed",
+   "copper_loss_0p75_Ipk2_RLL_W": 34.03,
+   "over_published": 1.004,
+   "km_from_kt_R": 0.572075,
+   "km_over_published": 1.002,
+   "no_load_rpm_from_kt": 1285,
+   "n0_over_published": 0.999
+  }
+ },
+ {
+  "id": "EC frameless DT 85 M",
+  "maker": "maxon",
+  "part_number": "740953",
+  "kind": "published",
+  "topology": "inner rotor, surface magnets, potted segmented stator",
+  "dimensions": {
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9388899303454/ec-frameless-dt-en-03-2025.pdf p9-10",
+   "stator_od_m": 0.085,
+   "stator_od_note": "lamination diameter; the potted unit is larger",
+   "total_length_m": 0.033,
+   "lamination_stack_m": null,
+   "rotor_bore_m": 0.047
+  },
+  "internals_from_cad": {
+   "kind": "measured",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9060597268510/STEP-740953.zip (STEP_740953.stp)",
+   "method": "face radii and plane distances read from maxon's STEP model; the maker's own CAD, which may be simplified",
+   "error_m": 5e-05,
+   "magnets": 20,
+   "magnet_width_m": 0.0078,
+   "magnet_back_flat_radius_m": 0.02608,
+   "magnet_top_radius_m": 0.028315,
+   "magnet_crown_radius_m": 0.028355,
+   "magnet_thickness_centre_m": 0.002275,
+   "rotor_ring_across_flats_radius_m": 0.026015,
+   "rotor_ring_inner_radius_m": 0.0235,
+   "stator_bore_radius_m": 0.028715,
+   "mechanical_gap_m": 0.00036,
+   "magnet_length_m": 0.01402
+  },
+  "layout": {
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9569224228894/Catalog-Page-EC-Frameless-DT-85-M-2026-EN.pdf",
+   "pole_pairs": 10,
+   "slots": null,
+   "turns_per_coil": null,
+   "magnet_grade": null
+  },
+  "internals_from_photo": {
+   "kind": "measured",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9451256479774/Brochure-EC-frameless-DT-06-25-EN.pdf p2 photo (size not named)",
+   "slots": 18,
+   "slots_error": "ellipse fit of 7 visible teeth: rms 4.3 px at 18, 5.0 at 21, 8.5 at 24. 18 is likely, 21 not excluded by the photo alone",
+   "tooth_face_over_slot_pitch_at_bore": 0.68,
+   "tooth_face_error": 0.02,
+   "tooth_tip": "flat, not concentric: the potting bore leaves crescents at the tooth ends",
+   "winding": "'single tooth winding' (maxon)"
+  },
+  "electrical_catalogue": {
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9569224228894/Catalog-Page-EC-Frameless-DT-85-M-2026-EN.pdf",
+   "kt_Nm_per_A": 0.134,
+   "kt_definition": "block (six-step) commutation, DC current; NOT per sine amplitude",
+   "R_line_line_ohm": 0.16,
+   "R_temperature_C": null,
+   "L_line_line_H": 0.000367,
+   "nominal_voltage_V": 48,
+   "no_load_speed_rpm": 3410,
+   "no_load_current_A": 0.283,
+   "no_load_input_W": 13.584,
+   "no_load_input_note": "computed V x I0: iron, magnet, friction and copper together",
+   "max_efficiency": 0.939
+  },
+  "electrical_foc": {
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9388899303454/ec-frameless-dt-en-03-2025.pdf p9-10",
+   "motor_constant_Nm_per_sqrtW": 0.353,
+   "nominal_torque_Nm": 1.8,
+   "nominal_current_A_peak": 15.3,
+   "current_note": "amplitude: shown by the reconciliation below, not stated by maxon",
+   "kt_Nm_per_A_peak_phase_computed": 0.122283
+  },
+  "torque": {
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9569224228894/Catalog-Page-EC-Frameless-DT-85-M-2026-EN.pdf ; https://www.maxongroup.com/medias/sys_master/root/9388899303454/ec-frameless-dt-en-03-2025.pdf",
+   "continuous_Nm": 2.19,
+   "continuous_current_A": 14.3,
+   "continuous_condition": "block commutation, winding 155 C max, housing-ambient 1.1 K/W (aluminium housing on aluminium plate)",
+   "continuous_FOC_with_heat_sink_Nm": 2.11,
+   "peak_30pct_linearity_Nm": 5.37,
+   "peak_30pct_current_A": 57.4,
+   "peak_1s_Nm": 9.58,
+   "peak_1s_current_A": 180
+  },
+  "thermal": {
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9569224228894/Catalog-Page-EC-Frameless-DT-85-M-2026-EN.pdf",
+   "Rth_winding_housing_K_per_W": 0.3,
+   "Rth_housing_ambient_K_per_W": 1.1,
+   "tau_winding_s": 21,
+   "tau_motor_s": 810,
+   "max_winding_C": 155
+  },
+  "cogging_torque_Nm": {
+   "value": 0.04,
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9451256479774/Brochure-EC-frameless-DT-06-25-EN.pdf p4",
+   "note": "'typical', peak or peak-to-peak not stated; 'depends on the assembly'"
+  },
+  "mass": {
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9388899303454/ec-frameless-dt-en-03-2025.pdf p9-10",
+   "for_integration_kg": 0.517,
+   "rotor_kg": 0.098,
+   "stator_kg": 0.421,
+   "stator_note": "'other' stator mass: no flange, no cables"
+  },
+  "rotor_inertia_kgm2": {
+   "value": 6.5e-05,
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9569224228894/Catalog-Page-EC-Frameless-DT-85-M-2026-EN.pdf"
+  },
+  "consistency": {
+   "kind": "computed",
+   "kt_block_from_foc_km": 0.134836,
+   "over_published": 1.006,
+   "relation": "kt_block = (2*sqrt(3)/pi) * kt_peak = 1.103 * kt_peak"
+  }
+ },
+ {
+  "id": "EC frameless DT 85 L",
+  "maker": "maxon",
+  "part_number": "759875",
+  "kind": "published",
+  "topology": "inner rotor, surface magnets, potted segmented stator",
+  "dimensions": {
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9388899303454/ec-frameless-dt-en-03-2025.pdf p9-10",
+   "stator_od_m": 0.085,
+   "stator_od_note": "lamination diameter; the potted unit is larger",
+   "total_length_m": 0.043,
+   "lamination_stack_m": null,
+   "rotor_bore_m": 0.047
+  },
+  "internals_from_cad": {
+   "kind": "measured",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9060597563422/STEP-759875.zip (STEP_759875.stp)",
+   "method": "face radii and plane distances read from maxon's STEP model; the maker's own CAD, which may be simplified",
+   "error_m": 5e-05,
+   "magnets": 20,
+   "magnet_width_m": 0.0078,
+   "magnet_back_flat_radius_m": 0.02608,
+   "magnet_top_radius_m": 0.028315,
+   "magnet_crown_radius_m": 0.028355,
+   "magnet_thickness_centre_m": 0.002275,
+   "rotor_ring_across_flats_radius_m": 0.026015,
+   "rotor_ring_inner_radius_m": 0.0235,
+   "stator_bore_radius_m": 0.028715,
+   "mechanical_gap_m": 0.00036,
+   "magnet_length_m": 0.024
+  },
+  "layout": {
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9569224458270/Catalog-Page-EC-Frameless-DT-85-L-2026-EN.pdf",
+   "pole_pairs": 10,
+   "slots": null,
+   "turns_per_coil": null,
+   "magnet_grade": null
+  },
+  "internals_from_photo": {
+   "kind": "measured",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9451256479774/Brochure-EC-frameless-DT-06-25-EN.pdf p2 photo (size not named)",
+   "slots": 18,
+   "slots_error": "ellipse fit of 7 visible teeth: rms 4.3 px at 18, 5.0 at 21, 8.5 at 24. 18 is likely, 21 not excluded by the photo alone",
+   "tooth_face_over_slot_pitch_at_bore": 0.68,
+   "tooth_face_error": 0.02,
+   "tooth_tip": "flat, not concentric: the potting bore leaves crescents at the tooth ends",
+   "winding": "'single tooth winding' (maxon)"
+  },
+  "electrical_catalogue": {
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9569224458270/Catalog-Page-EC-Frameless-DT-85-L-2026-EN.pdf",
+   "kt_Nm_per_A": 0.238,
+   "kt_definition": "block (six-step) commutation, DC current; NOT per sine amplitude",
+   "R_line_line_ohm": 0.218,
+   "R_temperature_C": null,
+   "L_line_line_H": 0.000586,
+   "nominal_voltage_V": 48,
+   "no_load_speed_rpm": 1920,
+   "no_load_current_A": 0.204,
+   "no_load_input_W": 9.792,
+   "no_load_input_note": "computed V x I0: iron, magnet, friction and copper together",
+   "max_efficiency": 0.939
+  },
+  "electrical_foc": {
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9388899303454/ec-frameless-dt-en-03-2025.pdf p9-10",
+   "motor_constant_Nm_per_sqrtW": 0.533,
+   "nominal_torque_Nm": 2.98,
+   "nominal_current_A_peak": 14.1,
+   "current_note": "amplitude: shown by the reconciliation below, not stated by maxon",
+   "kt_Nm_per_A_peak_phase_computed": 0.215519
+  },
+  "torque": {
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9569224458270/Catalog-Page-EC-Frameless-DT-85-L-2026-EN.pdf ; https://www.maxongroup.com/medias/sys_master/root/9388899303454/ec-frameless-dt-en-03-2025.pdf",
+   "continuous_Nm": 3.59,
+   "continuous_current_A": 13.4,
+   "continuous_condition": "block commutation, winding 155 C max, housing-ambient 1.0 K/W (aluminium housing on aluminium plate)",
+   "continuous_FOC_with_heat_sink_Nm": 3.42,
+   "peak_30pct_linearity_Nm": 9.63,
+   "peak_30pct_current_A": 57.8,
+   "peak_1s_Nm": 17.2,
+   "peak_1s_current_A": 180
+  },
+  "thermal": {
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9569224458270/Catalog-Page-EC-Frameless-DT-85-L-2026-EN.pdf",
+   "Rth_winding_housing_K_per_W": 0.205,
+   "Rth_housing_ambient_K_per_W": 1.0,
+   "tau_winding_s": 20,
+   "tau_motor_s": 760,
+   "max_winding_C": 155
+  },
+  "cogging_torque_Nm": {
+   "value": 0.061,
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9451256479774/Brochure-EC-frameless-DT-06-25-EN.pdf p4",
+   "note": "'typical', peak or peak-to-peak not stated; 'depends on the assembly'"
+  },
+  "mass": {
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9388899303454/ec-frameless-dt-en-03-2025.pdf p9-10",
+   "for_integration_kg": 0.765,
+   "rotor_kg": 0.153,
+   "stator_kg": 0.614,
+   "stator_note": "'other' stator mass: no flange, no cables"
+  },
+  "rotor_inertia_kgm2": {
+   "value": 0.000103,
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9569224458270/Catalog-Page-EC-Frameless-DT-85-L-2026-EN.pdf"
+  },
+  "consistency": {
+   "kind": "computed",
+   "kt_block_from_foc_km": 0.237644,
+   "over_published": 0.999,
+   "relation": "kt_block = (2*sqrt(3)/pi) * kt_peak = 1.103 * kt_peak"
+  }
+ },
+ {
+  "id": "EC frameless DT 65 S",
+  "maker": "maxon",
+  "part_number": "783327",
+  "kind": "published",
+  "topology": "inner rotor, surface magnets, potted segmented stator",
+  "dimensions": {
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9388899303454/ec-frameless-dt-en-03-2025.pdf p9-10",
+   "stator_od_m": 0.065,
+   "stator_od_note": "lamination diameter; the potted unit is larger",
+   "total_length_m": 0.025,
+   "lamination_stack_m": null,
+   "rotor_bore_m": 0.0355
+  },
+  "internals_from_cad": {
+   "kind": "measured",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9235151978526/783327-02-2024.zip (783327_9112534_DT65S.stp)",
+   "method": "face radii and plane distances read from maxon's STEP model; the maker's own CAD, which may be simplified",
+   "error_m": 5e-05,
+   "magnets": 20,
+   "magnet_width_m": 0.0059,
+   "magnet_back_flat_radius_m": 0.019275,
+   "magnet_crown_radius_m": 0.02165,
+   "magnet_thickness_centre_m": 0.002375,
+   "magnet_length_m": 0.011,
+   "rotor_ring_inner_radius_m": 0.01775,
+   "stator_bore_radius_m": 0.02187,
+   "mechanical_gap_m": 0.00022
+  },
+  "layout": {
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9569223770142/Catalog-Page-EC-Frameless-DT-65-S-2026-EN.pdf",
+   "pole_pairs": 10,
+   "slots": null,
+   "turns_per_coil": null,
+   "magnet_grade": null
+  },
+  "internals_from_photo": {
+   "kind": "measured",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9451256479774/Brochure-EC-frameless-DT-06-25-EN.pdf p2 photo (size not named)",
+   "slots": 18,
+   "slots_error": "ellipse fit of 7 visible teeth: rms 4.3 px at 18, 5.0 at 21, 8.5 at 24. 18 is likely, 21 not excluded by the photo alone",
+   "tooth_face_over_slot_pitch_at_bore": 0.68,
+   "tooth_face_error": 0.02,
+   "tooth_tip": "flat, not concentric: the potting bore leaves crescents at the tooth ends",
+   "winding": "'single tooth winding' (maxon)"
+  },
+  "electrical_catalogue": {
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9569223770142/Catalog-Page-EC-Frameless-DT-65-S-2026-EN.pdf",
+   "kt_Nm_per_A": 0.0997,
+   "kt_definition": "block (six-step) commutation, DC current; NOT per sine amplitude",
+   "R_line_line_ohm": 0.332,
+   "R_temperature_C": null,
+   "L_line_line_H": 0.000458,
+   "nominal_voltage_V": 48,
+   "no_load_speed_rpm": 4570,
+   "no_load_current_A": 0.204,
+   "no_load_input_W": 9.792,
+   "no_load_input_note": "computed V x I0: iron, magnet, friction and copper together",
+   "max_efficiency": 0.926
+  },
+  "electrical_foc": {
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9388899303454/ec-frameless-dt-en-03-2025.pdf p9-10",
+   "motor_constant_Nm_per_sqrtW": 0.181,
+   "nominal_torque_Nm": 0.734,
+   "nominal_current_A_peak": 8.32,
+   "current_note": "amplitude: shown by the reconciliation below, not stated by maxon",
+   "kt_Nm_per_A_peak_phase_computed": 0.0903188
+  },
+  "torque": {
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9569223770142/Catalog-Page-EC-Frameless-DT-65-S-2026-EN.pdf ; https://www.maxongroup.com/medias/sys_master/root/9388899303454/ec-frameless-dt-en-03-2025.pdf",
+   "continuous_Nm": 0.978,
+   "continuous_current_A": 8.48,
+   "continuous_condition": "block commutation, winding 155 C max, housing-ambient 1.6 K/W (aluminium housing on aluminium plate)",
+   "continuous_FOC_with_heat_sink_Nm": 0.91,
+   "peak_30pct_linearity_Nm": 2.63,
+   "peak_30pct_current_A": 37.8,
+   "peak_1s_Nm": 3.53,
+   "peak_1s_current_A": 82.9
+  },
+  "thermal": {
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9569223770142/Catalog-Page-EC-Frameless-DT-65-S-2026-EN.pdf",
+   "Rth_winding_housing_K_per_W": 0.379,
+   "Rth_housing_ambient_K_per_W": 1.6,
+   "tau_winding_s": 12.1,
+   "tau_motor_s": 1330,
+   "max_winding_C": 155
+  },
+  "cogging_torque_Nm": {
+   "value": 0.016,
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9451256479774/Brochure-EC-frameless-DT-06-25-EN.pdf p4",
+   "note": "'typical', peak or peak-to-peak not stated; 'depends on the assembly'"
+  },
+  "mass": {
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9388899303454/ec-frameless-dt-en-03-2025.pdf p9-10",
+   "for_integration_kg": 0.219,
+   "rotor_kg": 0.044,
+   "stator_kg": 0.175,
+   "stator_note": "'other' stator mass: no flange, no cables"
+  },
+  "rotor_inertia_kgm2": {
+   "value": 1.7e-05,
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9569223770142/Catalog-Page-EC-Frameless-DT-65-S-2026-EN.pdf"
+  },
+  "consistency": {
+   "kind": "computed",
+   "kt_block_from_foc_km": 0.0995907,
+   "over_published": 0.999,
+   "relation": "kt_block = (2*sqrt(3)/pi) * kt_peak = 1.103 * kt_peak"
+  }
+ },
+ {
+  "id": "EC frameless DT 50 M",
+  "maker": "maxon",
+  "part_number": "758031",
+  "kind": "published",
+  "topology": "inner rotor, surface magnets, potted segmented stator",
+  "dimensions": {
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9388899303454/ec-frameless-dt-en-03-2025.pdf p9-10",
+   "stator_od_m": 0.05,
+   "stator_od_note": "lamination diameter; the potted unit is larger",
+   "total_length_m": 0.027,
+   "lamination_stack_m": null,
+   "rotor_bore_m": 0.028
+  },
+  "internals_from_cad": {
+   "kind": "measured",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/8965339807774/STEP-758031-V2.zip (STEP_758031.stp)",
+   "method": "face radii and plane distances read from maxon's STEP model; the maker's own CAD, which may be simplified",
+   "error_m": 5e-05,
+   "magnets": null,
+   "magnet_width_m": null,
+   "magnet_crown_radius_m": 0.017275,
+   "magnet_thickness_centre_m": null,
+   "rotor_ring_inner_radius_m": 0.014,
+   "magnet_length_m": 0.0153,
+   "stator_bore_radius_m": 0.0177,
+   "mechanical_gap_m": 0.000425,
+   "note": "rotor is a plain cylinder in this CAD: treat its OD as an envelope"
+  },
+  "layout": {
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9569223311390/Catalog-Page-EC-Frameless-DT-50-M-758031-2026-EN.pdf",
+   "pole_pairs": 10,
+   "slots": null,
+   "turns_per_coil": null,
+   "magnet_grade": null
+  },
+  "internals_from_photo": {
+   "kind": "measured",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9451256479774/Brochure-EC-frameless-DT-06-25-EN.pdf p2 photo (size not named)",
+   "slots": 18,
+   "slots_error": "ellipse fit of 7 visible teeth: rms 4.3 px at 18, 5.0 at 21, 8.5 at 24. 18 is likely, 21 not excluded by the photo alone",
+   "tooth_face_over_slot_pitch_at_bore": 0.68,
+   "tooth_face_error": 0.02,
+   "tooth_tip": "flat, not concentric: the potting bore leaves crescents at the tooth ends",
+   "winding": "'single tooth winding' (maxon)"
+  },
+  "electrical_catalogue": {
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9569223311390/Catalog-Page-EC-Frameless-DT-50-M-758031-2026-EN.pdf",
+   "kt_Nm_per_A": 0.105,
+   "kt_definition": "block (six-step) commutation, DC current; NOT per sine amplitude",
+   "R_line_line_ohm": 0.748,
+   "R_temperature_C": null,
+   "L_line_line_H": 0.000571,
+   "nominal_voltage_V": 48,
+   "no_load_speed_rpm": 4330,
+   "no_load_current_A": 0.109,
+   "no_load_input_W": 5.232,
+   "no_load_input_note": "computed V x I0: iron, magnet, friction and copper together",
+   "max_efficiency": 0.919
+  },
+  "electrical_foc": {
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9388899303454/ec-frameless-dt-en-03-2025.pdf p9-10",
+   "motor_constant_Nm_per_sqrtW": 0.126,
+   "nominal_torque_Nm": 0.458,
+   "nominal_current_A_peak": 4.9,
+   "current_note": "amplitude: shown by the reconciliation below, not stated by maxon",
+   "kt_Nm_per_A_peak_phase_computed": 0.0943739
+  },
+  "torque": {
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9569223311390/Catalog-Page-EC-Frameless-DT-50-M-758031-2026-EN.pdf ; https://www.maxongroup.com/medias/sys_master/root/9388899303454/ec-frameless-dt-en-03-2025.pdf",
+   "continuous_Nm": 0.6,
+   "continuous_current_A": 5.16,
+   "continuous_condition": "block commutation, winding 155 C max, housing-ambient 2.8 K/W (aluminium housing on aluminium plate)",
+   "continuous_FOC_with_heat_sink_Nm": 0.55,
+   "peak_30pct_linearity_Nm": 2.12,
+   "peak_30pct_current_A": 28.8,
+   "peak_1s_Nm": 2.41,
+   "peak_1s_current_A": 40
+  },
+  "thermal": {
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9569223311390/Catalog-Page-EC-Frameless-DT-50-M-758031-2026-EN.pdf",
+   "Rth_winding_housing_K_per_W": 0.412,
+   "Rth_housing_ambient_K_per_W": 2.8,
+   "tau_winding_s": 7.11,
+   "tau_motor_s": 678,
+   "max_winding_C": 155
+  },
+  "cogging_torque_Nm": {
+   "value": 0.0046,
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9451256479774/Brochure-EC-frameless-DT-06-25-EN.pdf p4",
+   "note": "'typical', peak or peak-to-peak not stated; 'depends on the assembly'"
+  },
+  "mass": {
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9388899303454/ec-frameless-dt-en-03-2025.pdf p9-10",
+   "for_integration_kg": 0.156,
+   "rotor_kg": 0.04,
+   "stator_kg": 0.116,
+   "stator_note": "'other' stator mass: no flange, no cables"
+  },
+  "rotor_inertia_kgm2": {
+   "value": 9.88e-06,
+   "kind": "published",
+   "src": "https://www.maxongroup.com/medias/sys_master/root/9569223311390/Catalog-Page-EC-Frameless-DT-50-M-758031-2026-EN.pdf"
+  },
+  "consistency": {
+   "kind": "computed",
+   "kt_block_from_foc_km": 0.104062,
+   "over_published": 0.991,
+   "relation": "kt_block = (2*sqrt(3)/pi) * kt_peak = 1.103 * kt_peak"
+  }
+ },
+ {
+  "id": "18S20P QDD prototype (Huang 2026)",
+  "maker": "academic",
+  "kind": "published",
+  "src": "https://arxiv.org/abs/2609.22795 Table III",
+  "layout": {
+   "kind": "published",
+   "src": "https://arxiv.org/abs/2609.22795",
+   "pole_pairs": 10,
+   "slots": 18
+  },
+  "dimensions": {
+   "kind": "published",
+   "src": "https://arxiv.org/abs/2609.22795",
+   "note": "final geometry not given, only search ranges in Table I. Not usable as an FE test",
+   "stator_od_m": null
+  },
+  "electrical": {
+   "kind": "published",
+   "src": "https://arxiv.org/abs/2609.22795 Table III (bench)",
+   "kt_Nm_per_A_line_peak_measured": 0.04453,
+   "kt_model": 0.0478,
+   "ke_V_line_line_peak_per_rad_s_measured": 0.06391,
+   "ke_model": 0.05618,
+   "no_load_speed_rad_s_measured": 790,
+   "no_load_speed_model": 898.7
+  },
+  "mass": {
+   "kind": "published",
+   "src": "https://arxiv.org/abs/2609.22795",
+   "actuator_kg": 0.729
+  },
+  "cogging_torque_Nm": null
+ }
+]

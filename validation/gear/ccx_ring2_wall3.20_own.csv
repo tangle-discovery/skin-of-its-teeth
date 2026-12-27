@@ -1,0 +1,6 @@
+tooth,quantity at 145 N.m,hand,ISO code (gears.py),CalculiX coarse,CalculiX fine,nodes coarse,nodes fine,note
+"ring 2, wall 3.20 mm: tension at the loaded tooth",MPa,450,716,423,422,95754,114006,"hand: Lewis with Dolan-Broghamer, no rim factor; code: ISO YF*YS*YB"
+"ring 2, wall 3.20 mm: highest tension while a planet passes",MPa,,716,424,424,95754,114006,"-4 teeth from the load; thin rim bending, outer rim free (worst case), full K_Hbeta on everything"
+"ring 2, wall 3.20 mm: worst fillet, highest value",MPa,,,416,416,95754,114006,fillet with the widest swing
+"ring 2, wall 3.20 mm: worst fillet, lowest value",MPa,,,-925,-925,95754,114006,0 teeth from the load
+"ring 2, case: case","{""w_tangential_N_mm"": 173.699, ""wall_mm"": 3.2, ""module"": 0.8, ""z"": [22, 25, 73], ""planets"": 5, ""face_mm"": 9.5}"

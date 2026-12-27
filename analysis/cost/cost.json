@@ -1,0 +1,76 @@
+{
+ "basis": "assumed",
+ "band": "-30/+60 %",
+ "note": "Cost of one actuator at 1, 100 and 10,000 off. Every price is an ASSUMED shop estimate (method: material x scrap + machine minutes x rate + setup/quantity,\nor a bought-part price by quantity). No supplier has quoted. Error band: about -30/+60% on the total. -> analysis/cost/cost.json",
+ "quantities": {
+  "1": {
+   "total": 10554.833333333334,
+   "items": {
+    "Lamination stack, 0.2 mm cobalt-iron, bonded, segmented": 700.0,
+    "Winding, 36 coils, 5 x 0.45 mm wire": 392.0,
+    "Magnets, 68 blocks N52SH": 734.5,
+    "Rotor ring and hub": 397.5,
+    "Sun gears and carrier 1, ground": 1447.5,
+    "Planet gears, 8, ground": 1351.3333333333335,
+    "Ring gears, 2, nitrided": 1605.0,
+    "Housing, bulkhead, cover, lock ring": 1210.0,
+    "Carrier 2 and output flange": 652.0,
+    "Heat treatment, coating, balance": 180.0,
+    "Potting and assembly": 1077.0,
+    "Output bearing, crossed roller 60 x 76 x 8": 260.0,
+    "Rotor and carrier bearings, 3": 75.0,
+    "Needles, pins, washers": 48.0,
+    "Encoder board, two sensors, magnets": 140.0,
+    "Strain gauges and amplifier": 65.0,
+    "Screws, wire, connector, grease, glue": 40.0,
+    "Test and rework": 180
+   }
+  },
+  "100": {
+   "total": 1764.1333333333334,
+   "items": {
+    "Lamination stack, 0.2 mm cobalt-iron, bonded, segmented": 121.33333333333334,
+    "Winding, 36 coils, 5 x 0.45 mm wire": 108.33333333333334,
+    "Magnets, 68 blocks N52SH": 191.8,
+    "Rotor ring and hub": 61.333333333333336,
+    "Sun gears and carrier 1, ground": 147.0,
+    "Planet gears, 8, ground": 160.0,
+    "Ring gears, 2, nitrided": 168.33333333333334,
+    "Housing, bulkhead, cover, lock ring": 160.33333333333334,
+    "Carrier 2 and output flange": 83.0,
+    "Heat treatment, coating, balance": 38.0,
+    "Potting and assembly": 177.66666666666666,
+    "Output bearing, crossed roller 60 x 76 x 8": 150.0,
+    "Rotor and carrier bearings, 3": 36.0,
+    "Needles, pins, washers": 20.0,
+    "Encoder board, two sensors, magnets": 48.0,
+    "Strain gauges and amplifier": 30.0,
+    "Screws, wire, connector, grease, glue": 18.0,
+    "Test and rework": 45
+   }
+  },
+  "10000": {
+   "total": 417.74333333333334,
+   "items": {
+    "Lamination stack, 0.2 mm cobalt-iron, bonded, segmented": 45.25,
+    "Winding, 36 coils, 5 x 0.45 mm wire": 17.25,
+    "Magnets, 68 blocks N52SH": 48.74333333333333,
+    "Rotor ring and hub": 16.916666666666668,
+    "Sun gears and carrier 1, ground": 23.833333333333336,
+    "Planet gears, 8, ground": 24.666666666666664,
+    "Ring gears, 2, nitrided": 27.916666666666668,
+    "Housing, bulkhead, cover, lock ring": 27.75,
+    "Carrier 2 and output flange": 15.75,
+    "Heat treatment, coating, balance": 8.0,
+    "Potting and assembly": 38.66666666666667,
+    "Output bearing, crossed roller 60 x 76 x 8": 62.0,
+    "Rotor and carrier bearings, 3": 12.0,
+    "Needles, pins, washers": 6.0,
+    "Encoder board, two sensors, magnets": 17.0,
+    "Strain gauges and amplifier": 11.0,
+    "Screws, wire, connector, grease, glue": 6.0,
+    "Test and rework": 9
+   }
+  }
+ }
+}

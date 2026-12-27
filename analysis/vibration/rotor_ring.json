@@ -1,0 +1,547 @@
+{
+ "src": "computed; damping and glue assumed",
+ "gap_mm": 0.353,
+ "Hz_per_knee_rad_s": 129.9,
+ "room_to_ring_gear_1_mm": 1.6,
+ "columns": "gap_closes_um: 1 % damping, 3 % damping (loss factor .02, .06)",
+ "glue": "hoop modulus of the magnet layer from magnet_bond.py; shear modulus by hand from the same layers",
+ "rows": [
+  {
+   "what": "as drawn, slits between magnets empty, soft glue",
+   "grams": 0.0,
+   "mesh_mm": 0.8,
+   "nodes": 1659,
+   "magnets_hoop_MPa": 245.0,
+   "Hz": 1172,
+   "met_at_knee_rad_s": 9.03,
+   "gap_closes_um": {
+    "walking, fastest": [
+     83,
+     82
+    ],
+    "running, fastest": [
+     285,
+     253
+    ],
+    "leg in the air, flat out": [
+     24,
+     24
+    ],
+    "standing in the note": [
+     1560,
+     520
+    ]
+   }
+  },
+  {
+   "what": "as drawn, slits empty, soft glue",
+   "grams": 0.0,
+   "mesh_mm": 0.4,
+   "nodes": 4709,
+   "magnets_hoop_MPa": 245.0,
+   "Hz": 1167,
+   "met_at_knee_rad_s": 8.98,
+   "gap_closes_um": {
+    "walking, fastest": [
+     85,
+     84
+    ],
+    "running, fastest": [
+     262,
+     237
+    ],
+    "leg in the air, flat out": [
+     24,
+     24
+    ],
+    "standing in the note": [
+     1575,
+     525
+    ]
+   }
+  },
+  {
+   "what": "as drawn, slits empty, stiff glue",
+   "grams": 0.0,
+   "mesh_mm": 0.8,
+   "nodes": 1659,
+   "magnets_hoop_MPa": 660.0,
+   "Hz": 1213,
+   "met_at_knee_rad_s": 9.34,
+   "gap_closes_um": {
+    "walking, fastest": [
+     70,
+     69
+    ],
+    "running, fastest": [
+     715,
+     418
+    ],
+    "leg in the air, flat out": [
+     25,
+     25
+    ],
+    "standing in the note": [
+     1456,
+     485
+    ]
+   }
+  },
+  {
+   "what": "slits filled, glue hot and soft (100 MPa), +0.1 g",
+   "grams": 0.1,
+   "mesh_mm": 0.8,
+   "nodes": 1659,
+   "magnets_hoop_MPa": 11000.0,
+   "Hz": 1666,
+   "met_at_knee_rad_s": 12.82,
+   "gap_closes_um": {
+    "walking, fastest": [
+     22,
+     22
+    ],
+    "running, fastest": [
+     34,
+     34
+    ],
+    "leg in the air, flat out": [
+     108,
+     100
+    ],
+    "standing in the note": [
+     770,
+     257
+    ]
+   }
+  },
+  {
+   "what": "slits filled with soft glue, +0.1 g",
+   "grams": 0.1,
+   "mesh_mm": 0.8,
+   "nodes": 1659,
+   "magnets_hoop_MPa": 54300.0,
+   "Hz": 2750,
+   "met_at_knee_rad_s": 21.17,
+   "gap_closes_um": {
+    "walking, fastest": [
+     6,
+     6
+    ],
+    "running, fastest": [
+     7,
+     7
+    ],
+    "leg in the air, flat out": [
+     10,
+     10
+    ],
+    "standing in the note": [
+     283,
+     94
+    ]
+   }
+  },
+  {
+   "what": "slits filled with stiff glue, +0.1 g",
+   "grams": 0.1,
+   "mesh_mm": 0.8,
+   "nodes": 1659,
+   "magnets_hoop_MPa": 104500.0,
+   "Hz": 3517,
+   "met_at_knee_rad_s": 27.07,
+   "gap_closes_um": {
+    "walking, fastest": [
+     4,
+     4
+    ],
+    "running, fastest": [
+     4,
+     4
+    ],
+    "leg in the air, flat out": [
+     5,
+     5
+    ],
+    "standing in the note": [
+     177,
+     59
+    ]
+   }
+  },
+  {
+   "what": "empty slits, aluminium sleeve 0.6 mm under the ring to its front end, +2.8 g",
+   "grams": 2.8,
+   "mesh_mm": 0.8,
+   "nodes": 1715,
+   "magnets_hoop_MPa": 245.0,
+   "Hz": 1436,
+   "met_at_knee_rad_s": 11.06,
+   "gap_closes_um": {
+    "walking, fastest": [
+     34,
+     33
+    ],
+    "running, fastest": [
+     75,
+     73
+    ],
+    "leg in the air, flat out": [
+     37,
+     37
+    ],
+    "standing in the note": [
+     983,
+     328
+    ]
+   }
+  },
+  {
+   "what": "empty slits, aluminium sleeve 1.0 mm under the ring to its front end, +4.7 g",
+   "grams": 4.7,
+   "mesh_mm": 0.8,
+   "nodes": 1813,
+   "magnets_hoop_MPa": 245.0,
+   "Hz": 1733,
+   "met_at_knee_rad_s": 13.34,
+   "gap_closes_um": {
+    "walking, fastest": [
+     18,
+     18
+    ],
+    "running, fastest": [
+     26,
+     26
+    ],
+    "leg in the air, flat out": [
+     225,
+     161
+    ],
+    "standing in the note": [
+     650,
+     217
+    ]
+   }
+  },
+  {
+   "what": "empty slits, steel hoop 1 x 2 mm inside the front end, +2.5 g",
+   "grams": 2.5,
+   "mesh_mm": 0.8,
+   "nodes": 1777,
+   "magnets_hoop_MPa": 245.0,
+   "Hz": 1461,
+   "met_at_knee_rad_s": 11.25,
+   "gap_closes_um": {
+    "walking, fastest": [
+     32,
+     32
+    ],
+    "running, fastest": [
+     67,
+     65
+    ],
+    "leg in the air, flat out": [
+     40,
+     39
+    ],
+    "standing in the note": [
+     958,
+     319
+    ]
+   }
+  },
+  {
+   "what": "empty slits, back iron 0.2 mm thicker, +3.6 g",
+   "grams": 3.6,
+   "mesh_mm": 0.8,
+   "nodes": 1659,
+   "magnets_hoop_MPa": 245.0,
+   "Hz": 1357,
+   "met_at_knee_rad_s": 10.44,
+   "gap_closes_um": {
+    "walking, fastest": [
+     41,
+     41
+    ],
+    "running, fastest": [
+     126,
+     120
+    ],
+    "leg in the air, flat out": [
+     30,
+     30
+    ],
+    "standing in the note": [
+     1098,
+     366
+    ]
+   }
+  },
+  {
+   "what": "empty slits, back iron 0.4 mm thicker, +7.1 g",
+   "grams": 7.1,
+   "mesh_mm": 0.8,
+   "nodes": 1649,
+   "magnets_hoop_MPa": 245.0,
+   "Hz": 1557,
+   "met_at_knee_rad_s": 11.99,
+   "gap_closes_um": {
+    "walking, fastest": [
+     24,
+     24
+    ],
+    "running, fastest": [
+     42,
+     42
+    ],
+    "leg in the air, flat out": [
+     51,
+     51
+    ],
+    "standing in the note": [
+     788,
+     263
+    ]
+   }
+  },
+  {
+   "what": "empty slits, web twice as thick, +5.6 g",
+   "grams": 5.6,
+   "mesh_mm": 0.8,
+   "nodes": 1761,
+   "magnets_hoop_MPa": 245.0,
+   "Hz": 1693,
+   "met_at_knee_rad_s": 13.04,
+   "gap_closes_um": {
+    "walking, fastest": [
+     20,
+     20
+    ],
+    "running, fastest": [
+     30,
+     30
+    ],
+    "leg in the air, flat out": [
+     132,
+     116
+    ],
+    "standing in the note": [
+     700,
+     233
+    ]
+   }
+  },
+  {
+   "what": "slits filled, glue hot and soft, and steel hoop 1 x 2 mm at the front end, +2.6 g",
+   "grams": 2.6,
+   "mesh_mm": 0.8,
+   "nodes": 1777,
+   "magnets_hoop_MPa": 11000.0,
+   "Hz": 1921,
+   "met_at_knee_rad_s": 14.79,
+   "gap_closes_um": {
+    "walking, fastest": [
+     14,
+     14
+    ],
+    "running, fastest": [
+     19,
+     19
+    ],
+    "leg in the air, flat out": [
+     77,
+     72
+    ],
+    "standing in the note": [
+     552,
+     184
+    ]
+   }
+  },
+  {
+   "what": "slits filled, glue hot and soft, and aluminium sleeve 1.0 mm, +4.8 g",
+   "grams": 4.8,
+   "mesh_mm": 0.8,
+   "nodes": 1813,
+   "magnets_hoop_MPa": 11000.0,
+   "Hz": 2147,
+   "met_at_knee_rad_s": 16.53,
+   "gap_closes_um": {
+    "walking, fastest": [
+     10,
+     10
+    ],
+    "running, fastest": [
+     13,
+     13
+    ],
+    "leg in the air, flat out": [
+     27,
+     26
+    ],
+    "standing in the note": [
+     420,
+     140
+    ]
+   }
+  },
+  {
+   "what": "slits filled with soft glue, and steel hoop 1 x 2 mm at the front end, +2.6 g",
+   "grams": 2.6,
+   "mesh_mm": 0.8,
+   "nodes": 1777,
+   "magnets_hoop_MPa": 54300.0,
+   "Hz": 3009,
+   "met_at_knee_rad_s": 23.16,
+   "gap_closes_um": {
+    "walking, fastest": [
+     5,
+     5
+    ],
+    "running, fastest": [
+     6,
+     6
+    ],
+    "leg in the air, flat out": [
+     7,
+     7
+    ],
+    "standing in the note": [
+     226,
+     75
+    ]
+   }
+  }
+ ],
+ "four_lobes_Hz": [
+  4685,
+  12128
+ ],
+ "four_lobes_met_at_rad_s": 18.0,
+ "one_running_stride": {
+  "what": "slits empty; linear; um beyond the 353 um gap means it touches",
+  "slow_push_um": 31,
+  "knee_peak_rad_s": 9.49,
+  "rows": [
+   {
+    "Hz": 1120.0,
+    "damping": 0.01,
+    "met_at_knee_rad_s": 8.62,
+    "share_of_standing_motion": 0.63,
+    "um": 978,
+    "ms_above_half": 27
+   },
+   {
+    "Hz": 1120.0,
+    "damping": 0.03,
+    "met_at_knee_rad_s": 8.62,
+    "share_of_standing_motion": 0.94,
+    "um": 484,
+    "ms_above_half": 38
+   },
+   {
+    "Hz": 1120.0,
+    "damping": 0.05,
+    "met_at_knee_rad_s": 8.62,
+    "share_of_standing_motion": 1.0,
+    "um": 311,
+    "ms_above_half": 57
+   },
+   {
+    "Hz": 1172.0,
+    "damping": 0.01,
+    "met_at_knee_rad_s": 9.02,
+    "share_of_standing_motion": 0.68,
+    "um": 1051,
+    "ms_above_half": 39
+   },
+   {
+    "Hz": 1172.0,
+    "damping": 0.03,
+    "met_at_knee_rad_s": 9.02,
+    "share_of_standing_motion": 0.96,
+    "um": 494,
+    "ms_above_half": 55
+   },
+   {
+    "Hz": 1172.0,
+    "damping": 0.05,
+    "met_at_knee_rad_s": 9.02,
+    "share_of_standing_motion": 1.01,
+    "um": 314,
+    "ms_above_half": 65
+   },
+   {
+    "Hz": 1213.0,
+    "damping": 0.01,
+    "met_at_knee_rad_s": 9.34,
+    "share_of_standing_motion": 0.84,
+    "um": 1300,
+    "ms_above_half": 36
+   },
+   {
+    "Hz": 1213.0,
+    "damping": 0.03,
+    "met_at_knee_rad_s": 9.34,
+    "share_of_standing_motion": 0.99,
+    "um": 511,
+    "ms_above_half": 46
+   },
+   {
+    "Hz": 1213.0,
+    "damping": 0.05,
+    "met_at_knee_rad_s": 9.34,
+    "share_of_standing_motion": 1.02,
+    "um": 317,
+    "ms_above_half": 55
+   },
+   {
+    "Hz": 1250.0,
+    "damping": 0.01,
+    "met_at_knee_rad_s": 9.62,
+    "share_of_standing_motion": 0.57,
+    "um": 878,
+    "ms_above_half": 26
+   },
+   {
+    "Hz": 1250.0,
+    "damping": 0.03,
+    "met_at_knee_rad_s": 9.62,
+    "share_of_standing_motion": 0.9,
+    "um": 467,
+    "ms_above_half": 36
+   },
+   {
+    "Hz": 1250.0,
+    "damping": 0.05,
+    "met_at_knee_rad_s": 9.62,
+    "share_of_standing_motion": 0.99,
+    "um": 306,
+    "ms_above_half": 47
+   },
+   {
+    "Hz": 1330.0,
+    "damping": 0.01,
+    "met_at_knee_rad_s": 10.24,
+    "share_of_standing_motion": 0.14,
+    "um": 221,
+    "ms_above_half": 46
+   },
+   {
+    "Hz": 1330.0,
+    "damping": 0.03,
+    "met_at_knee_rad_s": 10.24,
+    "share_of_standing_motion": 0.4,
+    "um": 206,
+    "ms_above_half": 49
+   },
+   {
+    "Hz": 1330.0,
+    "damping": 0.05,
+    "met_at_knee_rad_s": 10.24,
+    "share_of_standing_motion": 0.59,
+    "um": 184,
+    "ms_above_half": 54
+   }
+  ]
+ }
+}

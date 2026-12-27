@@ -1,0 +1,390 @@
+{
+ "design": "v3.2",
+ "teeth": "s20 p32 r85 / s22 p25 r73",
+ "T_peak": 145.0,
+ "walk_squat": {
+  "stage1": {
+   "sun_SH": 1.1746516638035658,
+   "planet_SH": 1.3200057302191903,
+   "ring_SH": 2.2061569371323313,
+   "sun_L10_cycles_NASA9310_line": 17294682.90738816,
+   "sun_SF": 2.806186556583127,
+   "planet_SF": 2.009956882933605,
+   "ring_SF": 2.355888272456174,
+   "peak145": {
+    "sun_SH": 1.4107959856279626,
+    "ring_SH": 2.018956726851387,
+    "sun_SF": 3.822082877862439,
+    "planet_SF": 2.6147052614586372,
+    "ring_SF": 1.9793484412787494,
+    "K_Hbeta": 2.475297755347618,
+    "root_MPa": {
+     "sun": 654.0936133227349,
+     "planet": 669.2914975142347,
+     "ring": 679.0113210848892
+    },
+    "sun_flank_MPa": 1701.1673016150032
+   },
+   "needle_L10_over_need": 479.2620596455487,
+   "needle_s0_peak": 4.372967227130237,
+   "needle_C_N": 4317.950305054942,
+   "needle_Peq_N": 204.75213292160893
+  },
+  "stage2": {
+   "sun_SH": 1.0820057362688085,
+   "planet_SH": 1.253481857611382,
+   "ring_SH": 1.6972413841694485,
+   "sun_L10_cycles_NASA9310_line": 13596369.194600713,
+   "sun_SF": 2.1427367657580754,
+   "planet_SF": 1.61731588328721,
+   "ring_SF": 1.827209814677716,
+   "peak145": {
+    "sun_SH": 1.4161125650080784,
+    "ring_SH": 1.7389184120847767,
+    "sun_SF": 3.822955143583701,
+    "planet_SF": 2.644957315016686,
+    "ring_SF": 2.0047334637578738,
+    "K_Hbeta": 1.6573563218390808,
+    "root_MPa": {
+     "sun": 653.9443718548209,
+     "planet": 661.6363863660159,
+     "ring": 670.4133114437425
+    },
+    "sun_flank_MPa": 1694.780527553831
+   },
+   "needle_L10_over_need": 308.15047583319716,
+   "needle_s0_peak": 2.7062068965517243,
+   "needle_C_N": 5388.977162730956,
+   "needle_Peq_N": 439.80109487779623
+  },
+  "cube_mean_travel_Nm": 30.514724848481897,
+  "output_rev": 4713618.493375536
+ },
+ "duty_with_1pct_running": {
+  "stage1": {
+   "sun_SH": 1.1724264604930612,
+   "planet_SH": 1.317378433857332,
+   "ring_SH": 2.196907264044621,
+   "sun_L10_cycles_NASA9310_line": 17059206.372724738,
+   "sun_SF": 2.7726107117206107,
+   "planet_SF": 1.995397243542768,
+   "ring_SF": 2.221039188657846,
+   "peak145": {
+    "sun_SH": 1.4107959856279626,
+    "ring_SH": 2.018956726851387,
+    "sun_SF": 3.822082877862439,
+    "planet_SF": 2.6147052614586372,
+    "ring_SF": 1.9793484412787494,
+    "K_Hbeta": 2.475297755347618,
+    "root_MPa": {
+     "sun": 654.0936133227349,
+     "planet": 669.2914975142347,
+     "ring": 679.0113210848892
+    },
+    "sun_flank_MPa": 1701.1673016150032
+   },
+   "needle_L10_over_need": 469.2833718155368,
+   "needle_s0_peak": 4.372967227130237,
+   "needle_C_N": 4317.950305054942,
+   "needle_Peq_N": 205.42834060250792
+  },
+  "stage2": {
+   "sun_SH": 1.081170313947045,
+   "planet_SH": 1.2524651196793777,
+   "ring_SH": 1.6957539487102748,
+   "sun_L10_cycles_NASA9310_line": 13498120.377212707,
+   "sun_SF": 2.140092421510703,
+   "planet_SF": 1.6148105257984724,
+   "ring_SF": 1.8216668351547671,
+   "peak145": {
+    "sun_SH": 1.4161125650080784,
+    "ring_SH": 1.7389184120847767,
+    "sun_SF": 3.822955143583701,
+    "planet_SF": 2.644957315016686,
+    "ring_SF": 2.0047334637578738,
+    "K_Hbeta": 1.6573563218390808,
+    "root_MPa": {
+     "sun": 653.9443718548209,
+     "planet": 661.6363863660159,
+     "ring": 670.4133114437425
+    },
+    "sun_flank_MPa": 1694.780527553831
+   },
+   "needle_L10_over_need": 301.7344924664284,
+   "needle_s0_peak": 2.7062068965517243,
+   "needle_C_N": 5388.977162730956,
+   "needle_Peq_N": 441.2535675538099
+  },
+  "cube_mean_travel_Nm": 30.592844928867578,
+  "output_rev": 4761230.80138943
+ },
+ "run": {
+  "stage1": {
+   "sun_SH": 1.064179049684364,
+   "planet_SH": 1.2144614039662742,
+   "ring_SH": 1.9573661979890835,
+   "sun_L10_cycles_NASA9310_line": 11791666.632947646,
+   "sun_SF": 1.9960160643164722,
+   "planet_SF": 1.5070566171811877,
+   "ring_SF": 1.7133465550616902,
+   "peak145": {
+    "sun_SH": 1.4107959856279626,
+    "ring_SH": 2.018956726851387,
+    "sun_SF": 3.822082877862439,
+    "planet_SF": 2.6147052614586372,
+    "ring_SF": 1.9793484412787494,
+    "K_Hbeta": 2.475297755347618,
+    "root_MPa": {
+     "sun": 654.0936133227349,
+     "planet": 669.2914975142347,
+     "ring": 679.0113210848892
+    },
+    "sun_flank_MPa": 1701.1673016150032
+   },
+   "needle_L10_over_need": 212.12222851367667,
+   "needle_s0_peak": 4.372967227130237,
+   "needle_C_N": 4317.950305054942,
+   "needle_Peq_N": 255.98261662085483
+  },
+  "stage2": {
+   "sun_SH": 1.077161776623007,
+   "planet_SH": 1.2550578411362365,
+   "ring_SH": 1.6471991829818569,
+   "sun_L10_cycles_NASA9310_line": 17580058.50155698,
+   "sun_SF": 1.8909603002841366,
+   "planet_SF": 1.4910844118270665,
+   "ring_SF": 1.6292895688209337,
+   "peak145": {
+    "sun_SH": 1.4161125650080784,
+    "ring_SH": 1.7389184120847767,
+    "sun_SF": 3.822955143583701,
+    "planet_SF": 2.644957315016686,
+    "ring_SF": 2.0047334637578738,
+    "K_Hbeta": 1.6573563218390808,
+    "root_MPa": {
+     "sun": 653.9443718548209,
+     "planet": 661.6363863660159,
+     "ring": 670.4133114437425
+    },
+    "sun_flank_MPa": 1694.780527553831
+   },
+   "needle_L10_over_need": 136.38794128546402,
+   "needle_s0_peak": 2.7062068965517243,
+   "needle_C_N": 5388.977162730956,
+   "needle_Peq_N": 549.8425508594719
+  },
+  "cube_mean_travel_Nm": 36.91190879457402,
+  "output_rev": 5059036.732886454
+ },
+ "mass_g": {
+  "stage1": {
+   "sun": 4.224330387977982,
+   "planets": 29.74100884557156,
+   "needles_cages": 6.062105541660246,
+   "pins": 9.961274021408215,
+   "ring": 38.88734366323296,
+   "carrier_plates_and_pillars": 40.84233863291689,
+   "total": 129.71840109276786
+  },
+  "stage2": {
+   "sun": 11.111052447670103,
+   "planets": 69.15716587982303,
+   "needles_cages": 15.53674646832832,
+   "pins": 25.94081776408389,
+   "ring": 60.771903782405786,
+   "carrier_plates_and_pillars": 74.24526106596201,
+   "total": 256.76294740827313
+  },
+  "total": 386.481348501041,
+  "pareto_csv_g": 342.821
+ },
+ "backlash": {
+  "contributions_arcmin": {
+   "stage1 sun tooth thickness (sun mesh)": [
+    0.36,
+    0.71
+   ],
+   "stage1 planet tooth thickness (sun mesh)": [
+    0.36,
+    0.71
+   ],
+   "stage1 planet tooth thickness (ring mesh)": [
+    0.36,
+    0.71
+   ],
+   "stage1 ring tooth thickness (ring mesh)": [
+    0.45,
+    0.95
+   ],
+   "stage1 centre distance": [
+    -0.03,
+    0.03
+   ],
+   "stage1 needle radial play": [
+    0.3,
+    1.13
+   ],
+   "stage2 sun tooth thickness (sun mesh)": [
+    1.06,
+    2.12
+   ],
+   "stage2 planet tooth thickness (sun mesh)": [
+    1.06,
+    2.12
+   ],
+   "stage2 planet tooth thickness (ring mesh)": [
+    1.06,
+    2.12
+   ],
+   "stage2 ring tooth thickness (ring mesh)": [
+    1.33,
+    2.83
+   ],
+   "stage2 centre distance": [
+    -0.08,
+    0.08
+   ],
+   "stage2 needle radial play": [
+    1.06,
+    4.42
+   ]
+  },
+  "worst_case_arcmin": [
+   7.3,
+   17.9
+  ],
+  "statistical_3sigma_arcmin": [
+   10.5,
+   14.7
+  ],
+  "median_arcmin": 12.6,
+  "foot_mm_at_420mm": {
+   "worst": [
+    0.89,
+    2.19
+   ],
+   "statistical": [
+    1.28,
+    1.8
+   ],
+   "median": 1.54
+  },
+  "output_bearing": "radial play moves the carrier sideways, not in rotation: no first-order term. As rocking: play/0.068 m, assumed 0-5 um (C1 preload class) = 0-0.25 arcmin of side tilt"
+ },
+ "shock": {
+  "torque_Nm": 290.0,
+  "note": "static root and flank safety on ISO 6336 allowables, misalignment scaled to the shock load",
+  "stage1": {
+   "sun_SH": 1.0816460530755843,
+   "ring_SH": 1.5479180527701664,
+   "sun_SF": 2.2466840874510208,
+   "planet_SF": 1.5369673793099283,
+   "ring_SF": 1.1634940394147046,
+   "K_Hbeta": 2.105501441250518,
+   "root_MPa": {
+    "sun": 1112.7510155806458,
+    "planet": 1138.6058178968767,
+    "ring": 1155.1412851896507
+   },
+   "sun_flank_MPa": 2218.8404359963865
+  },
+  "stage2": {
+   "sun_SH": 0.9933575556450638,
+   "ring_SH": 1.2197955063585468,
+   "sun_SF": 1.8811128436989912,
+   "planet_SF": 1.3014704566084458,
+   "ring_SF": 0.9864436607888063,
+   "K_Hbeta": 1.684109195402299,
+   "root_MPa": {
+    "sun": 1329.000547933126,
+    "planet": 1344.632904353738,
+    "ring": 1362.4701069347184
+   },
+   "sun_flank_MPa": 2416.0484675042258
+  },
+  "output_torque_where_safety_is_1": {
+   "stage1": {
+    "sun_SF": 741.3387928962314,
+    "planet_SF": 484.1263856381366,
+    "ring_SF": 348.84284409607767,
+    "sun_SH": 351.1775359338959,
+    "ring_SH": 795.4714378815213
+   },
+   "stage2": {
+    "sun_SF": 541.5270973981887,
+    "planet_SF": 376.05933898738357,
+    "ring_SF": 286.13013625040094,
+    "sun_SH": 286.2202212522235,
+    "ring_SH": 429.2788025693766
+   }
+  }
+ },
+ "misalignment": {
+  "assumed_um_at_peak": [
+   8.5,
+   14.0
+  ],
+  "lead_um": 4.7,
+  "tilt_um": [
+   3.8,
+   9.3
+  ],
+  "planet_taper_um": [
+   0.0,
+   8.0
+  ],
+  "hot_bearing_rock_um": [
+   0.0,
+   2.6
+  ],
+  "stage2_at_peak": {
+   "14_um_total": {
+    "sun_SH": 1.5095049312555093,
+    "ring_SF": 2.2778764234771303,
+    "K_Hbeta": 1.4586206896551726
+   },
+   "18.7_um_total": {
+    "sun_SH": 1.352146922128619,
+    "ring_SF": 1.8277165953605503,
+    "K_Hbeta": 1.8178735632183913
+   },
+   "17_um_total": {
+    "sun_SH": 1.4032284191224704,
+    "ring_SF": 1.9684202801446908,
+    "K_Hbeta": 1.6879310344827587
+   },
+   "25_um_total": {
+    "sun_SH": 1.2074047901621034,
+    "ring_SF": 1.4573601041561703,
+    "K_Hbeta": 2.27984673814388
+   }
+  },
+  "total_um_where_ring2_root_safety_is_1_at_peak": 45
+ },
+ "stress_factors": {
+  "formula": "root = kF*(|T|+T0) MPa; flank = kH*sqrt(|T|+T0) MPa, T in N.m at the output, valid for |T| >= T0 (T0 is the face-load-factor offset, k1 the tilt part already inside kF; at small |T| the true factor is lower)",
+  "note_taper": "stage 2: its planets carry a taper, so the line is fitted to be exact at the peak torque and at 0.7 of it; at half the peak it reads about 15 % low",
+  "stage1": {
+   "F_per_Nm": 3.3008,
+   "T0_Nm": 72.8946,
+   "k1": 0.6848,
+   "sun_root": 3.0704,
+   "planet_root": 3.1417,
+   "ring_root": 3.1873,
+   "sun_flank": 116.5528,
+   "ring_flank": 55.1445,
+   "pin_N": 6.4661
+  },
+  "stage2": {
+   "F_per_Nm": 7.1053,
+   "T0_Nm": 107.5422,
+   "k1": -0.0484,
+   "sun_root": 2.5894,
+   "planet_root": 2.6199,
+   "ring_root": 2.6547,
+   "sun_flank": 106.6465,
+   "ring_flank": 58.804,
+   "pin_N": 13.8889
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "design": "v3",
+ "B_tooth_face_T": 1.4243356507288796,
+ "B_back_iron_T": 1.8901810108883577,
+ "tooth_face_mm": 2.998844203044839,
+ "rows": [
+  {
+   "speed": "walking speed 3 rad/s",
+   "skin_um": 5.0,
+   "Hz": 184,
+   "skin_loss_W": 0.02,
+   "loop_loss_W": 0.07,
+   "our_iron_loss_W": 2.34
+  },
+  {
+   "speed": "walking speed 3 rad/s",
+   "skin_um": 20.0,
+   "Hz": 184,
+   "skin_loss_W": 0.07,
+   "loop_loss_W": 0.26,
+   "our_iron_loss_W": 2.34
+  },
+  {
+   "speed": "walking speed 3 rad/s",
+   "skin_um": 50.0,
+   "Hz": 184,
+   "skin_loss_W": 0.18,
+   "loop_loss_W": 0.65,
+   "our_iron_loss_W": 2.34
+  },
+  {
+   "speed": "running speed 8 rad/s",
+   "skin_um": 5.0,
+   "Hz": 491,
+   "skin_loss_W": 0.13,
+   "loop_loss_W": 0.46,
+   "our_iron_loss_W": 11.25
+  },
+  {
+   "speed": "running speed 8 rad/s",
+   "skin_um": 20.0,
+   "Hz": 491,
+   "skin_loss_W": 0.51,
+   "loop_loss_W": 1.86,
+   "our_iron_loss_W": 11.25
+  },
+  {
+   "speed": "running speed 8 rad/s",
+   "skin_um": 50.0,
+   "Hz": 491,
+   "skin_loss_W": 1.28,
+   "loop_loss_W": 4.64,
+   "our_iron_loss_W": 11.25
+  },
+  {
+   "speed": "top speed",
+   "skin_um": 5.0,
+   "Hz": 840,
+   "skin_loss_W": 0.38,
+   "loop_loss_W": 1.36,
+   "our_iron_loss_W": 26.61
+  },
+  {
+   "speed": "top speed",
+   "skin_um": 20.0,
+   "Hz": 840,
+   "skin_loss_W": 1.5,
+   "loop_loss_W": 5.44,
+   "our_iron_loss_W": 26.61
+  },
+  {
+   "speed": "top speed",
+   "skin_um": 50.0,
+   "Hz": 840,
+   "skin_loss_W": 3.76,
+   "loop_loss_W": 13.6,
+   "our_iron_loss_W": 26.61
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "design": "v3.2",
+ "limits": [
+  {
+   "part_id": "stage2.sun",
+   "what": "teeth dent",
+   "sentence": "The skin of the second sun gear dents under its planets. It will run on, and you will hear it.",
+   "honest_Nm": 329,
+   "pessimistic_Nm": 286,
+   "src": "analysis/gear/first_to_give.py"
+  },
+  {
+   "part_id": "stage2.needles",
+   "what": "rollers dent their track",
+   "sentence": "The rollers inside the second planets press dents into their pins. Nothing breaks. It grows rough.",
+   "honest_Nm": 392,
+   "pessimistic_Nm": 392,
+   "src": "analysis/gear/first_to_give.py, needle rating from a catalogue excerpt"
+  },
+  {
+   "part_id": "stage2.planet",
+   "what": "a tooth breaks",
+   "sentence": "A planet tooth cracks at its foot. This is the first thing that truly breaks.",
+   "honest_Nm": 419,
+   "pessimistic_Nm": 376,
+   "src": "analysis/gear/first_to_give.py"
+  },
+  {
+   "part_id": "stage1.sun",
+   "what": "teeth dent",
+   "sentence": "Now the first sun gear dents too.",
+   "honest_Nm": 454,
+   "pessimistic_Nm": 351,
+   "src": "analysis/gear/first_to_give.py"
+  }
+ ],
+ "others": [
+  {
+   "part": "ring 2, tooth root, ISO formula",
+   "honest_Nm": 329,
+   "pessimistic_Nm": 286
+  },
+  {
+   "part": "ring 1, tooth root, ISO formula",
+   "honest_Nm": 452,
+   "pessimistic_Nm": 349
+  },
+  {
+   "part": "ring 2, tooth root, whole-ring FE",
+   "honest_Nm": 452,
+   "pessimistic_Nm": 409
+  },
+  {
+   "part": "ring 2, tooth flank dents",
+   "honest_Nm": 472,
+   "pessimistic_Nm": 429
+  },
+  {
+   "part": "sun 2, tooth root",
+   "honest_Nm": 585,
+   "pessimistic_Nm": 542
+  },
+  {
+   "part": "planet 1, tooth root",
+   "honest_Nm": 589,
+   "pessimistic_Nm": 484
+  },
+  {
+   "part": "ring 1, tooth root, whole-ring FE",
+   "honest_Nm": 604,
+   "pessimistic_Nm": 500
+  },
+  {
+   "part": "needles, stage 1, static rating",
+   "honest_Nm": 634,
+   "pessimistic_Nm": 634
+  },
+  {
+   "part": "sun 1, tooth root",
+   "honest_Nm": 845,
+   "pessimistic_Nm": 741
+  },
+  {
+   "part": "ring 1, tooth flank dents",
+   "honest_Nm": 899,
+   "pessimistic_Nm": 795
+  }
+ ]
+}

@@ -1,0 +1,318 @@
+{
+ "knee_deg": [
+  10,
+  20,
+  30,
+  45
+ ],
+ "rows": [
+  {
+   "case": "brisk step, rubber sole",
+   "k": 25000.0,
+   "change_in_0p2ms": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "peak": [
+    78,
+    109,
+    124,
+    145
+   ],
+   "peak_if_it_reacts": [
+    78,
+    109,
+    124,
+    145
+   ]
+  },
+  {
+   "case": "brisk step, rubber sole",
+   "k": 50000.0,
+   "change_in_0p2ms": [
+    2,
+    3,
+    3,
+    3
+   ],
+   "peak": [
+    78,
+    109,
+    124,
+    145
+   ],
+   "peak_if_it_reacts": [
+    78,
+    109,
+    124,
+    145
+   ]
+  },
+  {
+   "case": "hard step, rubber sole",
+   "k": 25000.0,
+   "change_in_0p2ms": [
+    3,
+    3,
+    3,
+    3
+   ],
+   "peak": [
+    105,
+    139,
+    144,
+    146
+   ],
+   "peak_if_it_reacts": [
+    105,
+    139,
+    144,
+    146
+   ]
+  },
+  {
+   "case": "hard step, rubber sole",
+   "k": 50000.0,
+   "change_in_0p2ms": [
+    3,
+    4,
+    4,
+    4
+   ],
+   "peak": [
+    104,
+    139,
+    144,
+    146
+   ],
+   "peak_if_it_reacts": [
+    104,
+    139,
+    144,
+    146
+   ]
+  },
+  {
+   "case": "hard step, thin sole",
+   "k": 25000.0,
+   "change_in_0p2ms": [
+    7,
+    9,
+    9,
+    9
+   ],
+   "peak": [
+    145,
+    149,
+    141,
+    146
+   ],
+   "peak_if_it_reacts": [
+    145,
+    149,
+    141,
+    146
+   ]
+  },
+  {
+   "case": "hard step, thin sole",
+   "k": 50000.0,
+   "change_in_0p2ms": [
+    8,
+    11,
+    11,
+    10
+   ],
+   "peak": [
+    145,
+    151,
+    140,
+    145
+   ],
+   "peak_if_it_reacts": [
+    145,
+    151,
+    140,
+    145
+   ]
+  },
+  {
+   "case": "10 cm drop, rubber sole",
+   "k": 25000.0,
+   "change_in_0p2ms": [
+    6,
+    7,
+    8,
+    7
+   ],
+   "peak": [
+    199,
+    188,
+    175,
+    173
+   ],
+   "peak_if_it_reacts": [
+    199,
+    188,
+    175,
+    173
+   ]
+  },
+  {
+   "case": "10 cm drop, rubber sole",
+   "k": 50000.0,
+   "change_in_0p2ms": [
+    8,
+    9,
+    9,
+    8
+   ],
+   "peak": [
+    199,
+    188,
+    178,
+    170
+   ],
+   "peak_if_it_reacts": [
+    199,
+    188,
+    178,
+    170
+   ]
+  },
+  {
+   "case": "10 cm drop, thin sole",
+   "k": 25000.0,
+   "change_in_0p2ms": [
+    25,
+    20,
+    21,
+    19
+   ],
+   "peak": [
+    268,
+    246,
+    232,
+    235
+   ],
+   "peak_if_it_reacts": [
+    268,
+    246,
+    232,
+    235
+   ]
+  },
+  {
+   "case": "10 cm drop, thin sole",
+   "k": 50000.0,
+   "change_in_0p2ms": [
+    30,
+    24,
+    25,
+    23
+   ],
+   "peak": [
+    265,
+    245,
+    230,
+    220
+   ],
+   "peak_if_it_reacts": [
+    265,
+    245,
+    230,
+    220
+   ]
+  },
+  {
+   "case": "10 cm drop, bare metal",
+   "k": 25000.0,
+   "change_in_0p2ms": [
+    48,
+    39,
+    37,
+    31
+   ],
+   "peak": [
+    383,
+    310,
+    329,
+    297
+   ],
+   "peak_if_it_reacts": [
+    407,
+    310,
+    329,
+    297
+   ]
+  },
+  {
+   "case": "10 cm drop, bare metal",
+   "k": 50000.0,
+   "change_in_0p2ms": [
+    53,
+    47,
+    47,
+    41
+   ],
+   "peak": [
+    358,
+    319,
+    331,
+    320
+   ],
+   "peak_if_it_reacts": [
+    390,
+    382,
+    428,
+    397
+   ]
+  },
+  {
+   "case": "20 cm drop, rubber sole",
+   "k": 25000.0,
+   "change_in_0p2ms": [
+    15,
+    10,
+    11,
+    10
+   ],
+   "peak": [
+    276,
+    218,
+    204,
+    196
+   ],
+   "peak_if_it_reacts": [
+    276,
+    218,
+    204,
+    196
+   ]
+  },
+  {
+   "case": "20 cm drop, rubber sole",
+   "k": 50000.0,
+   "change_in_0p2ms": [
+    18,
+    13,
+    13,
+    12
+   ],
+   "peak": [
+    281,
+    219,
+    205,
+    201
+   ],
+   "peak_if_it_reacts": [
+    281,
+    219,
+    205,
+    201
+   ]
+  }
+ ]
+}

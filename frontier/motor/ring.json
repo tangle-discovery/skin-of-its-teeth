@@ -1,0 +1,110 @@
+{
+ "36 slots 34 poles": {
+  "no current": {
+   "lobes": 2,
+   "torque_Nm_per_m": 0.31266146676715384,
+   "pressure_Pa_by_time_order": {
+    "0": 0.7,
+    "2": 49489.7,
+    "4": 0.6,
+    "-4": 0.3,
+    "-2": 0.7
+   },
+   "static_bend_um_with_housing": 60.739596251319185,
+   "static_bend_um_bare_ring": 235.7910350079799
+  },
+  "full current": {
+   "lobes": 2,
+   "torque_Nm_per_m": 571.6503186622564,
+   "pressure_Pa_by_time_order": {
+    "0": 1.0,
+    "2": 103592.0,
+    "4": 0.4,
+    "-4": 6231.8,
+    "-2": 0.8
+   },
+   "static_bend_um_with_housing": 127.14047900138091,
+   "static_bend_um_bare_ring": 493.5591769676085
+  },
+  "ring_note_Hz": {
+   "with_housing": 500.2135230370557,
+   "bare": 262.48311274604737
+  },
+  "knee_speed_rad_s_when_twice_electrical_hits_it": {
+   "with_housing": 4.077512313097957,
+   "bare": 2.1396425224653544
+  }
+ },
+ "36 slots 32 poles": {
+  "no current": {
+   "lobes": 4,
+   "torque_Nm_per_m": 0.32941820924261417,
+   "pressure_Pa_by_time_order": {
+    "0": 0.4,
+    "2": 49106.4,
+    "4": 0.2,
+    "-4": 181.3,
+    "-2": 0.2
+   },
+   "static_bend_um_with_housing": 2.410767834284169,
+   "static_bend_um_bare_ring": 9.35859765115684
+  },
+  "full current": {
+   "lobes": 4,
+   "torque_Nm_per_m": 561.8146534631031,
+   "pressure_Pa_by_time_order": {
+    "0": 0.4,
+    "2": 97953.7,
+    "4": 0.3,
+    "-4": 5906.6,
+    "-2": 0.2
+   },
+   "static_bend_um_with_housing": 4.808816658185481,
+   "static_bend_um_bare_ring": 18.667820120265347
+  },
+  "ring_note_Hz": {
+   "with_housing": 2712.7887139877853,
+   "bare": 1423.5145454416502
+  },
+  "knee_speed_rad_s_when_twice_electrical_hits_it": {
+   "with_housing": 23.495503778603606,
+   "bare": 12.329080849114767
+  }
+ },
+ "36 slots 30 poles": {
+  "no current": {
+   "lobes": 6,
+   "torque_Nm_per_m": 0.5055151532264736,
+   "pressure_Pa_by_time_order": {
+    "0": 0.0,
+    "2": 47688.9,
+    "4": 0.0,
+    "-4": 0.0,
+    "-2": 0.0
+   },
+   "static_bend_um_with_housing": 0.4300124821541425,
+   "static_bend_um_bare_ring": 1.6693079060642197
+  },
+  "full current": {
+   "lobes": 6,
+   "torque_Nm_per_m": 546.6712398272814,
+   "pressure_Pa_by_time_order": {
+    "0": 0.1,
+    "2": 92090.1,
+    "4": 0.0,
+    "-4": 5640.8,
+    "-2": 0.1
+   },
+   "static_bend_um_with_housing": 0.8303802465743925,
+   "static_bend_um_bare_ring": 3.2235350557784637
+  },
+  "ring_note_Hz": {
+   "with_housing": 6435.875185353269,
+   "bare": 3377.174894512852
+  },
+  "knee_speed_rad_s_when_twice_electrical_hits_it": {
+   "with_housing": 59.45729237475038,
+   "bare": 31.19974662664244
+  }
+ }
+}

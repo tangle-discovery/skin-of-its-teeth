@@ -1,0 +1,155 @@
+{
+ "chosen": {
+  "inner_press_um": [
+   5,
+   12
+  ],
+  "arrival_play_um": [
+   10,
+   15
+  ],
+  "squeeze_at_minus20C_um": 27.8,
+  "drag_at_minus20C_Nm": [
+   1.0,
+   3.4
+  ],
+  "drag_at_20C_Nm": [
+   0.5,
+   1.7
+  ],
+  "play_at_91C_um": 15.0,
+  "rock_at_91C_um_over_10p5_mm": 3.67,
+  "inner_press_at_91C_um": [
+   -7.4,
+   -0.4
+  ]
+ },
+ "cases": [
+  {
+   "inner_press_um": [
+    5,
+    12
+   ],
+   "arrival_play_um": [
+    10,
+    15
+   ],
+   "squeeze_at_minus20C_um": 27.8,
+   "drag_at_minus20C_Nm": [
+    1.0,
+    3.4
+   ],
+   "drag_at_20C_Nm": [
+    0.5,
+    1.7
+   ],
+   "play_at_91C_um": 15.0,
+   "rock_at_91C_um_over_10p5_mm": 3.67,
+   "inner_press_at_91C_um": [
+    -7.4,
+    -0.4
+   ]
+  },
+  {
+   "inner_press_um": [
+    12,
+    20
+   ],
+   "arrival_play_um": [
+    10,
+    15
+   ],
+   "squeeze_at_minus20C_um": 30.8,
+   "drag_at_minus20C_Nm": [
+    1.1,
+    3.7
+   ],
+   "drag_at_20C_Nm": [
+    0.6,
+    2.1
+   ],
+   "play_at_91C_um": 15.0,
+   "rock_at_91C_um_over_10p5_mm": 3.67,
+   "inner_press_at_91C_um": [
+    -0.4,
+    7.6
+   ]
+  },
+  {
+   "inner_press_um": [
+    12,
+    20
+   ],
+   "arrival_play_um": [
+    15,
+    20
+   ],
+   "squeeze_at_minus20C_um": 25.8,
+   "drag_at_minus20C_Nm": [
+    0.9,
+    3.1
+   ],
+   "drag_at_20C_Nm": [
+    0.4,
+    1.5
+   ],
+   "play_at_91C_um": 20.0,
+   "rock_at_91C_um_over_10p5_mm": 4.51,
+   "inner_press_at_91C_um": [
+    -0.4,
+    7.6
+   ]
+  },
+  {
+   "inner_press_um": [
+    0,
+    8
+   ],
+   "arrival_play_um": [
+    10,
+    15
+   ],
+   "squeeze_at_minus20C_um": 26.3,
+   "drag_at_minus20C_Nm": [
+    1.0,
+    3.2
+   ],
+   "drag_at_20C_Nm": [
+    0.5,
+    1.5
+   ],
+   "play_at_91C_um": 15.0,
+   "rock_at_91C_um_over_10p5_mm": 3.67,
+   "inner_press_at_91C_um": [
+    -12.4,
+    -4.4
+   ]
+  },
+  {
+   "inner_press_um": [
+    -8,
+    0
+   ],
+   "arrival_play_um": [
+    10,
+    15
+   ],
+   "squeeze_at_minus20C_um": 23.2,
+   "drag_at_minus20C_Nm": [
+    0.8,
+    2.8
+   ],
+   "drag_at_20C_Nm": [
+    0.3,
+    1.2
+   ],
+   "play_at_91C_um": 15.0,
+   "rock_at_91C_um_over_10p5_mm": 3.67,
+   "inner_press_at_91C_um": [
+    -20.4,
+    -12.4
+   ]
+  }
+ ],
+ "note": "friction 0.003 to 0.01 assumed; nothing measured. The CAD engineer's formula with rigid rollers and stiffer seats gives 4.9 N.m at -20 C for the chosen fit (analysis/structure/hot_fits.py)"
+}

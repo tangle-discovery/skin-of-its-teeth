@@ -1,0 +1,6 @@
+shock x1    881 g  159 N·m/kg  saves   3.9%  predicted 11.0  gear 376 motor 232 i=25.1
+shock x1.25 881 g  159 N·m/kg  saves   3.9%  predicted 11.0  gear 376 motor 232 i=25.1
+shock x1.5  881 g  159 N·m/kg  saves   3.9%  predicted 9.0  gear 376 motor 232 i=25.1
+shock x1.75 896 g  156 N·m/kg  saves   2.3%  predicted 4.5  gear 370 motor 252 i=22.7
+shock x2    917 g  153 N·m/kg  saves   0.0%  predicted 0.0  gear 390 motor 252 i=22.7
+shock x2.5  992 g  141 N·m/kg  saves  -8.2%  predicted -9.0  gear 462 motor 252 i=22.7

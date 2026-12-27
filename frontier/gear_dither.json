@@ -1,0 +1,173 @@
+{
+ "rows": [
+  {
+   "contact": "stage 1 planet needles",
+   "turns_per_knee_turn": 11.47,
+   "load": "5 N.m at the knee, 15 N on the worst needle",
+   "footprint_mm": 0.0076,
+   "pressure_MPa": 270,
+   "walk_mm_per_deg": 0.4805,
+   "own_deg": 0.016,
+   "next_deg": 4.8
+  },
+  {
+   "contact": "stage 2 planet needles",
+   "turns_per_knee_turn": 2.92,
+   "load": "5 N.m at the knee, 25 N on the worst needle",
+   "footprint_mm": 0.0115,
+   "pressure_MPa": 391,
+   "walk_mm_per_deg": 0.1486,
+   "own_deg": 0.078,
+   "next_deg": 15.1
+  },
+  {
+   "contact": "output crossed rollers",
+   "turns_per_knee_turn": 1.0,
+   "load": "60 N on the worst roller, assumed for 5 N.m",
+   "footprint_mm": 0.0416,
+   "pressure_MPa": 967,
+   "walk_mm_per_deg": 0.2965,
+   "own_deg": 0.14,
+   "next_deg": 16.7
+  },
+  {
+   "contact": "stage 1 planet needles",
+   "turns_per_knee_turn": 11.47,
+   "load": "20 N.m at the knee, 58 N on the worst needle",
+   "footprint_mm": 0.0153,
+   "pressure_MPa": 541,
+   "walk_mm_per_deg": 0.4805,
+   "own_deg": 0.032,
+   "next_deg": 4.8
+  },
+  {
+   "contact": "stage 2 planet needles",
+   "turns_per_knee_turn": 2.92,
+   "load": "20 N.m at the knee, 99 N on the worst needle",
+   "footprint_mm": 0.0231,
+   "pressure_MPa": 783,
+   "walk_mm_per_deg": 0.1486,
+   "own_deg": 0.155,
+   "next_deg": 15.1
+  },
+  {
+   "contact": "output crossed rollers",
+   "turns_per_knee_turn": 1.0,
+   "load": "85 N on the worst roller, assumed for 20 N.m",
+   "footprint_mm": 0.0495,
+   "pressure_MPa": 1151,
+   "walk_mm_per_deg": 0.2965,
+   "own_deg": 0.167,
+   "next_deg": 16.7
+  },
+  {
+   "contact": "stage 1 planet needles",
+   "turns_per_knee_turn": 11.47,
+   "load": "45 N.m at the knee, 132 N on the worst needle",
+   "footprint_mm": 0.0229,
+   "pressure_MPa": 811,
+   "walk_mm_per_deg": 0.4805,
+   "own_deg": 0.048,
+   "next_deg": 4.8
+  },
+  {
+   "contact": "stage 2 planet needles",
+   "turns_per_knee_turn": 2.92,
+   "load": "45 N.m at the knee, 223 N on the worst needle",
+   "footprint_mm": 0.0346,
+   "pressure_MPa": 1174,
+   "walk_mm_per_deg": 0.1486,
+   "own_deg": 0.233,
+   "next_deg": 15.1
+  },
+  {
+   "contact": "output crossed rollers",
+   "turns_per_knee_turn": 1.0,
+   "load": "120 N on the worst roller, assumed for 45 N.m",
+   "footprint_mm": 0.0588,
+   "pressure_MPa": 1367,
+   "walk_mm_per_deg": 0.2965,
+   "own_deg": 0.198,
+   "next_deg": 16.7
+  },
+  {
+   "contact": "rotor ball bearing, 10 mm bore",
+   "turns_per_knee_turn": 22.67,
+   "load": "25 N (assumed)",
+   "footprint_mm": 0.0421,
+   "pressure_MPa": 1753,
+   "walk_mm_per_deg": 1.2165,
+   "own_deg": 0.035,
+   "next_deg": 2.6
+  },
+  {
+   "contact": "rotor ball bearing, 20 mm bore",
+   "turns_per_knee_turn": 22.67,
+   "load": "25 N (assumed)",
+   "footprint_mm": 0.0463,
+   "pressure_MPa": 1249,
+   "walk_mm_per_deg": 2.3007,
+   "own_deg": 0.02,
+   "next_deg": 2.2
+  }
+ ],
+ "gimbal_1988": {
+  "footprint_mm": 0.0241,
+  "travel_mm": 0.172,
+  "travel_over_footprint": 7.2
+ },
+ "tooth": {
+  "contact": "stage 2 sun flank at the pitch point",
+  "load": "20 N.m at the knee",
+  "footprint_mm": 0.038,
+  "pressure_MPa": 533,
+  "walk_mm_per_deg": 0.2199,
+  "own_deg": 0.173
+ },
+ "almen": {
+  "travel_in": [
+   0,
+   0.004,
+   0.008,
+   0.012
+  ],
+  "worst": "0.004 and 0.008 in",
+  "footprints": [
+   {
+    "ball_in": 0.28125,
+    "groove_over_ball": 0.505,
+    "footprint_along_track_in": 0.009
+   },
+   {
+    "ball_in": 0.3125,
+    "groove_over_ball": 0.508,
+    "footprint_along_track_in": 0.01
+   },
+   {
+    "ball_in": 0.34375,
+    "groove_over_ball": 0.51,
+    "footprint_along_track_in": 0.011
+   },
+   {
+    "ball_in": 0.375,
+    "groove_over_ball": 0.514,
+    "footprint_along_track_in": 0.012
+   },
+   {
+    "ball_in": 0.40625,
+    "groove_over_ball": 0.518,
+    "footprint_along_track_in": 0.0129
+   },
+   {
+    "ball_in": 0.4375,
+    "groove_over_ball": 0.523,
+    "footprint_along_track_in": 0.0139
+   },
+   {
+    "ball_in": 0.5,
+    "groove_over_ball": 0.535,
+    "footprint_along_track_in": 0.0157
+   }
+  ]
+ }
+}

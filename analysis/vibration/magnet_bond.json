@@ -1,0 +1,77 @@
+{
+ "src": "computed; glue modulus and slit filling assumed",
+ "pitch_mm": 2.59,
+ "slit_mm": 0.041,
+ "rows": [
+  {
+   "case": "slits empty, soft glue",
+   "glue_MPa": 700.0,
+   "mesh": 1,
+   "bending_stiffness_vs_steel_alone": 1.09,
+   "smooth_layer_hoop_MPa": 245
+  },
+  {
+   "case": "slits empty, soft glue",
+   "glue_MPa": 700.0,
+   "mesh": 2,
+   "bending_stiffness_vs_steel_alone": 1.09,
+   "smooth_layer_hoop_MPa": 244
+  },
+  {
+   "case": "slits empty, stiff glue",
+   "glue_MPa": 2500.0,
+   "mesh": 1,
+   "bending_stiffness_vs_steel_alone": 1.25,
+   "smooth_layer_hoop_MPa": 662
+  },
+  {
+   "case": "slits empty, stiff glue",
+   "glue_MPa": 2500.0,
+   "mesh": 2,
+   "bending_stiffness_vs_steel_alone": 1.25,
+   "smooth_layer_hoop_MPa": 660
+  },
+  {
+   "case": "slits full, glue hot and soft",
+   "glue_MPa": 100.0,
+   "mesh": 1,
+   "bending_stiffness_vs_steel_alone": 4.79,
+   "smooth_layer_hoop_MPa": 10847
+  },
+  {
+   "case": "slits full, glue hot and soft",
+   "glue_MPa": 100.0,
+   "mesh": 2,
+   "bending_stiffness_vs_steel_alone": 4.78,
+   "smooth_layer_hoop_MPa": 10842
+  },
+  {
+   "case": "slits full of soft glue",
+   "glue_MPa": 700.0,
+   "mesh": 1,
+   "bending_stiffness_vs_steel_alone": 15.41,
+   "smooth_layer_hoop_MPa": 54325
+  },
+  {
+   "case": "slits full of soft glue",
+   "glue_MPa": 700.0,
+   "mesh": 2,
+   "bending_stiffness_vs_steel_alone": 15.41,
+   "smooth_layer_hoop_MPa": 54303
+  },
+  {
+   "case": "slits full of stiff glue",
+   "glue_MPa": 2500.0,
+   "mesh": 1,
+   "bending_stiffness_vs_steel_alone": 23.28,
+   "smooth_layer_hoop_MPa": 104535
+  },
+  {
+   "case": "slits full of stiff glue",
+   "glue_MPa": 2500.0,
+   "mesh": 2,
+   "bending_stiffness_vs_steel_alone": 23.27,
+   "smooth_layer_hoop_MPa": 104505
+  }
+ ]
+}

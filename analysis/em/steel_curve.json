@@ -1,0 +1,19 @@
+{
+ "src": "analysis/em/steel_curve.py, computed; B-H table opened in the FEMM library (Vanadium Permedur, xfemm matlib.dat)",
+ "J_A_mm2": [
+  3.0,
+  20.0,
+  35.0,
+  50.0,
+  60.0,
+  70.0
+ ],
+ "torque_kept": [
+  0.9989,
+  0.9975,
+  0.9957,
+  0.9936,
+  0.9919,
+  0.9907
+ ]
+}

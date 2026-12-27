@@ -1,0 +1,96 @@
+{
+ "kind": "computed",
+ "source": "end_effect.py: FEniCSx 3D scalar potential, no current, Newton, relative residual below 1e-7",
+ "design_version": "v3",
+ "Br_80C": 1.2982599999999997,
+ "note": "flux per metre of stack over 2D flux per metre; magnets and rotor ring equal to the stack; one tooth facing one pole, tooth pitch set equal to pole pitch",
+ "points": [
+  {
+   "kind": "solved",
+   "L_mm": 13.8,
+   "h": 1.4,
+   "ratio": 0.9874470674106048,
+   "ndof": 25200,
+   "residual": 6.67250479323146e-09,
+   "flux2D": 0.0023972666791399824
+  },
+  {
+   "kind": "solved",
+   "L_mm": 13.8,
+   "h": 1.0,
+   "ratio": 0.9874077455343839,
+   "ndof": 61198,
+   "residual": 2.3746773180462324e-09,
+   "flux2D": 0.0023936085802901104
+  },
+  {
+   "kind": "solved",
+   "L_mm": 8.0,
+   "h": 1.4,
+   "ratio": 0.9781431081552845,
+   "ndof": 23184,
+   "residual": 6.67250479323146e-09,
+   "flux2D": 0.0023972666791399824
+  },
+  {
+   "kind": "linear iron",
+   "L_mm": 13.8,
+   "h": 1.0,
+   "ratio": 0.9829591875824104,
+   "ndof": 61198,
+   "residual": null,
+   "flux2D": 0.0024137127914098523
+  },
+  {
+   "kind": "solved",
+   "L_mm": 12.0,
+   "h": 1.4,
+   "ratio": 0.9855439221053629,
+   "ndof": 25200,
+   "residual": 6.67250479323146e-09,
+   "flux2D": 0.0023972666791399824
+  },
+  {
+   "kind": "solved",
+   "L_mm": 16.0,
+   "h": 1.4,
+   "ratio": 0.9891920370042184,
+   "ndof": 27216,
+   "residual": 6.67250479323146e-09,
+   "flux2D": 0.0023972666791399824
+  },
+  {
+   "kind": "proxy: magnets 1.3 times stronger",
+   "L_mm": 13.8,
+   "h": 1.4,
+   "ratio": 0.9952217248260032,
+   "ndof": 25200,
+   "residual": 2.7430570666303853e-11,
+   "flux2D": 0.0025871672634128914
+  }
+ ],
+ "mesh_difference_at_design_length": 3.932187622091021e-05,
+ "equal_length": {
+  "L_mm": [
+   8.0,
+   12.0,
+   13.8,
+   16.0
+  ],
+  "ratio": [
+   0.9781431081552845,
+   0.9855439221053629,
+   0.9874077455343839,
+   0.9891920370042184
+  ],
+  "note": "every entry is a 3D solution without current"
+ },
+ "judgement_under_load": {
+  "range": [
+   0.98,
+   0.99
+  ],
+  "kind": "assumed",
+  "why": "no loaded 3D solve was run"
+ }
+}

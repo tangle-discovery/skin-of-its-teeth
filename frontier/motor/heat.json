@@ -1,0 +1,59 @@
+{
+ "design": "v3.1",
+ "base": {
+  "seconds_at_145": 14.4,
+  "copper_W_at_100C": 648,
+  "walk_C": 37.2,
+  "squat_C": 76.6,
+  "run_C": 98.8
+ },
+ "wires in hand: 4 instead of 5": {
+  "fill": 0.388,
+  "seconds_at_145": 8.5,
+  "copper_W_at_100C": 810,
+  "walk_C": 38.7,
+  "squat_C": 91.7,
+  "run_C": 117.6
+ },
+ "one flat wire per turn, fill 0.60 (assumed)": {
+  "fill": 0.6,
+  "seconds_at_145": 23.5,
+  "copper_W_at_100C": 524,
+  "walk_C": 36.0,
+  "squat_C": 65.9,
+  "run_C": 85.6
+ },
+ "stator joint, K/W": {
+  "0.05 mm glue": 0.018,
+  "0.05 mm still air": 0.547,
+  "1 mm still air": 10.939
+ },
+ "0.05 mm of air instead of glue between stator and housing": {
+  "seconds_at_145": 11.7,
+  "copper_W_at_100C": 648,
+  "walk_C": 40.1,
+  "squat_C": 94.1,
+  "run_C": 123.7
+ },
+ "0.05 mm air film along the slot liner": {
+  "seconds_at_145": 7.2,
+  "copper_W_at_100C": 648,
+  "walk_C": 37.9,
+  "squat_C": 84.2,
+  "run_C": 108.2
+ },
+ "iron loses twice our figure": {
+  "seconds_at_145": 14.4,
+  "copper_W_at_100C": 648,
+  "walk_C": 41.1,
+  "squat_C": 77.6,
+  "run_C": 109.2
+ },
+ "iron as the catalogue says (our build factor of 1.6 taken out)": {
+  "seconds_at_145": 14.4,
+  "copper_W_at_100C": 648,
+  "walk_C": 35.7,
+  "squat_C": 76.2,
+  "run_C": 94.8
+ }
+}

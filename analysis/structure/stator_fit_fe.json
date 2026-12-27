@@ -1,0 +1,376 @@
+{
+ "design": "v3.1",
+ "mesh_factor": 1.0,
+ "fit_um_on_diameter": [
+  125.0,
+  145.0
+ ],
+ "diameter_mm": 76.434,
+ "lost_um_per_100K": 104.71458,
+ "A": {
+  "nodes": 4784,
+  "per_100um": {
+   "mean_pressure_MPa": 2.934124175320241,
+   "contact_share": 0.6881720430107527,
+   "housing_hoop_mid_MPa": 67.65584376476596,
+   "housing_vm_max_MPa": 76.15129445566807,
+   "vm_max_at": [
+    38.22,
+    13.48
+   ],
+   "yoke_hoop_mid_MPa": -68.71521996266269,
+   "stator_bore_shrinks_um": 25.534245277932836,
+   "bore_taper_um": 31.97096532042975
+  },
+  "diameter_change_um_per_100um": {
+   "outside_over_stator": 73.83145524216293,
+   "cover_seat": -5.420828973923907,
+   "carrier_bearing_seat": 2.298300707673842,
+   "ring2_pilot_zone": -1.548409981804173,
+   "thigh_rim_outside": 2.487330883212894,
+   "output_bearing_seat": 0.27273129189104023
+  }
+ },
+ "B_stop_teeth": {
+  "nodes": 42218,
+  "tooth_end_diameter_change_um_per_100um": [
+   -110.22,
+   -77.5,
+   -43.75,
+   -16.39,
+   3.76,
+   16.08,
+   20.22
+  ],
+  "per_100um": {
+   "housing_vm_far_MPa": 67.51475960935748,
+   "housing_vm_at_notch_MPa": 115.6414979274986,
+   "at": [
+    38.22,
+    0.07
+   ],
+   "stator_vm_at_notch_MPa": 387.5333224667779,
+   "yoke_vm_far_MPa": 64.9867268834592,
+   "yoke_vm_max_MPa": 435.3237860903216,
+   "contact_share": 1.0
+  }
+ },
+ "B_wire_channel": {
+  "nodes": 42322,
+  "tooth_end_diameter_change_um_per_100um": [
+   -27.51,
+   -26.48,
+   -25.15,
+   -24.07,
+   -23.27,
+   -22.78,
+   -22.62
+  ],
+  "per_100um": {
+   "housing_vm_far_MPa": 70.15260788258928,
+   "housing_vm_at_notch_MPa": 128.5155515552072,
+   "at": [
+    39.39,
+    1.49
+   ],
+   "stator_vm_at_notch_MPa": 85.11565481898631,
+   "yoke_vm_far_MPa": 66.42337403782115,
+   "yoke_vm_max_MPa": 112.56288737774389,
+   "contact_share": 0.9717138103161398
+  }
+ },
+ "B_rejected_long_pin": {
+  "nodes": 46034,
+  "tooth_end_diameter_change_um_per_100um": [
+   -131.74,
+   -90.92,
+   -48.99,
+   -14.97,
+   10.1,
+   25.46,
+   30.63
+  ],
+  "per_100um": {
+   "housing_vm_far_MPa": 65.96638856253789,
+   "housing_vm_at_notch_MPa": 266.13506966865646,
+   "at": [
+    38.62,
+    0.02
+   ],
+   "stator_vm_at_notch_MPa": 452.31124046587865,
+   "yoke_vm_far_MPa": 63.05667387827249,
+   "yoke_vm_max_MPa": 452.31124046587865,
+   "contact_share": 0.9417637271214643
+  }
+ },
+ "B_rejected_inside_groove": {
+  "nodes": 47014,
+  "tooth_end_diameter_change_um_per_100um": [
+   -80.77,
+   -60.69,
+   -36.37,
+   -16.7,
+   -2.2,
+   6.68,
+   9.67
+  ],
+  "per_100um": {
+   "housing_vm_far_MPa": 69.21987090255476,
+   "housing_vm_at_notch_MPa": 216.452569516455,
+   "at": [
+    38.86,
+    0.75
+   ],
+   "stator_vm_at_notch_MPa": 175.21846262170988,
+   "yoke_vm_far_MPa": 65.72050920229134,
+   "yoke_vm_max_MPa": 175.21846262170988,
+   "contact_share": 0.8386023294509152
+  }
+ },
+ "bore": {
+  "shrinks_on_diameter_um": [
+   31.917806597416046,
+   37.02465565300261
+  ],
+  "taper_on_radius_um": 21.580401591290084,
+  "out_of_round_on_radius_um": {
+   "channel": 3.3007500000000007,
+   "stop_teeth_scaled_by_length": 7.49336170212766,
+   "rejected_long_pins": 109.59975000000001,
+   "rejected_inside_groove": 61.047000000000004
+  },
+  "note": "out of round: highest minus lowest radius; taper: highest minus lowest radius along the length; both at the middle of the fit band"
+ },
+ "out_of_round_per_100um_by_mesh_factor": {
+  "0.7": {
+   "dog": 63.519999999999996,
+   "channel": 2.465
+  },
+  "0.5": {
+   "dog": 65.22,
+   "channel": 2.4450000000000003
+  }
+ },
+ "cases": {
+  "cold, -20 C": {
+   "housing_C": -20,
+   "stator_C": -20,
+   "lost_um": -41.9,
+   "loosest": {
+    "left_um": 166.9,
+    "pressure_MPa": 4.9,
+    "wall_hoop_MPa": 112.9,
+    "wall_peak_at_notch_MPa": 214.5,
+    "yoke_hoop_MPa": -114.7,
+    "friction_torque_Nm": 76.0,
+    "centre_can_shift_um": 0.0
+   },
+   "tightest": {
+    "left_um": 186.9,
+    "pressure_MPa": 5.48,
+    "wall_hoop_MPa": 126.4,
+    "wall_peak_at_notch_MPa": 240.2,
+    "yoke_hoop_MPa": -128.4,
+    "friction_torque_Nm": 85.1,
+    "centre_can_shift_um": 0.0
+   }
+  },
+  "at rest, 20 C": {
+   "housing_C": 20,
+   "stator_C": 20,
+   "lost_um": 0.0,
+   "loosest": {
+    "left_um": 125.0,
+    "pressure_MPa": 3.67,
+    "wall_hoop_MPa": 84.6,
+    "wall_peak_at_notch_MPa": 160.6,
+    "yoke_hoop_MPa": -85.9,
+    "friction_torque_Nm": 56.9,
+    "centre_can_shift_um": 0.0
+   },
+   "tightest": {
+    "left_um": 145.0,
+    "pressure_MPa": 4.25,
+    "wall_hoop_MPa": 98.1,
+    "wall_peak_at_notch_MPa": 186.3,
+    "yoke_hoop_MPa": -99.6,
+    "friction_torque_Nm": 66.1,
+    "centre_can_shift_um": 0.0
+   }
+  },
+  "walk, steady": {
+   "housing_C": 36.1,
+   "stator_C": 36.9,
+   "lost_um": 16.3,
+   "loosest": {
+    "left_um": 108.7,
+    "pressure_MPa": 3.19,
+    "wall_hoop_MPa": 73.6,
+    "wall_peak_at_notch_MPa": 139.7,
+    "yoke_hoop_MPa": -74.7,
+    "friction_torque_Nm": 49.5,
+    "centre_can_shift_um": 0.0
+   },
+   "tightest": {
+    "left_um": 128.7,
+    "pressure_MPa": 3.78,
+    "wall_hoop_MPa": 87.1,
+    "wall_peak_at_notch_MPa": 165.4,
+    "yoke_hoop_MPa": -88.5,
+    "friction_torque_Nm": 58.6,
+    "centre_can_shift_um": 0.0
+   }
+  },
+  "squat, steady": {
+   "housing_C": 70.5,
+   "stator_C": 74.3,
+   "lost_um": 50.1,
+   "loosest": {
+    "left_um": 74.9,
+    "pressure_MPa": 2.2,
+    "wall_hoop_MPa": 50.7,
+    "wall_peak_at_notch_MPa": 96.3,
+    "yoke_hoop_MPa": -51.5,
+    "friction_torque_Nm": 34.1,
+    "centre_can_shift_um": 0.0
+   },
+   "tightest": {
+    "left_um": 94.9,
+    "pressure_MPa": 2.79,
+    "wall_hoop_MPa": 64.2,
+    "wall_peak_at_notch_MPa": 122.0,
+    "yoke_hoop_MPa": -65.2,
+    "friction_torque_Nm": 43.3,
+    "centre_can_shift_um": 0.0
+   }
+  },
+  "run, steady": {
+   "housing_C": 90.8,
+   "stator_C": 96.0,
+   "lost_um": 70.3,
+   "loosest": {
+    "left_um": 54.7,
+    "pressure_MPa": 1.61,
+    "wall_hoop_MPa": 37.0,
+    "wall_peak_at_notch_MPa": 70.3,
+    "yoke_hoop_MPa": -37.6,
+    "friction_torque_Nm": 24.9,
+    "centre_can_shift_um": 0.0
+   },
+   "tightest": {
+    "left_um": 74.7,
+    "pressure_MPa": 2.19,
+    "wall_hoop_MPa": 50.6,
+    "wall_peak_at_notch_MPa": 96.0,
+    "yoke_hoop_MPa": -51.3,
+    "friction_torque_Nm": 34.0,
+    "centre_can_shift_um": 0.0
+   }
+  },
+  "winding held at 155 C": {
+   "housing_C": 139.3,
+   "stator_C": 149.0,
+   "lost_um": 117.7,
+   "loosest": {
+    "left_um": 7.3,
+    "pressure_MPa": 0.21,
+    "wall_hoop_MPa": 4.9,
+    "wall_peak_at_notch_MPa": 9.4,
+    "yoke_hoop_MPa": -5.0,
+    "friction_torque_Nm": 3.3,
+    "centre_can_shift_um": 0.0
+   },
+   "tightest": {
+    "left_um": 27.3,
+    "pressure_MPa": 0.8,
+    "wall_hoop_MPa": 18.5,
+    "wall_peak_at_notch_MPa": 35.1,
+    "yoke_hoop_MPa": -18.8,
+    "friction_torque_Nm": 12.4,
+    "centre_can_shift_um": 0.0
+   }
+  },
+  "potting cure at 100 C": {
+   "housing_C": 100,
+   "stator_C": 100,
+   "lost_um": 83.8,
+   "loosest": {
+    "left_um": 41.2,
+    "pressure_MPa": 1.21,
+    "wall_hoop_MPa": 27.9,
+    "wall_peak_at_notch_MPa": 53.0,
+    "yoke_hoop_MPa": -28.3,
+    "friction_torque_Nm": 18.8,
+    "centre_can_shift_um": 0.0
+   },
+   "tightest": {
+    "left_um": 61.2,
+    "pressure_MPa": 1.8,
+    "wall_hoop_MPa": 41.4,
+    "wall_peak_at_notch_MPa": 78.7,
+    "yoke_hoop_MPa": -42.1,
+    "friction_torque_Nm": 27.9,
+    "centre_can_shift_um": 0.0
+   }
+  },
+  "potting cure at 150 C": {
+   "housing_C": 150,
+   "stator_C": 150,
+   "lost_um": 136.1,
+   "loosest": {
+    "left_um": -11.1,
+    "pressure_MPa": 0.0,
+    "wall_hoop_MPa": 0.0,
+    "wall_peak_at_notch_MPa": 0.0,
+    "yoke_hoop_MPa": -0.0,
+    "friction_torque_Nm": 0.0,
+    "centre_can_shift_um": 5.6
+   },
+   "tightest": {
+    "left_um": 8.9,
+    "pressure_MPa": 0.26,
+    "wall_hoop_MPa": 6.0,
+    "wall_peak_at_notch_MPa": 11.4,
+    "yoke_hoop_MPa": -6.1,
+    "friction_torque_Nm": 4.0,
+    "centre_can_shift_um": 0.0
+   }
+  }
+ },
+ "stop": {
+  "n": 3,
+  "w": 3.0,
+  "deep": 0.7,
+  "long": 1.2,
+  "ring": 1.2,
+  "ri": 37.217,
+  "ang": [
+   0.08726646259971647,
+   2.181661564992912,
+   4.276056667386107
+  ],
+  "torque_Nm": 9.977744360902255,
+  "bearing_MPa": 104.56128992097086,
+  "force_each_N": 87.83148353361553,
+  "if_one_carries_all_bearing_MPa": 313.6838697629126
+ },
+ "part": "stator",
+ "E_GPa": 200,
+ "contact_lost_above_C_uniform": {
+  "loosest": 139.3721065395096,
+  "tightest": 158.47164358583112
+ },
+ "drop_in": {
+  "housing_C_for_100um_clearance_at_tightest": 156.98204294012442
+ },
+ "steel_in_aluminium_seats_open_by_um_at_89C": {
+  "output bearing outer ring, 76 mm": 63.0,
+  "carrier bearing outer ring, 27 mm": 22.0,
+  "ring 2 pilot": 54.0
+ },
+ "src": "computed, finite elements; material data from memory or search excerpts, friction assumed",
+ "hand_thin_ring_per_100um": {
+  "pressure_MPa": 2.1872608317135245,
+  "wall_hoop_MPa": 69.65878933799631
+ }
+}

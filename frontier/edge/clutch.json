@@ -1,0 +1,83 @@
+[
+ {
+  "cap_Nm": 145.0,
+  "cycloid_g": 715,
+  "cycloid_ratio": 62.0,
+  "felt_inertia_kgm2": 0.127,
+  "planets_g": 881,
+  "clutch_may_weigh_g": 165,
+  "against_ours_uncapped_g": 201
+ },
+ {
+  "cap_Nm": 175.0,
+  "cycloid_g": 732,
+  "cycloid_ratio": 56.0,
+  "felt_inertia_kgm2": 0.092,
+  "planets_g": 881,
+  "clutch_may_weigh_g": 148,
+  "against_ours_uncapped_g": 184
+ },
+ {
+  "cap_Nm": 200.0,
+  "cycloid_g": 742,
+  "cycloid_ratio": 56.0,
+  "felt_inertia_kgm2": 0.091,
+  "planets_g": 881,
+  "clutch_may_weigh_g": 139,
+  "against_ours_uncapped_g": 174
+ },
+ {
+  "cap_Nm": 240.0,
+  "cycloid_g": 760,
+  "cycloid_ratio": 62.0,
+  "felt_inertia_kgm2": 0.119,
+  "planets_g": 890,
+  "clutch_may_weigh_g": 130,
+  "against_ours_uncapped_g": 156
+ },
+ {
+  "cap_Nm": 290.0,
+  "cycloid_g": 820,
+  "cycloid_ratio": 62.0,
+  "felt_inertia_kgm2": 0.117,
+  "planets_g": 917,
+  "clutch_may_weigh_g": 97,
+  "against_ours_uncapped_g": 97
+ },
+ {
+  "cap_Nm": 340.0,
+  "cycloid_g": 876,
+  "cycloid_ratio": 62.0,
+  "felt_inertia_kgm2": 0.113,
+  "planets_g": 968,
+  "clutch_may_weigh_g": 93,
+  "against_ours_uncapped_g": 41
+ },
+ {
+  "cap_Nm": 400.0,
+  "cycloid_g": 960,
+  "cycloid_ratio": 62.0,
+  "felt_inertia_kgm2": 0.112,
+  "planets_g": null,
+  "clutch_may_weigh_g": null,
+  "against_ours_uncapped_g": -43
+ },
+ {
+  "cap_Nm": 470.0,
+  "cycloid_g": 1015,
+  "cycloid_ratio": 62.0,
+  "felt_inertia_kgm2": 0.138,
+  "planets_g": null,
+  "clutch_may_weigh_g": null,
+  "against_ours_uncapped_g": -99
+ },
+ {
+  "cap_Nm": 560.0,
+  "cycloid_g": 1108,
+  "cycloid_ratio": 62.0,
+  "felt_inertia_kgm2": 0.153,
+  "planets_g": null,
+  "clutch_may_weigh_g": null,
+  "against_ours_uncapped_g": -191
+ }
+]

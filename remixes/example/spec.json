@@ -1,0 +1,22 @@
+{
+ "torque": 60.0,
+ "diameter": 70.0,
+ "length": 60.0,
+ "speed": 12.0,
+ "mass_robot": 35.0,
+ "out": "my-ankle",
+ "minutes": 6.0,
+ "workers": 2,
+ "seed": 1,
+ "w_heat": 3.0,
+ "w_cost": 0.7,
+ "w_len": 0.0,
+ "safety_blind": 0.83,
+ "copper_limit": 60.0,
+ "hold_s": 3.0,
+ "radial_N": 1166.6666666666667,
+ "tilt_Nm": 35.0,
+ "cad": true,
+ "page": true,
+ "resume": true
+}

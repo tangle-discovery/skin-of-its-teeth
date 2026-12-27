@@ -1,0 +1,30 @@
+case,quantity,unit,reference,kind,ours,error_pct,note
+Shigley ex. 14-4,"pinion bending, Kv Km Ks incl.",psi,6417,textbook,6014.008,-6.3,AGMA J vs ISO YF*YS; reference seen only in a garbled scan excerpt
+Shigley ex. 14-4,gear bending,psi,4854,textbook,5685.387,17.1,"reference recalled from the textbook, page not opened; Ks 1.052"
+Shigley ex. 14-4,contact,psi,70360,textbook,67961.368,-3.4,"same source caveat; ISO has Zeps and ZB, AGMA spur has mN = 1"
+NASA 28T fatigue rig,"Hertz stress at pitch point, 463 N/mm",MPa,1531,published,1528.083,-0.2,
+NASA 28T fatigue rig,"pitting life, L10 test vs ISO MQ line, 463 N/mm",Mcycles,23.6,measured,174.984,641.5,positive = ISO line OPTIMISTIC; reason for SH = 1.1
+NASA 28T fatigue rig,"Hertz stress at pitch point, 578 N/mm",MPa,1710,published,1707.342,-0.2,
+NASA 28T fatigue rig,"pitting life, L10 test vs ISO MQ line, 578 N/mm",Mcycles,11.4,measured,40.367,254.1,positive = ISO line OPTIMISTIC; reason for SH = 1.1
+NASA 28T fatigue rig,"Hertz stress at pitch point, 694 N/mm",MPa,1875,published,1870.839,-0.2,
+NASA 28T fatigue rig,"pitting life, L10 test vs ISO MQ line, 694 N/mm",Mcycles,4.3,measured,12.047,180.2,positive = ISO line OPTIMISTIC; reason for SH = 1.1
+NASA 28T fatigue rig,tooth bending at 578 N/mm,MPa,248,published,535.644,116.0,NASA value is plain bending without stress concentration
+NASA 28T fatigue rig,"same, YF only (no concentration)",MPa,248,published,273.084,10.1,
+OH-58C planetary 317 hp,sun bending (all K = 1),MPa,201,published,274.622,36.6,"Bell AGMA calc., tooth thickness unpublished, x = 0 used"
+OH-58C planetary 317 hp,"planet bending, sun side",MPa,230,published,270.499,17.6,
+OH-58C planetary 317 hp,sun-planet Hertz,MPa,1131,published,1039.026,-8.1,
+OH-58C planetary 500 hp,sun bending (all K = 1),MPa,316,published,433.089,37.1,"Bell AGMA calc., tooth thickness unpublished, x = 0 used"
+OH-58C planetary 500 hp,"planet bending, sun side",MPa,363,published,426.587,17.5,
+OH-58C planetary 500 hp,sun-planet Hertz,MPa,1420,published,1304.811,-8.1,
+OH-58 strain gauges,"sun fillet stress range, 4 planets, 1846 N.m",MPa,380,measured,364.227,-4.2,"gauge range includes compression; ours is the tensile peak, so should be lower"
+OH-58C planetary 317 hp,"planet bending, ring side",MPa,214,published,316.818,48.0,
+OH-58C planetary 317 hp,ring bending,MPa,285,published,394.443,38.4,solid rim (YB = 1)
+OH-58C planetary 317 hp,planet-ring Hertz,MPa,698,published,613.19,-12.2,
+OH-58C planetary 500 hp,"planet bending, ring side",MPa,336,published,499.756,48.7,
+OH-58C planetary 500 hp,ring bending,MPa,449,published,622.202,38.6,solid rim (YB = 1)
+OH-58C planetary 500 hp,planet-ring Hertz,MPa,878,published,770.138,-12.3,
+needle cage K8x11x10,C dynamic,N,3800,published,3759.739,-1.1,"SKF; INA lists 3950; roller fill and length were CALIBRATED on this row, not independent"
+needle cage K8x11x10,C0 static,N,4250,published,4279.579,0.7,SKF; INA lists 4100
+RAIPAL 3K actuator 22:1,forward efficiency,-,0.9,measured,0.896,-0.4,"CALIBRATED: mesh friction 0.10 was chosen on this row; different teeth, same type, ratio 22.5"
+RAIPAL 3K actuator 22:1,backward efficiency,-,0.84,measured,0.887,5.5,
+C-QDD cycloid 10:1,output backlash,arcmin,7.0,measured,6.337,-9.5,"arXiv 2410.16591, +/-1.3; ours rests on an assumed 0.02 mm clearance"

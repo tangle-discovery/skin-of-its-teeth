@@ -1,0 +1,185 @@
+{
+ "src": "computed; glue assumed; nothing tapped yet",
+ "rows": [
+  {
+   "case": "slits empty, soft glue",
+   "lobes": 2,
+   "mesh_mm": 0.8,
+   "Hz": [
+    1236,
+    10523,
+    11948
+   ]
+  },
+  {
+   "case": "slits empty, stiff glue",
+   "lobes": 2,
+   "mesh_mm": 0.8,
+   "Hz": [
+    1274,
+    10882,
+    15423
+   ]
+  },
+  {
+   "case": "slits filled, soft glue",
+   "lobes": 2,
+   "mesh_mm": 0.8,
+   "Hz": [
+    2777,
+    11384,
+    16106
+   ]
+  },
+  {
+   "case": "slits filled, stiff glue",
+   "lobes": 2,
+   "mesh_mm": 0.8,
+   "Hz": [
+    3538,
+    11655,
+    16459
+   ]
+  },
+  {
+   "case": "slits empty, soft glue",
+   "lobes": 3,
+   "mesh_mm": 0.8,
+   "Hz": [
+    2883,
+    11815,
+    12513
+   ]
+  },
+  {
+   "case": "slits empty, stiff glue",
+   "lobes": 3,
+   "mesh_mm": 0.8,
+   "Hz": [
+    2987,
+    17142,
+    18669
+   ]
+  },
+  {
+   "case": "slits filled, soft glue",
+   "lobes": 3,
+   "mesh_mm": 0.8,
+   "Hz": [
+    7063,
+    17878,
+    22993
+   ]
+  },
+  {
+   "case": "slits filled, stiff glue",
+   "lobes": 3,
+   "mesh_mm": 0.8,
+   "Hz": [
+    8918,
+    18213,
+    24258
+   ]
+  },
+  {
+   "case": "slits empty, soft glue",
+   "lobes": 1,
+   "mesh_mm": 0.8,
+   "Hz": [
+    2294,
+    12070,
+    12266
+   ]
+  },
+  {
+   "case": "slits empty, stiff glue",
+   "lobes": 1,
+   "mesh_mm": 0.8,
+   "Hz": [
+    2294,
+    12742,
+    15077
+   ]
+  },
+  {
+   "case": "slits filled, soft glue",
+   "lobes": 1,
+   "mesh_mm": 0.8,
+   "Hz": [
+    2300,
+    12769,
+    16533
+   ]
+  },
+  {
+   "case": "slits filled, stiff glue",
+   "lobes": 1,
+   "mesh_mm": 0.8,
+   "Hz": [
+    2303,
+    12778,
+    17357
+   ]
+  },
+  {
+   "case": "slits empty, soft glue",
+   "lobes": 0,
+   "mesh_mm": 0.8,
+   "Hz": [
+    2229,
+    13872,
+    17248
+   ]
+  },
+  {
+   "case": "slits empty, stiff glue",
+   "lobes": 0,
+   "mesh_mm": 0.8,
+   "Hz": [
+    2229,
+    13873,
+    17281
+   ]
+  },
+  {
+   "case": "slits filled, soft glue",
+   "lobes": 0,
+   "mesh_mm": 0.8,
+   "Hz": [
+    2232,
+    13995,
+    20946
+   ]
+  },
+  {
+   "case": "slits filled, stiff glue",
+   "lobes": 0,
+   "mesh_mm": 0.8,
+   "Hz": [
+    2234,
+    14062,
+    22050
+   ]
+  },
+  {
+   "case": "slits empty, soft glue",
+   "lobes": 2,
+   "mesh_mm": 0.4,
+   "Hz": [
+    1235,
+    10507,
+    11941
+   ]
+  },
+  {
+   "case": "slits filled, soft glue",
+   "lobes": 2,
+   "mesh_mm": 0.4,
+   "Hz": [
+    2776,
+    11352,
+    16037
+   ]
+  }
+ ]
+}

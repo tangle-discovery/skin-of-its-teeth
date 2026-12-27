@@ -1,0 +1,651 @@
+{
+ "design": "v3",
+ "turns": 7,
+ "src": "computed, analysis/em/em2d.py, magnets at 80 C",
+ "cases": {
+  "no current": {
+   "NI_peak": 0.0,
+   "meshes": [
+    {
+     "mesh_h": 1.2,
+     "gap_step_deg": 0.24,
+     "nodes": 11379,
+     "torque_mean_Nm": 0.004316583625607815,
+     "torque_ripple_pp_Nm": 0.0020025506020481423,
+     "torque_orders_mNm": {
+      "1": 0.006160980752058875,
+      "2": 0.01683465713768043,
+      "3": 0.004143881652109677,
+      "4": 0.20082761441346095,
+      "5": 0.002772431329642077,
+      "6": 0.009767354613273636,
+      "7": 0.007048515424173398,
+      "8": 0.14014620757077054,
+      "9": 0.012965372827872933,
+      "10": 0.04104089313694766,
+      "11": 0.00898193119975805
+     },
+     "waves": [
+      {
+       "lobes": 0,
+       "per_electrical_turn": 0,
+       "radial_Pa": 354670,
+       "tangential_Pa": 58,
+       "phase_t_minus_r_deg": -0.0
+      },
+      {
+       "lobes": 2,
+       "per_electrical_turn": -2,
+       "radial_Pa": 66967,
+       "tangential_Pa": 67755,
+       "phase_t_minus_r_deg": 89.9
+      },
+      {
+       "lobes": 4,
+       "per_electrical_turn": -4,
+       "radial_Pa": 28284,
+       "tangential_Pa": 28234,
+       "phase_t_minus_r_deg": 90.0
+      },
+      {
+       "lobes": 6,
+       "per_electrical_turn": -6,
+       "radial_Pa": 3878,
+       "tangential_Pa": 2695,
+       "phase_t_minus_r_deg": 91.1
+      },
+      {
+       "lobes": 12,
+       "per_electrical_turn": 0,
+       "radial_Pa": 2537,
+       "tangential_Pa": 96,
+       "phase_t_minus_r_deg": -87.3
+      },
+      {
+       "lobes": 10,
+       "per_electrical_turn": -10,
+       "radial_Pa": 1525,
+       "tangential_Pa": 1061,
+       "phase_t_minus_r_deg": 88.7
+      },
+      {
+       "lobes": 14,
+       "per_electrical_turn": -2,
+       "radial_Pa": 1453,
+       "tangential_Pa": 668,
+       "phase_t_minus_r_deg": 85.2
+      },
+      {
+       "lobes": 8,
+       "per_electrical_turn": -8,
+       "radial_Pa": 1147,
+       "tangential_Pa": 1513,
+       "phase_t_minus_r_deg": 89.0
+      }
+     ]
+    },
+    {
+     "mesh_h": 0.8,
+     "gap_step_deg": 0.16000000000000003,
+     "nodes": 22134,
+     "torque_mean_Nm": 0.0015217227197043002,
+     "torque_ripple_pp_Nm": 0.00022206884007630102,
+     "torque_orders_mNm": {
+      "1": 0.0040237966907006265,
+      "2": 0.017198051145376005,
+      "3": 0.008218468980288687,
+      "4": 0.038220244728366104,
+      "5": 0.01381018323537169,
+      "6": 0.010727286641728211,
+      "7": 0.029390188745672507,
+      "8": 0.016378347131073685,
+      "9": 0.00616727402104848,
+      "10": 0.027969881043285762,
+      "11": 0.009098048730363423
+     },
+     "waves": [
+      {
+       "lobes": 0,
+       "per_electrical_turn": 0,
+       "radial_Pa": 366516,
+       "tangential_Pa": 21,
+       "phase_t_minus_r_deg": -0.0
+      },
+      {
+       "lobes": 2,
+       "per_electrical_turn": -2,
+       "radial_Pa": 57480,
+       "tangential_Pa": 62139,
+       "phase_t_minus_r_deg": 90.0
+      },
+      {
+       "lobes": 4,
+       "per_electrical_turn": -4,
+       "radial_Pa": 31041,
+       "tangential_Pa": 30634,
+       "phase_t_minus_r_deg": 90.0
+      },
+      {
+       "lobes": 6,
+       "per_electrical_turn": -6,
+       "radial_Pa": 2763,
+       "tangential_Pa": 1792,
+       "phase_t_minus_r_deg": 90.3
+      },
+      {
+       "lobes": 10,
+       "per_electrical_turn": -10,
+       "radial_Pa": 1294,
+       "tangential_Pa": 1138,
+       "phase_t_minus_r_deg": 90.0
+      },
+      {
+       "lobes": 8,
+       "per_electrical_turn": -8,
+       "radial_Pa": 1064,
+       "tangential_Pa": 1321,
+       "phase_t_minus_r_deg": 89.9
+      }
+     ]
+    }
+   ]
+  },
+  "walking, 40 % of peak current": {
+   "NI_peak": 189.4324812221345,
+   "meshes": [
+    {
+     "mesh_h": 1.2,
+     "gap_step_deg": 0.24,
+     "nodes": 11379,
+     "torque_mean_Nm": 3.461618389891741,
+     "torque_ripple_pp_Nm": 0.06439672360946735,
+     "torque_orders_mNm": {
+      "1": 0.004680401092489378,
+      "2": 0.018760027548484496,
+      "3": 0.0046954451014914675,
+      "4": 0.21017782523181985,
+      "5": 0.0006860747299243583,
+      "6": 35.868311525675026,
+      "7": 0.00368580213180368,
+      "8": 0.14424777681195328,
+      "9": 0.011676248808378522,
+      "10": 0.04516620783771945,
+      "11": 0.007717101231677967
+     },
+     "waves": [
+      {
+       "lobes": 0,
+       "per_electrical_turn": 0,
+       "radial_Pa": 351797,
+       "tangential_Pa": 46247,
+       "phase_t_minus_r_deg": -0.0
+      },
+      {
+       "lobes": 2,
+       "per_electrical_turn": -2,
+       "radial_Pa": 79138,
+       "tangential_Pa": 79902,
+       "phase_t_minus_r_deg": 89.2
+      },
+      {
+       "lobes": 4,
+       "per_electrical_turn": -4,
+       "radial_Pa": 27684,
+       "tangential_Pa": 26961,
+       "phase_t_minus_r_deg": 95.1
+      },
+      {
+       "lobes": 6,
+       "per_electrical_turn": 0,
+       "radial_Pa": 13199,
+       "tangential_Pa": 1112,
+       "phase_t_minus_r_deg": 121.2
+      },
+      {
+       "lobes": 4,
+       "per_electrical_turn": 2,
+       "radial_Pa": 8683,
+       "tangential_Pa": 9144,
+       "phase_t_minus_r_deg": -104.7
+      },
+      {
+       "lobes": 12,
+       "per_electrical_turn": 0,
+       "radial_Pa": 4640,
+       "tangential_Pa": 1247,
+       "phase_t_minus_r_deg": -111.3
+      },
+      {
+       "lobes": 10,
+       "per_electrical_turn": 2,
+       "radial_Pa": 4603,
+       "tangential_Pa": 3748,
+       "phase_t_minus_r_deg": -93.7
+      },
+      {
+       "lobes": 18,
+       "per_electrical_turn": 0,
+       "radial_Pa": 4535,
+       "tangential_Pa": 856,
+       "phase_t_minus_r_deg": 0.0
+      },
+      {
+       "lobes": 8,
+       "per_electrical_turn": -2,
+       "radial_Pa": 4422,
+       "tangential_Pa": 4265,
+       "phase_t_minus_r_deg": 108.8
+      },
+      {
+       "lobes": 14,
+       "per_electrical_turn": -2,
+       "radial_Pa": 4026,
+       "tangential_Pa": 2186,
+       "phase_t_minus_r_deg": 91.3
+      },
+      {
+       "lobes": 6,
+       "per_electrical_turn": -6,
+       "radial_Pa": 3407,
+       "tangential_Pa": 2791,
+       "phase_t_minus_r_deg": 73.7
+      },
+      {
+       "lobes": 16,
+       "per_electrical_turn": 2,
+       "radial_Pa": 2234,
+       "tangential_Pa": 1536,
+       "phase_t_minus_r_deg": -86.2
+      },
+      {
+       "lobes": 8,
+       "per_electrical_turn": -8,
+       "radial_Pa": 1669,
+       "tangential_Pa": 1593,
+       "phase_t_minus_r_deg": 99.8
+      }
+     ]
+    },
+    {
+     "mesh_h": 0.8,
+     "gap_step_deg": 0.16000000000000003,
+     "nodes": 22134,
+     "torque_mean_Nm": 3.499035529170777,
+     "torque_ripple_pp_Nm": 0.049029046433576084,
+     "torque_orders_mNm": {
+      "1": 0.003021889861522326,
+      "2": 0.018845674398155855,
+      "3": 0.007332570434258328,
+      "4": 0.038838994642480425,
+      "5": 0.015206142979774557,
+      "6": 30.133526391274163,
+      "7": 0.03012986422757389,
+      "8": 0.024632725140189493,
+      "9": 0.006151309060236838,
+      "10": 0.030207371780069898,
+      "11": 0.012588920744797413
+     },
+     "waves": [
+      {
+       "lobes": 0,
+       "per_electrical_turn": 0,
+       "radial_Pa": 363843,
+       "tangential_Pa": 46746,
+       "phase_t_minus_r_deg": -0.0
+      },
+      {
+       "lobes": 2,
+       "per_electrical_turn": -2,
+       "radial_Pa": 72872,
+       "tangential_Pa": 75386,
+       "phase_t_minus_r_deg": 86.2
+      },
+      {
+       "lobes": 4,
+       "per_electrical_turn": -4,
+       "radial_Pa": 30070,
+       "tangential_Pa": 29577,
+       "phase_t_minus_r_deg": 93.5
+      },
+      {
+       "lobes": 6,
+       "per_electrical_turn": 0,
+       "radial_Pa": 14072,
+       "tangential_Pa": 956,
+       "phase_t_minus_r_deg": 113.4
+      },
+      {
+       "lobes": 4,
+       "per_electrical_turn": 2,
+       "radial_Pa": 9244,
+       "tangential_Pa": 9490,
+       "phase_t_minus_r_deg": -102.7
+      },
+      {
+       "lobes": 12,
+       "per_electrical_turn": 0,
+       "radial_Pa": 6720,
+       "tangential_Pa": 579,
+       "phase_t_minus_r_deg": -91.4
+      },
+      {
+       "lobes": 8,
+       "per_electrical_turn": -2,
+       "radial_Pa": 4975,
+       "tangential_Pa": 4388,
+       "phase_t_minus_r_deg": 102.6
+      },
+      {
+       "lobes": 18,
+       "per_electrical_turn": 0,
+       "radial_Pa": 4681,
+       "tangential_Pa": 854,
+       "phase_t_minus_r_deg": 0.0
+      },
+      {
+       "lobes": 10,
+       "per_electrical_turn": 2,
+       "radial_Pa": 3778,
+       "tangential_Pa": 3526,
+       "phase_t_minus_r_deg": -93.9
+      },
+      {
+       "lobes": 14,
+       "per_electrical_turn": -2,
+       "radial_Pa": 3158,
+       "tangential_Pa": 1209,
+       "phase_t_minus_r_deg": 98.2
+      },
+      {
+       "lobes": 6,
+       "per_electrical_turn": -6,
+       "radial_Pa": 2685,
+       "tangential_Pa": 1886,
+       "phase_t_minus_r_deg": 66.6
+      },
+      {
+       "lobes": 16,
+       "per_electrical_turn": 2,
+       "radial_Pa": 2345,
+       "tangential_Pa": 1445,
+       "phase_t_minus_r_deg": -84.5
+      },
+      {
+       "lobes": 8,
+       "per_electrical_turn": -8,
+       "radial_Pa": 1502,
+       "tangential_Pa": 1319,
+       "phase_t_minus_r_deg": 106.5
+      }
+     ]
+    }
+   ]
+  },
+  "peak current": {
+   "NI_peak": 473.58120305533623,
+   "meshes": [
+    {
+     "mesh_h": 1.2,
+     "gap_step_deg": 0.24,
+     "nodes": 11379,
+     "torque_mean_Nm": 7.888774743309978,
+     "torque_ripple_pp_Nm": 0.1416732314046154,
+     "torque_orders_mNm": {
+      "1": 0.00684739641880857,
+      "2": 0.016721537569595914,
+      "3": 0.007258423621694788,
+      "4": 0.23956947492767205,
+      "5": 0.00540972163311811,
+      "6": 73.45123580216051,
+      "7": 0.006926653603473689,
+      "8": 0.13362638313958142,
+      "9": 0.018725877596376526,
+      "10": 0.07968292629738995,
+      "11": 0.011324845767838187
+     },
+     "waves": [
+      {
+       "lobes": 0,
+       "per_electrical_turn": 0,
+       "radial_Pa": 334200,
+       "tangential_Pa": 105392,
+       "phase_t_minus_r_deg": -0.0
+      },
+      {
+       "lobes": 2,
+       "per_electrical_turn": -2,
+       "radial_Pa": 115413,
+       "tangential_Pa": 116135,
+       "phase_t_minus_r_deg": 99.1
+      },
+      {
+       "lobes": 4,
+       "per_electrical_turn": -4,
+       "radial_Pa": 30414,
+       "tangential_Pa": 27534,
+       "phase_t_minus_r_deg": 86.6
+      },
+      {
+       "lobes": 6,
+       "per_electrical_turn": 0,
+       "radial_Pa": 27251,
+       "tangential_Pa": 6203,
+       "phase_t_minus_r_deg": 163.8
+      },
+      {
+       "lobes": 4,
+       "per_electrical_turn": 2,
+       "radial_Pa": 21369,
+       "tangential_Pa": 17438,
+       "phase_t_minus_r_deg": -121.3
+      },
+      {
+       "lobes": 8,
+       "per_electrical_turn": -2,
+       "radial_Pa": 12145,
+       "tangential_Pa": 7678,
+       "phase_t_minus_r_deg": 121.6
+      },
+      {
+       "lobes": 12,
+       "per_electrical_turn": 0,
+       "radial_Pa": 12069,
+       "tangential_Pa": 3602,
+       "phase_t_minus_r_deg": -130.1
+      },
+      {
+       "lobes": 10,
+       "per_electrical_turn": 2,
+       "radial_Pa": 9559,
+       "tangential_Pa": 7304,
+       "phase_t_minus_r_deg": -98.7
+      },
+      {
+       "lobes": 14,
+       "per_electrical_turn": -2,
+       "radial_Pa": 8814,
+       "tangential_Pa": 3623,
+       "phase_t_minus_r_deg": 102.3
+      },
+      {
+       "lobes": 18,
+       "per_electrical_turn": 0,
+       "radial_Pa": 6417,
+       "tangential_Pa": 2896,
+       "phase_t_minus_r_deg": 0.0
+      },
+      {
+       "lobes": 2,
+       "per_electrical_turn": 4,
+       "radial_Pa": 6189,
+       "tangential_Pa": 4207,
+       "phase_t_minus_r_deg": -80.2
+      },
+      {
+       "lobes": 16,
+       "per_electrical_turn": 2,
+       "radial_Pa": 3725,
+       "tangential_Pa": 2268,
+       "phase_t_minus_r_deg": -109.9
+      },
+      {
+       "lobes": 10,
+       "per_electrical_turn": -4,
+       "radial_Pa": 3152,
+       "tangential_Pa": 722,
+       "phase_t_minus_r_deg": 81.3
+      },
+      {
+       "lobes": 16,
+       "per_electrical_turn": -4,
+       "radial_Pa": 3034,
+       "tangential_Pa": 738,
+       "phase_t_minus_r_deg": 68.5
+      },
+      {
+       "lobes": 0,
+       "per_electrical_turn": 6,
+       "radial_Pa": 2791,
+       "tangential_Pa": 981,
+       "phase_t_minus_r_deg": -111.0
+      }
+     ]
+    },
+    {
+     "mesh_h": 0.8,
+     "gap_step_deg": 0.16000000000000003,
+     "nodes": 22134,
+     "torque_mean_Nm": 7.993931160776356,
+     "torque_ripple_pp_Nm": 0.18267862116533173,
+     "torque_orders_mNm": {
+      "1": 0.0013085857506448225,
+      "2": 0.02184396271004231,
+      "3": 0.004356091873533542,
+      "4": 0.05751556074228414,
+      "5": 0.01387250767811513,
+      "6": 95.91543653238315,
+      "7": 0.028575043776095488,
+      "8": 0.004350792254004429,
+      "9": 0.00793967420579579,
+      "10": 0.04614447993716036,
+      "11": 0.017229534574568342
+     },
+     "waves": [
+      {
+       "lobes": 0,
+       "per_electrical_turn": 0,
+       "radial_Pa": 345472,
+       "tangential_Pa": 106796,
+       "phase_t_minus_r_deg": -0.0
+      },
+      {
+       "lobes": 2,
+       "per_electrical_turn": -2,
+       "radial_Pa": 112185,
+       "tangential_Pa": 114886,
+       "phase_t_minus_r_deg": 96.6
+      },
+      {
+       "lobes": 4,
+       "per_electrical_turn": -4,
+       "radial_Pa": 32121,
+       "tangential_Pa": 28220,
+       "phase_t_minus_r_deg": 87.5
+      },
+      {
+       "lobes": 6,
+       "per_electrical_turn": 0,
+       "radial_Pa": 27551,
+       "tangential_Pa": 6661,
+       "phase_t_minus_r_deg": 161.8
+      },
+      {
+       "lobes": 4,
+       "per_electrical_turn": 2,
+       "radial_Pa": 22118,
+       "tangential_Pa": 17381,
+       "phase_t_minus_r_deg": -123.2
+      },
+      {
+       "lobes": 12,
+       "per_electrical_turn": 0,
+       "radial_Pa": 13909,
+       "tangential_Pa": 1782,
+       "phase_t_minus_r_deg": -129.6
+      },
+      {
+       "lobes": 8,
+       "per_electrical_turn": -2,
+       "radial_Pa": 12776,
+       "tangential_Pa": 7272,
+       "phase_t_minus_r_deg": 123.4
+      },
+      {
+       "lobes": 10,
+       "per_electrical_turn": 2,
+       "radial_Pa": 8753,
+       "tangential_Pa": 7065,
+       "phase_t_minus_r_deg": -103.7
+      },
+      {
+       "lobes": 14,
+       "per_electrical_turn": -2,
+       "radial_Pa": 8322,
+       "tangential_Pa": 1970,
+       "phase_t_minus_r_deg": 106.6
+      },
+      {
+       "lobes": 2,
+       "per_electrical_turn": 4,
+       "radial_Pa": 6996,
+       "tangential_Pa": 4566,
+       "phase_t_minus_r_deg": -76.2
+      },
+      {
+       "lobes": 18,
+       "per_electrical_turn": 0,
+       "radial_Pa": 6276,
+       "tangential_Pa": 2998,
+       "phase_t_minus_r_deg": 0.0
+      },
+      {
+       "lobes": 16,
+       "per_electrical_turn": 2,
+       "radial_Pa": 3676,
+       "tangential_Pa": 2050,
+       "phase_t_minus_r_deg": -111.9
+      },
+      {
+       "lobes": 10,
+       "per_electrical_turn": -4,
+       "radial_Pa": 3532,
+       "tangential_Pa": 1068,
+       "phase_t_minus_r_deg": 69.2
+      },
+      {
+       "lobes": 0,
+       "per_electrical_turn": 6,
+       "radial_Pa": 3294,
+       "tangential_Pa": 1281,
+       "phase_t_minus_r_deg": -107.2
+      },
+      {
+       "lobes": 16,
+       "per_electrical_turn": -4,
+       "radial_Pa": 2714,
+       "tangential_Pa": 789,
+       "phase_t_minus_r_deg": 26.2
+      },
+      {
+       "lobes": 6,
+       "per_electrical_turn": -6,
+       "radial_Pa": 2512,
+       "tangential_Pa": 1092,
+       "phase_t_minus_r_deg": 124.4
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

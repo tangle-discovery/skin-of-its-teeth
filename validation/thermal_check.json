@@ -1,0 +1,34 @@
+[
+ {
+  "id": "EC frameless DT 85 M",
+  "published": 0.3,
+  "predicted": 0.327,
+  "error_pct": 9,
+  "tau_published": 21,
+  "tau_predicted": 19.0
+ },
+ {
+  "id": "EC frameless DT 85 L",
+  "published": 0.205,
+  "predicted": 0.191,
+  "error_pct": -7,
+  "tau_published": 20,
+  "tau_predicted": 15.2
+ },
+ {
+  "id": "EC frameless DT 65 S",
+  "published": 0.379,
+  "predicted": 0.445,
+  "error_pct": 17,
+  "tau_published": 12.1,
+  "tau_predicted": 11.8
+ },
+ {
+  "id": "EC frameless DT 50 M",
+  "published": 0.412,
+  "predicted": 0.351,
+  "error_pct": -15,
+  "tau_published": 7.11,
+  "tau_predicted": 5.1
+ }
+]

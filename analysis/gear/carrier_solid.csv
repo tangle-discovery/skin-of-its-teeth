@@ -1,0 +1,10 @@
+carrier,material,solid,design,held,h,ndof,carrier_cm3,face_mm,pin_tilt_um_over_face,tilt_largest,tilt_smallest,windup_arcmin,E_GPa
+2,Ti-6Al-4V,final,s20 p32 r85 / s22 p25 r73,seat,3.0,131853,17.19,10.5,8.37,8.39,8.36,1.711,114.0
+2,Ti-6Al-4V,final,s20 p32 r85 / s22 p25 r73,face,3.0,131853,17.19,10.5,7.92,7.93,7.91,1.676,114.0
+2,7075,final,s20 p32 r85 / s22 p25 r73,face,3.0,131853,17.19,10.5,9.98,9.99,9.97,2.179,72.0
+2,7075,final,s20 p32 r85 / s22 p25 r73,seat,3.0,131853,17.19,10.5,10.76,10.78,10.75,2.209,72.0
+2,7075,final,s20 p32 r85 / s22 p25 r73,both,3.0,131853,17.19,10.5,9.94,9.95,9.93,2.161,72.0
+2,7075,final,s20 p32 r85 / s22 p25 r73,both,2.2,145359,17.19,10.5,10.05,10.07,10.04,2.176,72.0
+2,7075,"earlier, front plate pocketed to 1.3 mm",s20 p32 r85 / s22 p25 r73,seat,3.0,190989,15.73,10.5,11.58,11.74,11.46,2.487,72.0
+2,7075,"earlier, front plate pocketed to 1.3 mm",s20 p32 r85 / s22 p25 r73,face,3.0,190989,15.73,10.5,10.35,10.45,10.27,2.401,72.0
+1,steel,final,s20 p32 r85 / s22 p25 r73,hub,2.0,74796,6.97,11.5,3.14,3.17,3.12,3.004,206.0

@@ -1,0 +1,567 @@
+{
+ "design": "v3.2",
+ "angles_deg": [
+  0,
+  6.66,
+  70.07577951308231
+ ],
+ "mesh_chord_mm": 0.004,
+ "volume_floor_mm3": 0.02,
+ "bad_solids": [
+  [
+   "rbrg.balls",
+   1.73,
+   1.77
+  ],
+  [
+   "rbrg.balls",
+   1.73,
+   1.77
+  ],
+  [
+   "rbrg.balls",
+   1.73,
+   1.77
+  ],
+  [
+   "rbrg.balls",
+   1.73,
+   1.77
+  ],
+  [
+   "rbrg.balls",
+   1.73,
+   1.77
+  ],
+  [
+   "rbrg.balls",
+   1.73,
+   1.77
+  ],
+  [
+   "rbrg.balls",
+   1.73,
+   1.77
+  ],
+  [
+   "rbrg.balls",
+   1.73,
+   1.77
+  ],
+  [
+   "rbrg.balls",
+   1.73,
+   1.77
+  ],
+  [
+   "rbrg.balls",
+   1.73,
+   1.77
+  ],
+  [
+   "rbrg.balls",
+   1.73,
+   1.77
+  ],
+  [
+   "rbrg.balls",
+   1.73,
+   1.77
+  ],
+  [
+   "rbrg.balls",
+   1.73,
+   1.77
+  ],
+  [
+   "rbrg2.in",
+   7.15,
+   7.24
+  ],
+  [
+   "rbrg2.in",
+   7.15,
+   7.24
+  ],
+  [
+   "rbrg2.in",
+   7.15,
+   7.24
+  ],
+  [
+   "rbrg2.in",
+   7.15,
+   7.24
+  ],
+  [
+   "rbrg2.in",
+   7.15,
+   7.24
+  ],
+  [
+   "rbrg2.in",
+   7.15,
+   7.24
+  ],
+  [
+   "rbrg2.in",
+   7.15,
+   7.24
+  ],
+  [
+   "rbrg2.in",
+   7.15,
+   7.24
+  ],
+  [
+   "rbrg2.in",
+   7.15,
+   7.24
+  ],
+  [
+   "cbrg.in",
+   4.79,
+   4.85
+  ],
+  [
+   "cbrg.in",
+   4.79,
+   4.85
+  ],
+  [
+   "cbrg.in",
+   4.79,
+   4.85
+  ],
+  [
+   "cbrg.in",
+   4.79,
+   4.85
+  ],
+  [
+   "cbrg.in",
+   4.79,
+   4.85
+  ],
+  [
+   "cbrg.in",
+   4.79,
+   4.85
+  ],
+  [
+   "cbrg.in",
+   4.79,
+   4.85
+  ],
+  [
+   "cbrg.in",
+   4.79,
+   4.85
+  ],
+  [
+   "cbrg.in",
+   4.79,
+   4.85
+  ],
+  [
+   "cbrg.in",
+   4.79,
+   4.85
+  ],
+  [
+   "cbrg.in",
+   4.79,
+   4.85
+  ],
+  [
+   "cbrg.in",
+   4.79,
+   4.85
+  ],
+  [
+   "cbrg.in",
+   4.79,
+   4.85
+  ],
+  [
+   "cbrg.in",
+   4.79,
+   4.85
+  ],
+  [
+   "cbrg.in",
+   4.79,
+   4.85
+  ],
+  [
+   "cbrg.in",
+   4.79,
+   4.85
+  ],
+  [
+   "cbrg.in",
+   4.79,
+   4.85
+  ]
+ ],
+ "not_checked": [],
+ "fit_overlap_mm3": {
+  "housing x stator": 0.408,
+  "cover x stator": 0.0,
+  "cover x housing": 0.0
+ },
+ "interferences": [],
+ "moving_gaps_mm": [
+  {
+   "gap": 0.016,
+   "a": "stage2.planet.3",
+   "b": "stage2.ring"
+  },
+  {
+   "gap": 0.016,
+   "a": "stage2.planet.4",
+   "b": "stage2.ring"
+  },
+  {
+   "gap": 0.0161,
+   "a": "stage2.planet.1",
+   "b": "stage2.ring"
+  },
+  {
+   "gap": 0.0162,
+   "a": "stage2.planet.0",
+   "b": "stage2.ring"
+  },
+  {
+   "gap": 0.0165,
+   "a": "stage2.planet.2",
+   "b": "stage2.ring"
+  },
+  {
+   "gap": 0.0174,
+   "a": "stage1.planet.0",
+   "b": "stage1.ring"
+  },
+  {
+   "gap": 0.0174,
+   "a": "stage1.planet.2",
+   "b": "stage1.ring"
+  },
+  {
+   "gap": 0.0177,
+   "a": "stage1.planet.1",
+   "b": "stage1.ring"
+  },
+  {
+   "gap": 0.0198,
+   "a": "stage1.sun",
+   "b": "stage1.planet.0"
+  },
+  {
+   "gap": 0.0198,
+   "a": "stage1.sun",
+   "b": "stage1.planet.2"
+  },
+  {
+   "gap": 0.0199,
+   "a": "stage1.sun",
+   "b": "stage1.planet.1"
+  },
+  {
+   "gap": 0.0199,
+   "a": "stage2.sun",
+   "b": "stage2.planet.4"
+  },
+  {
+   "gap": 0.0201,
+   "a": "stage2.sun",
+   "b": "stage2.planet.2"
+  },
+  {
+   "gap": 0.0202,
+   "a": "stage2.sun",
+   "b": "stage2.planet.0"
+  },
+  {
+   "gap": 0.0205,
+   "a": "stage2.sun",
+   "b": "stage2.planet.1"
+  },
+  {
+   "gap": 0.0206,
+   "a": "stage2.sun",
+   "b": "stage2.planet.3"
+  },
+  {
+   "gap": 0.028,
+   "a": "stage1.sun",
+   "b": "tube.bush"
+  },
+  {
+   "gap": 0.1,
+   "a": "stage1.planet.0",
+   "b": "stage1.washer.0"
+  },
+  {
+   "gap": 0.1,
+   "a": "stage1.planet.1",
+   "b": "stage1.washer.1"
+  },
+  {
+   "gap": 0.1,
+   "a": "stage1.planet.2",
+   "b": "stage1.washer.2"
+  },
+  {
+   "gap": 0.1,
+   "a": "stage2.planet.0",
+   "b": "stage2.washer.0"
+  },
+  {
+   "gap": 0.1,
+   "a": "stage2.planet.1",
+   "b": "stage2.washer.1"
+  },
+  {
+   "gap": 0.1,
+   "a": "stage2.planet.2",
+   "b": "stage2.washer.2"
+  },
+  {
+   "gap": 0.1,
+   "a": "stage2.planet.3",
+   "b": "stage2.washer.3"
+  },
+  {
+   "gap": 0.1,
+   "a": "stage2.planet.4",
+   "b": "stage2.washer.4"
+  },
+  {
+   "gap": 0.3,
+   "a": "cover",
+   "b": "stage1.sun"
+  },
+  {
+   "gap": 0.3,
+   "a": "encoder",
+   "b": "ring.rotor"
+  },
+  {
+   "gap": 0.3,
+   "a": "stage1.sun",
+   "b": "rbrg.out"
+  },
+  {
+   "gap": 0.3515,
+   "a": "stator",
+   "b": "magS"
+  },
+  {
+   "gap": 0.3515,
+   "a": "stator",
+   "b": "magX"
+  },
+  {
+   "gap": 0.3518,
+   "a": "stator",
+   "b": "magN"
+  },
+  {
+   "gap": 0.4,
+   "a": "encoder",
+   "b": "rbrg.in"
+  },
+  {
+   "gap": 0.4,
+   "a": "encoder",
+   "b": "stage1.sun"
+  },
+  {
+   "gap": 0.4,
+   "a": "plate",
+   "b": "stage1.carrier"
+  },
+  {
+   "gap": 0.4,
+   "a": "shaft",
+   "b": "stage1.carrier"
+  },
+  {
+   "gap": 0.4,
+   "a": "shaft",
+   "b": "stage1.ring"
+  },
+  {
+   "gap": 0.4,
+   "a": "stage1.sun",
+   "b": "stage1.carrier"
+  },
+  {
+   "gap": 0.4,
+   "a": "stage2.sun",
+   "b": "stage2.carrier"
+  },
+  {
+   "gap": 0.4621,
+   "a": "stage1.carrier",
+   "b": "stage2.planet.1"
+  },
+  {
+   "gap": 0.4621,
+   "a": "stage1.carrier",
+   "b": "stage2.planet.4"
+  },
+  {
+   "gap": 0.4624,
+   "a": "stage1.carrier",
+   "b": "stage2.planet.3"
+  },
+  {
+   "gap": 0.4626,
+   "a": "stage1.carrier",
+   "b": "stage2.planet.0"
+  },
+  {
+   "gap": 0.4742,
+   "a": "stage1.carrier",
+   "b": "stage2.planet.2"
+  },
+  {
+   "gap": 0.5,
+   "a": "encoder",
+   "b": "tube"
+  },
+  {
+   "gap": 0.5,
+   "a": "encoder",
+   "b": "tube.bush"
+  },
+  {
+   "gap": 0.5,
+   "a": "encoder",
+   "b": "tube.magnet"
+  },
+  {
+   "gap": 0.5,
+   "a": "shaft",
+   "b": "stage1.pin"
+  },
+  {
+   "gap": 0.5,
+   "a": "stage1.carrier",
+   "b": "cbrg.out"
+  },
+  {
+   "gap": 0.5,
+   "a": "stage1.planet.0",
+   "b": "stage1.carrier"
+  },
+  {
+   "gap": 0.5,
+   "a": "stage1.planet.1",
+   "b": "stage1.carrier"
+  },
+  {
+   "gap": 0.5,
+   "a": "stage1.planet.2",
+   "b": "stage1.carrier"
+  },
+  {
+   "gap": 0.5,
+   "a": "stage2.planet.0",
+   "b": "stage2.carrier"
+  },
+  {
+   "gap": 0.5,
+   "a": "stage2.planet.1",
+   "b": "stage2.carrier"
+  },
+  {
+   "gap": 0.5,
+   "a": "stage2.planet.2",
+   "b": "stage2.carrier"
+  },
+  {
+   "gap": 0.5,
+   "a": "stage2.planet.3",
+   "b": "stage2.carrier"
+  },
+  {
+   "gap": 0.5,
+   "a": "stage2.planet.4",
+   "b": "stage2.carrier"
+  },
+  {
+   "gap": 0.5,
+   "a": "stage2.ring",
+   "b": "stage2.carrier"
+  },
+  {
+   "gap": 0.5411,
+   "a": "stage1.sun",
+   "b": "stage1.pin"
+  }
+ ],
+ "assumed_fits": [
+  "housing / stator: shrink fit, drawn at the same diameter; stop teeth checked apart, see housing_x_stator_mm3",
+  "mag[NSX] / rotor: bonded, same diameter",
+  "tube / tube[.]bush: bonded, same diameter",
+  "housing / plate: one piece",
+  "stage1.carrier / stage2.sun: one piece",
+  "stage1.pin / stage1.carrier: press",
+  "stage2.pin / stage2.carrier: press",
+  "screw.* / .*: thread and head seat",
+  "dowel.web / .*: joint-line dowel",
+  "dowel.ring2 / .*: press in the flange, reamed slip fit in the bulkhead",
+  "housing / lock: thread",
+  ".*brg.* / .*brg.*: rolling contact",
+  "stage\\d.needles.* / .*: rolling contact"
+ ],
+ "note": "run on v3.1. After it carrier 2 became titanium (same solid), and on 24 December its front face was lowered by 0.05 mm and ten holes in the output flange opened to 6.2; for these two parts and all their neighbours the check was run again, see rerun",
+ "rerun": {
+  "parts": [
+   "stage2.carrier",
+   "output"
+  ],
+  "angles_deg": [
+   0,
+   6.66,
+   70.07577951308231
+  ],
+  "interferences": [],
+  "not_checked": [],
+  "smallest_gaps": [
+   {
+    "gap": 0.016,
+    "a": "stage2.planet.3",
+    "b": "stage2.ring"
+   },
+   {
+    "gap": 0.016,
+    "a": "stage2.planet.4",
+    "b": "stage2.ring"
+   },
+   {
+    "gap": 0.0161,
+    "a": "stage2.planet.1",
+    "b": "stage2.ring"
+   },
+   {
+    "gap": 0.0162,
+    "a": "stage2.planet.0",
+    "b": "stage2.ring"
+   },
+   {
+    "gap": 0.0165,
+    "a": "stage2.planet.2",
+    "b": "stage2.ring"
+   },
+   {
+    "gap": 0.0199,
+    "a": "stage2.sun",
+    "b": "stage2.planet.4"
+   }
+  ]
+ }
+}

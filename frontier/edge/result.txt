@@ -1,0 +1,14 @@
+today             916.5 g  152.8 N·m/kg  saves  0.00%  predicted None  motor 252 gear 390 rest 275  i=22.7 L=13.0 36/34 evolve_25:90
+cooling           899.7 g  155.6 N·m/kg  saves  1.84%  predicted 1.6  motor 247 gear 378 rest 274  i=21.6 L=12.8 36/34 evolve_25:90
+magnet            901.1 g  155.4 N·m/kg  saves  1.68%  predicted 1.9  motor 249 gear 378 rest 274  i=21.6 L=12.8 36/34 evolve_25:90
+steel             905.1 g  154.7 N·m/kg  saves  1.24%  predicted 1.5  motor 252 gear 378 rest 275  i=21.6 L=13.0 36/34 evolve_27:121
+all three         873.5 g  160.3 N·m/kg  saves  4.69%  predicted 5.0  motor 223 gear 378 rest 273  i=21.6 L=11.3 36/34 evolve_25:90
+gears             845.9 g  165.5 N·m/kg  saves  7.71%  predicted 2.0  motor 256 gear 315 rest 275  i=22.3 L=13.3 36/34 evolve_25:90
+can               889.1 g  157.5 N·m/kg  saves  3.00%  predicted 3.6  motor 252 gear 390 rest 247  i=22.7 L=13.0 36/34 evolve_25:90
+model error       874.7 g  160.1 N·m/kg  saves  4.56%  predicted 5.0  motor 224 gear 378 rest 273  i=21.6 L=11.4 36/34 evolve_25:90
+cooling x2        822.5 g  170.2 N·m/kg  saves 10.26%  predicted 10.0  motor 191 gear 360 rest 271  i=19.7 L=10.1 36/34 evolve_27:106
+magnet +30%       879.8 g  159.1 N·m/kg  saves  4.01%  predicted None  motor 229 gear 378 rest 273  i=21.6 L=11.7 36/34 evolve_25:90
+steel +30%        887.4 g  157.8 N·m/kg  saves  3.17%  predicted None  motor 235 gear 378 rest 274  i=21.6 L=12.2 36/34 evolve_25:156
+gears +30%        752.1 g  186.1 N·m/kg  saves 17.94%  predicted None  motor 178 gear 306 rest 269  i=34.6 L=8.7 36/34 evolve_25:90
+can -30%          834.0 g  167.9 N·m/kg  saves  9.00%  predicted None  motor 263 gear 378 rest 193  i=21.6 L=13.7 36/34 evolve_25:90
+motor of no mass  595.5 g  235.1 N·m/kg  saves 35.03%  predicted None  motor 0 gear 308 rest 287  i=11.1 L=26.1 36/34 evolve_25:52

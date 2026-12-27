@@ -1,0 +1,116 @@
+{
+ "design": "v3.1",
+ "gap": {
+  "nominal_mm": 0.35300000000000004,
+  "worst_case_min_mm": 0.23810000000000003,
+  "stat_min_3sigma_mm": 0.316095606129279,
+  "items": [
+   {
+    "name": "stator bore, wire-cut in the bonded stack, never ground",
+    "half_mm": 0.005,
+    "how": "+-0.010 on diameter, assumed",
+    "kind": "gap"
+   },
+   {
+    "name": "stator bore to its own outside",
+    "half_mm": 0.005,
+    "how": "both cut in one setting, assumed",
+    "kind": "off"
+   },
+   {
+    "name": "shrink: what is left after cutting the bore 0.033 larger",
+    "half_mm": 0.002,
+    "how": "fit bored to each measured stack",
+    "kind": "gap"
+   },
+   {
+    "name": "shrink: taper along the length",
+    "half_mm": 0.011,
+    "how": "computed",
+    "kind": "gap"
+   },
+   {
+    "name": "shrink: out of round beside the stop teeth",
+    "half_mm": 0.0075,
+    "how": "highest minus lowest; the two finest meshes give 7.3 and 7.5 um",
+    "kind": "gap"
+   },
+   {
+    "name": "shrink: out of round from ribs",
+    "half_mm": 0.0034,
+    "how": "computed",
+    "kind": "gap"
+   },
+   {
+    "name": "housing bore to front bearing seat",
+    "half_mm": 0.01,
+    "how": "one clamping, coaxial 0.02",
+    "kind": "off"
+   },
+   {
+    "name": "rear cover spigot",
+    "half_mm": 0.012,
+    "how": "H7/g6",
+    "kind": "off"
+   },
+   {
+    "name": "rear bearing play and fit",
+    "half_mm": 0.006,
+    "how": "C2 clearance, light press",
+    "kind": "off"
+   },
+   {
+    "name": "front bearing play and fit",
+    "half_mm": 0.006,
+    "how": "C2 clearance",
+    "kind": "off"
+   },
+   {
+    "name": "front bearing seat looser when hot, 90 C",
+    "half_mm": 0.008,
+    "how": "aluminium lets go of the steel ring; computed, analysis/structure/hot_fits.py",
+    "kind": "off"
+   },
+   {
+    "name": "rear bearing seat looser when hot, 90 C",
+    "half_mm": 0.004,
+    "how": "the same",
+    "kind": "off"
+   },
+   {
+    "name": "rotor ring runout",
+    "half_mm": 0.01,
+    "how": "turned on its own bearing seats",
+    "kind": "off"
+   },
+   {
+    "name": "magnet face, ground after bonding",
+    "half_mm": 0.015,
+    "how": "+-0.03 on diameter",
+    "kind": "gap"
+   },
+   {
+    "name": "banding sleeve thickness",
+    "half_mm": 0.01,
+    "how": "if fitted",
+    "kind": "gap"
+   }
+  ],
+  "ecc_rms_mm": 0.007585204369409487,
+  "ecc_worst_mm": 0.061
+ },
+ "Bgap_rms_T": 1.063925533635044,
+ "side_pull_N": {
+  "at_rms_ecc": 3.4424320977749545,
+  "at_worst_ecc": 27.683942018904357,
+  "rotor_touching": 160.2037956175941
+ },
+ "axial_insertion_N": 217.36822100267855,
+ "cogging_perfect_pp_mNm": 0.578094654211549,
+ "cogging_uneven_magnets_mNm": {
+  "median_pp": 29.867346180872726,
+  "p95_pp": 53.72737125719331
+ },
+ "at_knee_pp_Nm": 1.231132064944504,
+ "at_foot_pp_N": 2.931266821296438
+}

@@ -1,0 +1,109 @@
+{
+ "design": "v3.1",
+ "limit_C": 155,
+ "rows": {
+  "cold, 25 C": [
+   {
+    "seconds": 1,
+    "torque_Nm": 259.0,
+    "J_A_mm2": 157.0,
+    "copper_W_at_100C": 4612,
+    "lowest_field_in_magnet_T_at_80C": 0.117
+   },
+   {
+    "seconds": 3,
+    "torque_Nm": 210.3,
+    "J_A_mm2": 102.0,
+    "copper_W_at_100C": 1947,
+    "lowest_field_in_magnet_T_at_80C": 0.206
+   },
+   {
+    "seconds": 10,
+    "torque_Nm": 164.6,
+    "J_A_mm2": 69.0,
+    "copper_W_at_100C": 892,
+    "lowest_field_in_magnet_T_at_80C": 0.264
+   },
+   {
+    "seconds": 60,
+    "torque_Nm": 108.5,
+    "J_A_mm2": 41.7,
+    "copper_W_at_100C": 325,
+    "lowest_field_in_magnet_T_at_80C": 0.307
+   },
+   {
+    "seconds": 3600,
+    "torque_Nm": 51.0,
+    "J_A_mm2": 18.7,
+    "copper_W_at_100C": 66,
+    "lowest_field_in_magnet_T_at_80C": 0.324
+   }
+  ],
+  "warm from walking": [
+   {
+    "seconds": 1,
+    "torque_Nm": 252.1,
+    "J_A_mm2": 148.1,
+    "copper_W_at_100C": 4104,
+    "lowest_field_in_magnet_T_at_80C": 0.131
+   },
+   {
+    "seconds": 3,
+    "torque_Nm": 202.7,
+    "J_A_mm2": 96.4,
+    "copper_W_at_100C": 1740,
+    "lowest_field_in_magnet_T_at_80C": 0.216
+   },
+   {
+    "seconds": 10,
+    "torque_Nm": 157.8,
+    "J_A_mm2": 65.5,
+    "copper_W_at_100C": 802,
+    "lowest_field_in_magnet_T_at_80C": 0.27
+   },
+   {
+    "seconds": 60,
+    "torque_Nm": 104.1,
+    "J_A_mm2": 39.8,
+    "copper_W_at_100C": 297,
+    "lowest_field_in_magnet_T_at_80C": 0.31
+   },
+   {
+    "seconds": 3600,
+    "torque_Nm": 51.0,
+    "J_A_mm2": 18.7,
+    "copper_W_at_100C": 66,
+    "lowest_field_in_magnet_T_at_80C": 0.324
+   }
+  ]
+ },
+ "curve": {
+  "NI": [
+   0.0,
+   23.679060152766816,
+   78.93020050922271,
+   157.86040101844543,
+   276.25570178227946,
+   394.6510025461136,
+   552.5114035645589,
+   828.7671053468384,
+   1215.5250878420297,
+   1768.0364914065885,
+   2486.3013160405153
+  ],
+  "Tm": [
+   0.0,
+   0.4708523867791442,
+   1.4584519331245749,
+   2.855679820781177,
+   4.87503968741719,
+   6.717299853241591,
+   8.737002096018838,
+   11.252812412081711,
+   13.504515290291616,
+   15.627645406493315,
+   17.675162109475206
+  ]
+ },
+ "note": "torque knocked down 13% like the headline; speed zero, no iron loss; stator heat 445 J/K in the network ignores copper-insulation gradients, so the 1 s figure is an upper bound; gear strength and drive not checked"
+}

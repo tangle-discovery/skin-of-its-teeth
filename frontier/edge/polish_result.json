@@ -1,0 +1,50 @@
+[
+ {
+  "landing_Nm": 290,
+  "teeth": "ground",
+  "mass_g": 917,
+  "lighter_pct": 0.0,
+  "gear_g": 390,
+  "ratio": 22.67
+ },
+ {
+  "landing_Nm": 290,
+  "teeth": "polished",
+  "mass_g": 891,
+  "lighter_pct": 2.8,
+  "gear_g": 372,
+  "ratio": 23.636
+ },
+ {
+  "landing_Nm": 240,
+  "teeth": "ground",
+  "mass_g": 885,
+  "lighter_pct": 3.4,
+  "gear_g": 360,
+  "ratio": 22.67
+ },
+ {
+  "landing_Nm": 240,
+  "teeth": "polished",
+  "mass_g": 837,
+  "lighter_pct": 8.7,
+  "gear_g": 347,
+  "ratio": 26.719
+ },
+ {
+  "landing_Nm": 180,
+  "teeth": "ground",
+  "mass_g": 881,
+  "lighter_pct": 3.9,
+  "gear_g": 376,
+  "ratio": 25.057
+ },
+ {
+  "landing_Nm": 180,
+  "teeth": "polished",
+  "mass_g": 793,
+  "lighter_pct": 13.5,
+  "gear_g": 293,
+  "ratio": 25.5
+ }
+]

@@ -1,0 +1,26 @@
+THE SHEET, contract between page (main.js, solid.js, view.js), atlas.js and solve/.   Change it by telling the others.
+
+SPACE   One WebGL2 renderer, one canvas, one perspective camera from view.js. Sheet coordinates are MILLIMETRES AT TRUE SCALE, x right, y up,
+        z towards the reader, paper at z=0. A motor on the sheet is drawn 1:1, so nothing rescales when it opens.
+        Sections are seen from the motor's rear: a point (x,y) of em2d.py appears at sheet (cx - x, cy + y).  Mirror x, do not rotate.
+        Rotor angle th is em2d's (rotor nodes turn by +th in em2d axes); tooth k centred at (k+.5)*2pi/Q, pole k from k*pi/p to (k+1)*pi/p at th=0,
+        even poles magnetised outward.
+        Colours: renderer.outputColorSpace is Linear, i.e. shaders write DISPLAY values directly. Write alpha = 1 everywhere you draw (0 is reserved: cut faces).
+        Take paper, ink and wash colours from ink.js. Do not invent others.
+
+view.js (page)      view = {x,y,h, yaw,tilt, W,H,dpr, mode:'sheet'|'open', cam, pxPerMm}   h = sheet mm visible from top to bottom of the screen.
+                    view.to({x,y,h},seconds) flies. view.ray(px,py) -> sheet point {x,y}. Page owns the camera object; it is rebuilt from view each frame.
+atlas.js (atlas)    raw WebGL2 on its own canvas inside a host element; the page's canvas is transparent, on top, rendered in the same frame with the same camera
+                    createAtlas(host,{data,winner,view,onpick(info),onhover(info|null)}) -> at
+                    at.frame({t,dt,view})   draw with view.cam.projectionMatrix*view.cam.matrixWorldInverse on z=0;  at.start/stop;  at.home() -> {x,y,h}
+                    at.place(id) -> {x,y,r}; at.pick(x,y) -> id|null; at.angle(id) -> rotor angle drawn now; at.setOpen(id,k); at.setTorque(Nm); at.describe(id)
+                    gestures (pan, pinch, wheel, inertia) write view.x,y,h only while view.mode=='sheet'; one tap -> onpick at once
+sizing.js (atlas)   designOf(id) -> object shaped like design.json: {version,motor:{g(metres),stat,rot,mg,L},gear:{type,stages:[...]},envelope_mm:{d,l},est:{mass_g,heat_W,length_mm,torque_Nm,...}}
+                      gear.stages: {zs,zp,zr,n,m_mm,b_mm} | stepped {zs,zp1,zp2,zr2,m1_mm,m2_mm,b1_mm,b2_mm} | Wolfrom {zs,zp1,zr1,zp2,zr2,...}; plus centre_mm,x_sun,x_planet,x_ring,pin_mm,needle_mm
+solve/ (live field) export class LiveField{
+                      open(motor /*design.motor*/, {levels:[-.5,0,.5,1], nf:24}) -> Promise<F>   F has every key of field.json, but frames[].A[k] may still be null
+                      onframe(F, levelIndex, k)  called as each rotor position arrives (F.frames[l].A[k]=Float32Array in Wb/m, F.A_unit='Wb/m', .torque_Nm[k]=number, .direct[k]; F.Amax_Wb_per_m fixed from the first solve)
+                      want(levelIndex,k)         hint: solve this one next (page asks for what the gait needs)
+                      cancel()
+                    }   All work in a worker made from a Blob (no network). F.src = {tag:'computed',from:'solved in your browser, ...mesh size...'}
+                    Until frames exist the page draws the plain hatched section and says how many of the positions are solved. Nothing is faked in between.

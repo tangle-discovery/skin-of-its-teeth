@@ -1,0 +1,107 @@
+{
+ "cover": {
+  "pieces": 1228,
+  "kinds": 143,
+  "triangles": 204940
+ },
+ "stator": {
+  "pieces": 1833,
+  "kinds": 565,
+  "triangles": 381044
+ },
+ "leads": {
+  "pieces": 151,
+  "kinds": 99,
+  "triangles": 194160
+ },
+ "rotor": {
+  "pieces": 502,
+  "kinds": 67,
+  "triangles": 179316
+ },
+ "stage1": {
+  "pieces": 153,
+  "kinds": 44,
+  "triangles": 166846
+ },
+ "stage2": {
+  "pieces": 243,
+  "kinds": 52,
+  "triangles": 315746
+ },
+ "output": {
+  "pieces": 254,
+  "kinds": 51,
+  "triangles": 188152
+ },
+ "thigh": {
+  "pieces": 186,
+  "kinds": 42,
+  "triangles": 239966
+ },
+ "drive": {
+  "pieces": 2019,
+  "kinds": 194,
+  "triangles": 191548
+ },
+ "power": {
+  "pieces": 1137,
+  "kinds": 168,
+  "triangles": 154852
+ },
+ "shin": {
+  "pieces": 236,
+  "kinds": 97,
+  "triangles": 162392
+ },
+ "ankle": {
+  "pieces": 556,
+  "kinds": 180,
+  "triangles": 375876
+ },
+ "harness": {
+  "pieces": 254,
+  "kinds": 146,
+  "triangles": 262048
+ },
+ "fixture": {
+  "pieces": 91,
+  "kinds": 24,
+  "triangles": 80518
+ },
+ "stand": {
+  "pieces": 21,
+  "kinds": 7,
+  "triangles": 14488
+ },
+ "props": {
+  "pieces": 79,
+  "kinds": 53,
+  "triangles": 164754
+ },
+ "TOTAL": {
+  "pieces": 9188,
+  "kinds": 2006,
+  "actuator": 4440
+ },
+ "foot": {
+  "pieces": 323,
+  "kinds": 87,
+  "triangles": 265362
+ },
+ "leads_leg": {
+  "pieces": 37,
+  "kinds": 34,
+  "triangles": 61474
+ },
+ "leads_bench": {
+  "pieces": 50,
+  "kinds": 44,
+  "triangles": 58346
+ },
+ "housing": {
+  "pieces": 76,
+  "kinds": 37,
+  "triangles": 277138
+ }
+}

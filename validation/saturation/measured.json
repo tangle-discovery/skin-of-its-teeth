@@ -1,0 +1,21 @@
+{
+ "opened_utc": "2026-12-24 02:16, after the prediction was committed at 02:15:52",
+ "prius": {
+  "source": "ORNL/TM-2006/423, table 3.2 (p. 20), locked rotor, direct current; the same table is in ORNL/TM-2004/247, table 3.2",
+  "url": "https://www.osti.gov/servlets/purl/890029",
+  "how": "printed numbers, highest value over shaft angle",
+  "I_A": [50, 75, 100, 125, 150, 200, 250],
+  "T_Nm": [74.0, 117.7, 158.0, 199.0, 229.0, 286.6, 339.0],
+  "reading_error_pct": 0.0,
+  "note": "fig. 3.10 of the same report prints 154 at 100 A, 221 at 150 A, 286 at 200 A and 337 at 250 A: the source disagrees with itself by up to 3.5%. The table was used, because the decision rule asks for the highest torque over angle. Table step 8 electrical degrees, model step 5."
+ },
+ "camry": {
+  "source": "ORNL/TM-2007/190, fig. 3.15 (p. 65), blue line, locked rotor, direct current; checked against fig. 3.14 (p. 64)",
+  "url": "https://www.osti.gov/servlets/purl/928684",
+  "how": "digitised marker centres; torque axis calibrated on the seven Prius markers in the same figure, whose values are printed in the Prius report (residual below 0.9 N·m)",
+  "I_A": [50.4, 102.2, 150.2, 200.0, 250.5, 300.3, 350.1, 399.7, 439.9],
+  "T_Nm": [39.5, 85.8, 126.0, 159.6, 191.8, 218.9, 243.1, 259.1, 268.8],
+  "reading_error_Nm": 1.5,
+  "note": "the geared line in the same figure divided by 2.47 gives values 0.2 to 1.6 N·m lower"
+ }
+}

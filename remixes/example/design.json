@@ -1,0 +1,159 @@
+{
+ "version": "remix-my-ankle",
+ "note": "Made by remix.py. Lengths in metres unless the key says mm.",
+ "spec": {
+  "torque": 60.0,
+  "diameter": 70.0,
+  "length": 60.0,
+  "speed": 12.0,
+  "mass_robot": 35.0,
+  "out": "my-ankle",
+  "minutes": 6.0,
+  "workers": 2,
+  "seed": 1,
+  "w_heat": 3.0,
+  "w_cost": 0.7,
+  "w_len": 0.0,
+  "safety_blind": 0.83,
+  "copper_limit": 60.0,
+  "hold_s": 3.0,
+  "radial_N": 1166.6666666666667,
+  "tilt_Nm": 35.0,
+  "cad": true,
+  "page": true,
+  "resume": true,
+  "torque_Nm": 60.0,
+  "noload_rad_s": 12.0,
+  "hold_Nm": [
+   42.0,
+   51.0,
+   60.0,
+   66.0
+  ]
+ },
+ "loads": {
+  "peak_Nm": 60.0,
+  "shock_Nm": 120.0,
+  "radial_N": 1166.6666666666667,
+  "tilt_Nm": 35.0
+ },
+ "motor": {
+  "design_id": "run_0:24",
+  "g": {
+   "Q": 30,
+   "p": 16,
+   "outrunner": 0,
+   "g": 0.000352,
+   "hm": 0.001503,
+   "mag": "halbach",
+   "alpha": 0.706419,
+   "Rsi": 0.027693,
+   "hry": 0.001,
+   "bt": 0.001921,
+   "hsy": 0.0012,
+   "Rso": 0.033438,
+   "bo": 0.001137,
+   "ht": 0.0005,
+   "ht2": 0.000243
+  },
+  "stat": "CoFe",
+  "rot": "1018",
+  "mg": "N48UH",
+  "fill": 0.4176,
+  "L": 0.0134,
+  "mg_search": "N48SH",
+  "magnet_check": {
+   "knee_100C_T": -0.12921535041102583,
+   "lowest_at_peak_T": 0.30393684806038745,
+   "lowest_shorted_T": 0.13889662137537082
+  }
+ },
+ "gear": {
+  "type": "two_stage_planetary",
+  "ratio": 22.1447,
+  "stages": [
+   {
+    "zs": 19,
+    "zp": 30,
+    "zr": 80,
+    "n": 3,
+    "m_mm": 0.5,
+    "b_mm": 8.5,
+    "a_mm": 12.65,
+    "xs": 0.5,
+    "xp": 0.389,
+    "xr": 0.7021,
+    "rim_mm": 1.8
+   },
+   {
+    "zs": 20,
+    "zp": 22,
+    "zr": 65,
+    "n": 5,
+    "m_mm": 0.8,
+    "b_mm": 6.5,
+    "a_mm": 17.44,
+    "xs": 0.5,
+    "xp": 0.4023,
+    "xr": 0.7174,
+    "rim_mm": 2.6
+   }
+  ],
+  "pareto_row": {
+   "architecture": "two-stage planetary, stage 1 nested",
+   "ratio": "22.145",
+   "teeth": "s19 p30 r80 / s20 p22 r65",
+   "module_mm": "0.5/0.8",
+   "face_mm": "8.5/6.5",
+   "planets": "3/5",
+   "mass_g": "236.191",
+   "axial_mm": "33.5",
+   "axial_beside_motor_mm": "20.0",
+   "ring_OD_mm": "60.268",
+   "stage1_OD_mm": "45.152",
+   "nest_radius_mm": "23.0",
+   "eff_fwd": "0.964",
+   "eff_back": "0.964",
+   "backlash_mean_arcmin": "10.965",
+   "backlash_max_arcmin": "15.664",
+   "SH_fatigue": "1.122",
+   "SF_fatigue": "2.904",
+   "SH_peak": "1.756",
+   "SF_peak": "3.22",
+   "bearing_s0": "2.36",
+   "inertia_input_gmm2": "735.574",
+   "centre_mm": "12.6500/17.4400",
+   "x_sun": "0.5000/0.5000",
+   "x_planet": "0.3890/0.4023",
+   "x_ring": "0.7021/0.7174",
+   "pin_mm": "7/7.5",
+   "needle_mm": "2/2",
+   "note": ""
+  },
+  "mass_g": 236.191
+ },
+ "envelope_mm": {
+  "d": 70.0,
+  "l": 44.9,
+  "l_max": 60.0
+ },
+ "search_estimate": {
+  "Jpk": 60.0,
+  "L_mm": 12.456129096614264,
+  "mass_g": 633.3801988302541,
+  "motor_g": 148.6699239227484,
+  "heat_W": 17.476829797357055,
+  "length_mm": 44.88913451935904,
+  "cost": 51.62842050563326,
+  "Jrefl": 0.013522942230101568,
+  "Tm": 3.386261083190197,
+  "copper_at_peak_with_real_wire": 60.0
+ },
+ "packing": {
+  "diameter_mm": 70.0,
+  "length_mm": 50.85276642213024,
+  "problems": [],
+  "bearing": "CRBS 508 V UU",
+  "assumed": false
+ }
+}

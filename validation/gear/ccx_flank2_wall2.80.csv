@@ -1,0 +1,3 @@
+tooth,quantity at 145 N.m,hand,ISO code (gears.py),CalculiX coarse,CalculiX fine,nodes coarse,nodes fine,note
+sun 2 flank,MPa contact pressure,1834,1752,2828,2216,44659,88519,hand is Hertz at the inner single-contact point; code multiplies by Zeps = 0.941
+"ring 2, case: case","{""w_tangential_N_mm"": 173.699, ""wall_mm"": 2.8, ""module"": 0.8, ""z"": [22, 25, 73], ""planets"": 5, ""x_ring"": 0.706, ""face_mm"": 9.5, ""ring_root_d_mm"": 61.53}"

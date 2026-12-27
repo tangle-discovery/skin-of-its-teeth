@@ -1,0 +1,21 @@
+trade,total_g,delta_g,stage1_g,stage2_g,ratio,teeth,planets,faces,axial_stage1,axial_stage2,worst_margin,note
+v1 as in winner.json,326.8,0.0,95.2,231.6,22.19,s20 p26 r73 / s22 p30 r83,3/3,13.5/9.5,18.5,22.5,1.072,
+faces cut to the limits on the real duty,295.3,-31.5,71.6,223.7,22.19,s20 p26 r73 / s22 p30 r83,3/3,9.5/9.0,14.5,22.0,1.013,
++ pin bore 0.8 d,286.4,-40.4,70.8,215.6,22.19,s20 p26 r73 / s22 p30 r83,3/3,9.5/9.0,14.5,22.0,1.013,wall 0.45 mm in stage 1: grind distortion risk; stage 2 wall 1.35 mm is fine
++ carrier plates 50 % open,273.8,-53.0,68.2,205.7,22.19,s20 p26 r73 / s22 p30 r83,3/3,9.5/9.0,14.5,22.0,1.013,needs carrier FE
++ carrier in Ti-6Al-4V,251.2,-75.6,63.6,187.6,22.19,s20 p26 r73 / s22 p30 r83,3/3,9.5/9.0,14.5,22.0,1.013,stiffness halves: needs carrier FE for planet tilt
++ plates 2.0->1.5 and 3.0->2.5 mm,278.5,-48.3,67.9,210.6,22.19,s20 p26 r73 / s22 p30 r83,3/3,9.5/9.0,14.5,22.0,1.013,needs carrier FE
++ ring wall 1.8 module (min 1.5 mm),282.5,-44.3,66.8,215.7,22.19,s20 p26 r73 / s22 p30 r83,3/3,9.5/9.0,14.5,22.0,0.83,"alone, faces not re-cut"
++ ring wall 2.0 module (min 1.5 mm),284.1,-42.7,66.8,217.3,22.19,s20 p26 r73 / s22 p30 r83,3/3,9.5/9.0,14.5,22.0,0.868,"alone, faces not re-cut"
++ ring wall 3.0 module (min 1.5 mm),296.9,-29.9,66.8,230.1,22.19,s20 p26 r73 / s22 p30 r83,3/3,9.5/9.0,14.5,22.0,1.013,"alone, faces not re-cut"
++ ring wall 3.5 module (min 1.5 mm),305.8,-21.0,69.2,236.6,22.19,s20 p26 r73 / s22 p30 r83,3/3,9.5/9.0,14.5,22.0,1.013,"alone, faces not re-cut"
+"new tooth set, ring-1 OD 41.0 (limit 42)",286.1,-40.7,62.4,223.7,19.09,s23 p23 r69 / s22 p30 r83,4/3,8.0/9.0,13.0,22.0,1.029,
+"new tooth set, ring-1 OD 42.0 (limit 42)",284.1,-42.7,60.5,223.7,19.71,s23 p24 r72 / s22 p30 r83,5/3,6.5/9.0,11.5,22.0,1.016,
+"new tooth set, ring-1 OD 41.5 (limit 42)",284.2,-42.6,60.5,223.7,20.18,s22 p24 r71 / s22 p30 r83,3/3,8.0/9.0,13.0,22.0,1.006,
+"new tooth set, ring-1 OD 42.0 (limit 42)",289.1,-37.8,65.4,223.7,21.14,s21 p25 r72 / s22 p30 r83,3/3,8.5/9.0,13.5,22.0,1.007,
+"new tooth set, ring-1 OD 41.6 (limit 42)",295.3,-31.5,71.6,223.7,22.19,s20 p26 r73 / s22 p30 r83,3/3,9.5/9.0,14.5,22.0,1.013,
+"new tooth set, ring-1 OD 47.1 (limit 48)",251.1,-75.7,84.3,166.8,19.0,s21 p31 r84 / s25 p22 r70,3/5,8.5/8.0,13.5,21.0,1.017,
+"new tooth set, ring-1 OD 46.6 (limit 48)",272.7,-54.1,74.7,197.9,20.28,s22 p30 r83 / s24 p27 r78,3/3,7.5/8.5,12.5,21.5,1.014,
+"new tooth set, ring-1 OD 45.6 (limit 48)",269.3,-57.5,71.3,197.9,19.7,s22 p29 r80 / s24 p27 r78,3/3,7.5/8.5,12.5,21.5,1.007,
+"new tooth set, ring-1 OD 46.7 (limit 48)",273.4,-53.4,75.5,197.9,20.54,s18 p25 r69 / s24 p27 r78,3/3,7.5/8.5,12.5,21.5,1.002,
+"new tooth set, ring-1 OD 47.6 (limit 48)",281.0,-45.8,83.1,197.9,22.31,s20 p32 r85 / s24 p27 r78,3/3,8.0/8.5,13.0,21.5,1.005,

@@ -1,0 +1,260 @@
+{
+ "files": {
+  "parts/cbrg.in.step": {
+   "solids": 18,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 334.45
+  },
+  "parts/cbrg.out.step": {
+   "solids": 1,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 312.74
+  },
+  "parts/coilA.step": {
+   "solids": 12,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 5172.98
+  },
+  "parts/cover.step": {
+   "solids": 1,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 5999.98
+  },
+  "parts/encoder.step": {
+   "solids": 6,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 1966.52
+  },
+  "parts/housing.step": {
+   "solids": 1,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 25116.23
+  },
+  "parts/lock.step": {
+   "solids": 1,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 1738.9
+  },
+  "parts/magN.step": {
+   "solids": 17,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 1931.01
+  },
+  "parts/magS.step": {
+   "solids": 17,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 1931.01
+  },
+  "parts/magX.step": {
+   "solids": 34,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 1898.25
+  },
+  "parts/obrg.balls.step": {
+   "solids": 48,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 2124.48
+  },
+  "parts/obrg.in.step": {
+   "solids": 1,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 4545.06
+  },
+  "parts/obrg.out.step": {
+   "solids": 1,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 5256.2
+  },
+  "parts/output.step": {
+   "solids": 1,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 3080.18
+  },
+  "parts/plate.step": {
+   "solids": 1,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 6368.69
+  },
+  "parts/rbrg.balls.step": {
+   "solids": 13,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 22.97
+  },
+  "parts/rbrg.in.step": {
+   "solids": 1,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 69.09
+  },
+  "parts/rbrg.out.step": {
+   "solids": 1,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 92.37
+  },
+  "parts/rbrg2.in.step": {
+   "solids": 10,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 188.58
+  },
+  "parts/rbrg2.out.step": {
+   "solids": 1,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 202.08
+  },
+  "parts/ring.rotor.step": {
+   "solids": 1,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 929.71
+  },
+  "parts/rotor.step": {
+   "solids": 1,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 2427.62
+  },
+  "parts/shaft.step": {
+   "solids": 1,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 2890.04
+  },
+  "parts/stage1.carrier.step": {
+   "solids": 1,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 6972.28
+  },
+  "parts/stage1.needles.0.step": {
+   "solids": 12,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 194.89
+  },
+  "parts/stage1.pin.step": {
+   "solids": 3,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 1214.03
+  },
+  "parts/stage1.planet.0.step": {
+   "solids": 1,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 1294.43
+  },
+  "parts/stage1.ring.step": {
+   "solids": 1,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 6874.7
+  },
+  "parts/stage1.sun.step": {
+   "solids": 1,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 1529.56
+  },
+  "parts/stage1.washer.0.step": {
+   "solids": 2,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 64.56
+  },
+  "parts/stage2.carrier.step": {
+   "solids": 1,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 17151.44
+  },
+  "parts/stage2.needles.0.step": {
+   "solids": 12,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 342.53
+  },
+  "parts/stage2.pin.step": {
+   "solids": 5,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 3486.51
+  },
+  "parts/stage2.planet.0.step": {
+   "solids": 1,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 1826.52
+  },
+  "parts/stage2.ring.step": {
+   "solids": 1,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 11208.02
+  },
+  "parts/stage2.sun.step": {
+   "solids": 1,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 1582.5
+  },
+  "parts/stage2.washer.0.step": {
+   "solids": 2,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 91.91
+  },
+  "parts/stator.step": {
+   "solids": 1,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 13141.32
+  },
+  "parts/tube.bush.step": {
+   "solids": 1,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 30.29
+  },
+  "parts/tube.magnet.step": {
+   "solids": 1,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 13.76
+  },
+  "parts/tube.step": {
+   "solids": 1,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 237.5
+  },
+  "actuator.step": {
+   "solids": 413,
+   "valid": true,
+   "failing": [],
+   "volume_mm3": 166582.01
+  }
+ },
+ "design": "v3.2",
+ "test": "OpenCASCADE BRepCheck on each STEP file after reading it back in",
+ "all_valid": true,
+ "note": "carrier 2, output flange, housing and the whole assembly were tested on the files of v3.2; the other parts on v3.1, whose files are the same"
+}

@@ -1,0 +1,81 @@
+{
+ "design": "v3.2",
+ "src": "computed by hand formulas in load_path.py",
+ "path": [
+  "shank",
+  "output flange and carrier 2",
+  "output bearing CRBS 608 V UU",
+  "housing front bore",
+  "housing shell",
+  "thigh screws at the bulkhead"
+ ],
+ "torque_path": [
+  "planets push on ring 2 and on carrier 2",
+  "ring 2 flange",
+  "bulkhead",
+  "thigh screws; the front shell carries none of it"
+ ],
+ "ring2_carries": "torque only. Side load and tilt go through the output bearing; the tilt of the bearing and housing still reaches the teeth as misalignment (housing part: housing_fe.json; bearing part not published by the maker, not known)",
+ "output_bearing": {
+  "P0_N": 3764.7058823529414,
+  "C0_N": 11700.0,
+  "s0": 3.1078124999999996,
+  "s0_with_3x_side_load": 1.5068181818181818,
+  "s0_if_tilt_doubles": 2.1159574468085105,
+  "note": "P0 = Fr + 2M/dm. C0 from a distributor listing seen as a search excerpt."
+ },
+ "housing": {
+  "arm_mm": 22.050000000000004,
+  "moment_at_thigh_screws_Nm": 104.1,
+  "bending_MPa": 20.279949931657264,
+  "shear_MPa": 14.377140297370852
+ },
+ "joints": {
+  "ring2": {
+   "screws": "20 x M3 12.9",
+   "circle_mm": 51.92964620137846,
+   "holds_Nm": 303.78843027806397,
+   "over_shock": 1.363245199641761
+  },
+  "thigh": {
+   "screws": "14 x M3 12.9",
+   "circle_mm": 80.0,
+   "holds_Nm": 327.6,
+   "over_shock": 1.129655172413793
+  },
+  "shank": {
+   "screws": "10 x M5 12.9",
+   "circle_mm": 50.0,
+   "holds_Nm": 416.25,
+   "over_shock": 1.4353448275862069
+  },
+  "friction": 0.15,
+  "note": "Friction only at the shock torque, for comparison.",
+  "without_friction": {
+   "torque_Nm": 350,
+   "side_N": 3000.0,
+   "safety": {
+    "thigh": 1.521472689094345,
+    "shank": 1.5124955551852237,
+    "ring 2": 1.4238223641290984,
+    "ring 1": 2.4628931781831165
+   },
+   "note": "Shoulder screws, dowels and countersunk screws in shear, friction not counted: analysis/structure/joints.py. Allowables assumed."
+  }
+ },
+ "neck": {
+  "shear_MPa_peak": 21.031551905062248,
+  "shear_MPa_shock": 42.063103810124495,
+  "principal_microstrain_peak": 131.44719940663904
+ },
+ "planet_pins": "analysis/structure/pins.py",
+ "guide_mandrel": {
+  "d_mm": 5.98,
+  "span_mm": 51.220000000000006,
+  "side_pull_N": 160.2037956175941,
+  "pull_from_design": "v3.1",
+  "sag_mm": 0.03485152535057551,
+  "air_gap_mm": 0.35300000000000004,
+  "note": "worst case: pull of a rotor already touching the bore, all of it at mid span"
+ }
+}

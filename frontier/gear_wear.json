@@ -1,0 +1,33 @@
+{
+ "k_mm2_per_N": 2.3042733838159667e-09,
+ "nasa": {
+  "peak_rolling_speed_m_s": 0.19,
+  "load_N_per_mm": 255,
+  "slip_at_worst": 2.04
+ },
+ "sun 1": {
+  "passes_per_stride": 23.8,
+  "mean_pressure_MPa": 312,
+  "mean_rolling_speed_m_s": 0.16,
+  "film_um": 0.091,
+  "wear_nm_per_stride_at_shuttle_rate": 0.1,
+  "strides_until_case_gone": 1100735,
+  "hours_walking": 336,
+  "wear_must_be_slower_by": 27,
+  "depth_um_after_1e7_strides_at_1_600th": 1.9,
+  "case_mm": 0.125
+ },
+ "sun 2": {
+  "passes_per_stride": 7.2,
+  "mean_pressure_MPa": 409,
+  "mean_rolling_speed_m_s": 0.05,
+  "film_um": 0.044,
+  "wear_nm_per_stride_at_shuttle_rate": 0.1,
+  "strides_until_case_gone": 2156664,
+  "hours_walking": 659,
+  "wear_must_be_slower_by": 14,
+  "depth_um_after_1e7_strides_at_1_600th": 1.5,
+  "case_mm": 0.2
+ },
+ "note": "1/600 is NASA's own ratio between this grease test and the same gears in fast oil. 'must be slower' = to lose no more than a third of the case in 1e7 strides. Case depth 0.125 mm: gear notes; 0.2 mm for stage 2 assumed."
+}

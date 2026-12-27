@@ -1,0 +1,1421 @@
+{
+ "design": "remix-my-ankle",
+ "warnings": [],
+ "output_bearing": {
+  "part": "CRBS 508 V UU",
+  "radial_N": 1166.6666666666667,
+  "tilt_Nm": 35.0,
+  "P0_N": 2373.5632183908046,
+  "s0": 4.128813559322034
+ },
+ "selected": {
+  "rear": "W 61700",
+  "front": "618/8",
+  "mid": "61704",
+  "output": "CRBS 508 V UU",
+  "needles": [
+   "8x11x7",
+   "9x12x5"
+  ],
+  "sun_bore_r": 2.975
+ },
+ "screws": {
+  "ring2": [
+   3.0,
+   10
+  ],
+  "thigh": [
+   3.0,
+   6
+  ],
+  "shank": [
+   4.0,
+   10
+  ],
+  "dowel2": [
+   3.0,
+   3,
+   26.073916882314673,
+   2.8
+  ],
+  "shock_Nm": 120.0
+ },
+ "fe": {
+  "rm": 29.0,
+  "ro": 33.0,
+  "z0": 40.832766422130234,
+  "z1": 48.832766422130234,
+  "OD": 35.0,
+  "pad": [
+   23.632766422130235,
+   28.932766422130236
+  ],
+  "zb": 26.632766422130235,
+  "rs2": 22.773916882314673,
+  "rbo": 20.0,
+  "Rf": 29.473916882314676,
+  "Rsh": 31.900000000000002,
+  "tsh": 1.2,
+  "Rn": 29.073916882314677,
+  "tn": 0.8
+ },
+ "total_g": 659.0914788387278,
+ "length_mm": 50.85276642213024,
+ "diameter_mm": 70.0,
+ "groups_g": {
+  "structure": 125.20631508288648,
+  "electronics": 21.958834069075287,
+  "motor": 157.96197797536453,
+  "gears": 234.3749087267046,
+  "fasteners": 9.106561839007094,
+  "bearings": 103.4828811456898,
+  "other": 7.0
+ },
+ "rotor": {
+  "mass_g": 66.46711481008376,
+  "Jz_kg_m2": 3.294628947496993e-05
+ },
+ "units": "mm, g; centroid from the rear face; Jz about the machine axis",
+ "parts": [
+  {
+   "id": "housing",
+   "name": "Housing, one piece with the bulkhead",
+   "node": "housing",
+   "body": "fixed",
+   "group": "structure",
+   "count": 1,
+   "volume_mm3": 18981.014167065547,
+   "density_g_cm3": 2.81,
+   "mass_g": 53.33664980945419,
+   "centroid_mm": [
+    -0.08808997013051914,
+    -0.05086245796870147,
+    27.837912506904768
+   ],
+   "Jz_g_mm2": 58833.93759756797,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "plate",
+   "name": "Bulkhead (machined in one with the housing)",
+   "node": "plate",
+   "body": "fixed",
+   "group": "structure",
+   "count": 1,
+   "volume_mm3": 5533.738047432618,
+   "density_g_cm3": 2.81,
+   "mass_g": 15.549803913285658,
+   "centroid_mm": [
+    -0.01918444340416726,
+    -0.05904364563486922,
+    25.218362562842216
+   ],
+   "Jz_g_mm2": 8280.048836952808,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "cover",
+   "name": "Rear cover",
+   "node": "cover",
+   "body": "fixed",
+   "group": "structure",
+   "count": 1,
+   "volume_mm3": 4700.934552805041,
+   "density_g_cm3": 2.81,
+   "mass_g": 13.209626093382164,
+   "centroid_mm": [
+    -5.098714782513419e-08,
+    1.0648012292183683e-05,
+    0.8364216898039993
+   ],
+   "Jz_g_mm2": 7237.142536238519,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "encoder",
+   "name": "Sensor board",
+   "node": "encoder",
+   "body": "fixed",
+   "group": "electronics",
+   "count": 1,
+   "volume_mm3": 1915.253237592772,
+   "density_g_cm3": 2.05,
+   "mass_g": 3.9262691370651823,
+   "centroid_mm": [
+    0.09891642331231047,
+    0.12711112829444143,
+    2.032024485742204
+   ],
+   "Jz_g_mm2": 1560.3345118019802,
+   "src": "CAD volume x 2.05 g/cm3 (FR4 + parts, assumed)"
+  },
+  {
+   "id": "ring.rotor",
+   "name": "Rotor encoder magnet ring",
+   "node": "shaft",
+   "body": "rotor",
+   "group": "electronics",
+   "count": 1,
+   "volume_mm3": 929.7103635327492,
+   "density_g_cm3": 4.6,
+   "mass_g": 4.276667672250645,
+   "centroid_mm": [
+    3.6684598402116684e-15,
+    -4.1012104323915336e-16,
+    4.5
+   ],
+   "Jz_g_mm2": 840.4507309507017,
+   "src": "CAD volume x 4.6 g/cm3 (bonded ferrite on steel, assumed)"
+  },
+  {
+   "id": "stator",
+   "name": "Stator core",
+   "node": "stator",
+   "body": "fixed",
+   "group": "motor",
+   "count": 1,
+   "volume_mm3": 7521.755449534944,
+   "density_g_cm3": 7.713999999999999,
+   "mass_g": 58.022821537712545,
+   "centroid_mm": [
+    5.723257353630537e-14,
+    -5.842876356448257e-14,
+    13.216383211065132
+   ],
+   "Jz_g_mm2": 56166.05592781432,
+   "src": "CAD volume x density x 0.95 stacking"
+  },
+  {
+   "id": "coilA",
+   "name": "Winding, phase A",
+   "node": "coilA",
+   "body": "fixed",
+   "group": "motor",
+   "count": 10,
+   "volume_mm3": 2990.8895852554597,
+   "density_g_cm3": 4.1955222948022195,
+   "mass_g": 12.548343936231046,
+   "centroid_mm": [
+    -5.16950207936853e-15,
+    1.2163534304396542e-15,
+    13.216383211065125
+   ],
+   "Jz_g_mm2": 11596.87050464518,
+   "src": "copper: analysis/em/motor.py masses(), fill 0.4176"
+  },
+  {
+   "id": "coilB",
+   "name": "Winding, phase B",
+   "node": "coilB",
+   "body": "fixed",
+   "group": "motor",
+   "count": 10,
+   "volume_mm3": 2990.88958525546,
+   "density_g_cm3": 4.195522294802219,
+   "mass_g": 12.548343936231044,
+   "centroid_mm": [
+    -1.216353430439654e-15,
+    -5.055468945264812e-15,
+    13.216383211065118
+   ],
+   "Jz_g_mm2": 11596.870504645176,
+   "src": "copper: analysis/em/motor.py masses(), fill 0.4176"
+  },
+  {
+   "id": "coilC",
+   "name": "Winding, phase C",
+   "node": "coilC",
+   "body": "fixed",
+   "group": "motor",
+   "count": 10,
+   "volume_mm3": 2990.88958525546,
+   "density_g_cm3": 4.195522294802219,
+   "mass_g": 12.548343936231044,
+   "centroid_mm": [
+    -7.146076403832967e-15,
+    1.824530145659481e-15,
+    13.216383211065118
+   ],
+   "Jz_g_mm2": 11596.870504645176,
+   "src": "copper: analysis/em/motor.py masses(), fill 0.4176"
+  },
+  {
+   "id": "magN",
+   "name": "Magnets, north facing the gap",
+   "node": "magN",
+   "body": "rotor",
+   "group": "motor",
+   "count": 16,
+   "volume_mm3": 1175.1998195538324,
+   "density_g_cm3": 7.6,
+   "mass_g": 8.931518628609126,
+   "centroid_mm": [
+    -3.869532170785306e-16,
+    -1.934766085392653e-16,
+    13.216383211065118
+   ],
+   "Jz_g_mm2": 6319.641254494085,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "magS",
+   "name": "Magnets, south facing the gap",
+   "node": "magS",
+   "body": "rotor",
+   "group": "motor",
+   "count": 16,
+   "volume_mm3": 1175.1998195538324,
+   "density_g_cm3": 7.6,
+   "mass_g": 8.931518628609126,
+   "centroid_mm": [
+    -2.7086725195497145e-15,
+    -1.1366750751681836e-15,
+    13.216383211065118
+   ],
+   "Jz_g_mm2": 6319.641254494084,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "magX",
+   "name": "Side magnets",
+   "node": "magX",
+   "body": "rotor",
+   "group": "motor",
+   "count": 32,
+   "volume_mm3": 961.2997280625548,
+   "density_g_cm3": 7.6,
+   "mass_g": 7.305877933275416,
+   "centroid_mm": [
+    -1.3009004147522226e-15,
+    -6.208842888590153e-16,
+    13.216383211065121
+   ],
+   "Jz_g_mm2": 5169.3927435289115,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "rotor",
+   "name": "Rotor back iron",
+   "node": "rotor",
+   "body": "rotor",
+   "group": "motor",
+   "count": 1,
+   "volume_mm3": 2165.1655506611014,
+   "density_g_cm3": 7.87,
+   "mass_g": 17.039852883702867,
+   "centroid_mm": [
+    -1.4912052292297268e-14,
+    -7.301378966161367e-15,
+    13.21638321106511
+   ],
+   "Jz_g_mm2": 10944.088230222738,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "shaft",
+   "name": "Rotor web",
+   "node": "shaft",
+   "body": "rotor",
+   "group": "motor",
+   "count": 1,
+   "volume_mm3": 2651.7486313990403,
+   "density_g_cm3": 2.81,
+   "mass_g": 7.451413654231303,
+   "centroid_mm": [
+    3.193994072429055e-15,
+    -2.769363118507006e-15,
+    6.593856347964073
+   ],
+   "Jz_g_mm2": 3016.4489056305647,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage1.sun",
+   "name": "Sun gear 1 and rotor shaft",
+   "node": "stage1.sun",
+   "body": "rotor",
+   "group": "gears",
+   "count": 1,
+   "volume_mm3": 1316.169459780609,
+   "density_g_cm3": 7.85,
+   "mass_g": 10.33193025927778,
+   "centroid_mm": [
+    -8.361517953110432e-08,
+    5.547026300968871e-16,
+    11.863401508872043
+   ],
+   "Jz_g_mm2": 269.8340715942154,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "dowel.web",
+   "name": "Joint-line dowels, sun shaft to web",
+   "node": "shaft",
+   "body": "rotor",
+   "group": "fasteners",
+   "count": 3,
+   "volume_mm3": 15.079644737231003,
+   "density_g_cm3": 7.85,
+   "mass_g": 0.11837521118726338,
+   "centroid_mm": [
+    -9.423865722854868e-16,
+    0.0,
+    6.899999999999999
+   ],
+   "Jz_g_mm2": 10.742550415244153,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "rbrg.in",
+   "name": "Rotor bearing, rear, inner ring",
+   "node": "rbrg.in",
+   "body": "rotor",
+   "group": "bearings",
+   "count": 1,
+   "volume_mm3": 69.08782478729367,
+   "density_g_cm3": 7.0487616294447255,
+   "mass_g": 0.4869836084224759,
+   "centroid_mm": [
+    -7.816319023507495e-15,
+    -6.037723646934383e-16,
+    4.300000000000002
+   ],
+   "Jz_g_mm2": 13.995083143070156,
+   "src": "W 61700: 1.3 g total, shared by drawn volume"
+  },
+  {
+   "id": "rbrg.out",
+   "name": "Rotor bearing, rear, outer ring",
+   "node": "rbrg.out",
+   "body": "fixed",
+   "group": "bearings",
+   "count": 1,
+   "volume_mm3": 92.36883810150064,
+   "density_g_cm3": 7.0487616294447255,
+   "mass_g": 0.6510859217662497,
+   "centroid_mm": [
+    -7.42321495107512e-15,
+    -1.9965663879666135e-15,
+    4.299999999999999
+   ],
+   "Jz_g_mm2": 33.38002350243097,
+   "src": "W 61700: 1.3 g total, shared by drawn volume"
+  },
+  {
+   "id": "rbrg.balls",
+   "name": "Rotor bearing, rear, balls",
+   "node": "rbrg.balls",
+   "body": "cage",
+   "group": "bearings",
+   "count": 1,
+   "volume_mm3": 22.972896279375362,
+   "density_g_cm3": 7.0487616294447255,
+   "mass_g": 0.16193046981127454,
+   "centroid_mm": [
+    -5.412681851075614e-16,
+    -7.732402644393734e-17,
+    4.299999999999999
+   ],
+   "Jz_g_mm2": 6.361843332710449,
+   "src": "W 61700: 1.3 g total, shared by drawn volume"
+  },
+  {
+   "id": "rbrg2.in",
+   "name": "Rotor bearing, front, inner ring and balls",
+   "node": "stage1.sun",
+   "body": "rotor",
+   "group": "bearings",
+   "count": 1,
+   "volume_mm3": 188.58016919435084,
+   "density_g_cm3": 8.447210209446965,
+   "mass_g": 1.5929763305177562,
+   "centroid_mm": [
+    -2.637498508761386e-16,
+    -1.8839275062581325e-16,
+    25.23276642213023
+   ],
+   "Jz_g_mm2": 42.05465049630963,
+   "src": "618/8: 3.3 g total, shared by drawn volume"
+  },
+  {
+   "id": "rbrg2.out",
+   "name": "Rotor bearing, front, outer ring",
+   "node": "stage1.carrier",
+   "body": "carrier1",
+   "group": "bearings",
+   "count": 1,
+   "volume_mm3": 202.0813531517409,
+   "density_g_cm3": 8.447210209446965,
+   "mass_g": 1.7070236694822434,
+   "centroid_mm": [
+    -1.8283835536167037e-15,
+    -6.991869748377177e-16,
+    25.232766422130247
+   ],
+   "Jz_g_mm2": 95.2835638591439,
+   "src": "618/8: 3.3 g total, shared by drawn volume"
+  },
+  {
+   "id": "stage1.planet.0",
+   "name": "Planet gear 1",
+   "node": "stage1.planet.0",
+   "body": "planet1.0",
+   "group": "gears",
+   "count": 1,
+   "volume_mm3": 746.8540766512576,
+   "density_g_cm3": 7.85,
+   "mass_g": 5.862804501712373,
+   "centroid_mm": [
+    12.65000002015603,
+    -2.118480521175102e-09,
+    14.850000000000001
+   ],
+   "Jz_g_mm2": 1201.9285316870053,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage1.planet.1",
+   "name": "Planet gear 1",
+   "node": "stage1.planet.1",
+   "body": "planet1.1",
+   "group": "gears",
+   "count": 1,
+   "volume_mm3": 746.8540766512575,
+   "density_g_cm3": 7.85,
+   "mass_g": 5.862804501712372,
+   "centroid_mm": [
+    -6.325000019959149,
+    10.955221354353807,
+    14.850000000000005
+   ],
+   "Jz_g_mm2": 1201.9285297254592,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage1.planet.2",
+   "name": "Planet gear 1",
+   "node": "stage1.planet.2",
+   "body": "planet1.2",
+   "group": "gears",
+   "count": 1,
+   "volume_mm3": 746.8540766512577,
+   "density_g_cm3": 7.85,
+   "mass_g": 5.8628045017123736,
+   "centroid_mm": [
+    -6.324999981784101,
+    -10.955221348988648,
+    14.850000000000001
+   ],
+   "Jz_g_mm2": 1201.9285262050366,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage1.ring",
+   "name": "Ring gear 1",
+   "node": "stage1.ring",
+   "body": "fixed",
+   "group": "gears",
+   "count": 1,
+   "volume_mm3": 4074.4985244421573,
+   "density_g_cm3": 7.85,
+   "mass_g": 31.98481341687093,
+   "centroid_mm": [
+    2.200695951527617e-09,
+    -1.628142886744052e-14,
+    17.097454699866702
+   ],
+   "Jz_g_mm2": 15498.442024348029,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "screw.ring1",
+   "name": "M2.5x4 countersunk screws, ring 1",
+   "node": "stage1.ring",
+   "body": "fixed",
+   "group": "fasteners",
+   "count": 5,
+   "volume_mm3": 129.19799787888024,
+   "density_g_cm3": 7.85,
+   "mass_g": 1.0142042833492098,
+   "centroid_mm": [
+    -6.599570402874653e-16,
+    0.0,
+    23.625319613619595
+   ],
+   "Jz_g_mm2": 638.9207390365447,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage1.carrier",
+   "name": "Carrier 1",
+   "node": "stage1.carrier",
+   "body": "carrier1",
+   "group": "gears",
+   "count": 1,
+   "volume_mm3": 6206.547452966127,
+   "density_g_cm3": 7.85,
+   "mass_g": 48.7213975057841,
+   "centroid_mm": [
+    -1.3261683912706438e-14,
+    1.1269345276648381e-14,
+    17.547659733131734
+   ],
+   "Jz_g_mm2": 9368.216335135581,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage2.sun",
+   "name": "Sun gear 2 (one piece with carrier 1)",
+   "node": "stage2.sun",
+   "body": "carrier1",
+   "group": "gears",
+   "count": 1,
+   "volume_mm3": 894.6083765449612,
+   "density_g_cm3": 7.85,
+   "mass_g": 7.022675755877945,
+   "centroid_mm": [
+    -4.243257554002067e-08,
+    -1.22812952828977e-15,
+    35.78276642213023
+   ],
+   "Jz_g_mm2": 347.9120280404744,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage1.pin",
+   "name": "Planet pins 1",
+   "node": "stage1.carrier",
+   "body": "carrier1",
+   "group": "gears",
+   "count": 3,
+   "volume_mm3": 992.0898272624282,
+   "density_g_cm3": 7.85,
+   "mass_g": 7.787905144010061,
+   "centroid_mm": [
+    -3.6669852941949305e-15,
+    1.375119485323099e-15,
+    14.65
+   ],
+   "Jz_g_mm2": 1339.0718802239503,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage1.needles.0",
+   "name": "Needle cage K 8x11x7",
+   "node": "stage1.planet.0",
+   "body": "planet1.0",
+   "group": "bearings",
+   "count": 1,
+   "volume_mm3": 142.29682446572582,
+   "density_g_cm3": 7.81,
+   "mass_g": 1.1113381990773186,
+   "centroid_mm": [
+    12.649999999999999,
+    1.2720913290027138e-16,
+    14.850000000000001
+   ],
+   "Jz_g_mm2": 203.24082713152276,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage1.washer.0",
+   "name": "Thrust washers 1",
+   "node": "stage1.carrier",
+   "body": "carrier1",
+   "group": "gears",
+   "count": 2,
+   "volume_mm3": 55.91892462637135,
+   "density_g_cm3": 8.8,
+   "mass_g": 0.4920865367120679,
+   "centroid_mm": [
+    12.650000000000002,
+    -1.492290031906349e-16,
+    14.849999999999977
+   ],
+   "Jz_g_mm2": 93.99633076275263,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage1.needles.1",
+   "name": "Needle cage K 8x11x7",
+   "node": "stage1.planet.1",
+   "body": "planet1.1",
+   "group": "bearings",
+   "count": 1,
+   "volume_mm3": 142.2968244657258,
+   "density_g_cm3": 7.81,
+   "mass_g": 1.1113381990773183,
+   "centroid_mm": [
+    -6.3249999999999975,
+    10.955221357873148,
+    14.850000000000005
+   ],
+   "Jz_g_mm2": 203.24082713152276,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage1.washer.1",
+   "name": "Thrust washers 1",
+   "node": "stage1.carrier",
+   "body": "carrier1",
+   "group": "gears",
+   "count": 2,
+   "volume_mm3": 55.91892462637135,
+   "density_g_cm3": 8.8,
+   "mass_g": 0.4920865367120679,
+   "centroid_mm": [
+    -6.324999999999998,
+    10.955221357873151,
+    14.849999999999977
+   ],
+   "Jz_g_mm2": 93.99633076275262,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage1.needles.2",
+   "name": "Needle cage K 8x11x7",
+   "node": "stage1.planet.2",
+   "body": "planet1.2",
+   "group": "bearings",
+   "count": 1,
+   "volume_mm3": 142.29682446572582,
+   "density_g_cm3": 7.81,
+   "mass_g": 1.1113381990773186,
+   "centroid_mm": [
+    -6.3250000000000055,
+    -10.955221357873146,
+    14.850000000000005
+   ],
+   "Jz_g_mm2": 203.24082713152282,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage1.washer.2",
+   "name": "Thrust washers 1",
+   "node": "stage1.carrier",
+   "body": "carrier1",
+   "group": "gears",
+   "count": 2,
+   "volume_mm3": 55.91892462637135,
+   "density_g_cm3": 8.8,
+   "mass_g": 0.4920865367120679,
+   "centroid_mm": [
+    -6.325000000000006,
+    -10.955221357873148,
+    14.849999999999977
+   ],
+   "Jz_g_mm2": 93.99633076275262,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "cbrg.in",
+   "name": "Carrier 1 bearing, inner ring and balls",
+   "node": "stage1.carrier",
+   "body": "carrier1",
+   "group": "bearings",
+   "count": 1,
+   "volume_mm3": 334.4559145943874,
+   "density_g_cm3": 9.734357784822242,
+   "mass_g": 3.2557135359117186,
+   "centroid_mm": [
+    3.1442208166666263e-15,
+    -1.0728591300112476e-15,
+    25.732766422130265
+   ],
+   "Jz_g_mm2": 381.55142440672057,
+   "src": "61704: 6.3 g total, shared by drawn volume"
+  },
+  {
+   "id": "cbrg.out",
+   "name": "Carrier 1 bearing, outer ring",
+   "node": "plate",
+   "body": "fixed",
+   "group": "bearings",
+   "count": 1,
+   "volume_mm3": 312.7362411966115,
+   "density_g_cm3": 9.734357784822242,
+   "mass_g": 3.0442864640882816,
+   "centroid_mm": [
+    -2.399252245571837e-14,
+    -4.643015201335722e-15,
+    25.732766422130254
+   ],
+   "Jz_g_mm2": 516.2908806429191,
+   "src": "61704: 6.3 g total, shared by drawn volume"
+  },
+  {
+   "id": "stage2.planet.0",
+   "name": "Planet gear 2",
+   "node": "stage2.planet.0",
+   "body": "planet2.0",
+   "group": "gears",
+   "count": 1,
+   "volume_mm3": 926.2872828935276,
+   "density_g_cm3": 7.85,
+   "mass_g": 7.271355170714191,
+   "centroid_mm": [
+    17.44000003433842,
+    -4.9371213578399356e-09,
+    35.88276642213023
+   ],
+   "Jz_g_mm2": 2650.0190797987675,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage2.planet.1",
+   "name": "Planet gear 2",
+   "node": "stage2.planet.1",
+   "body": "planet2.1",
+   "group": "gears",
+   "count": 1,
+   "volume_mm3": 926.2872828935274,
+   "density_g_cm3": 7.85,
+   "mass_g": 7.271355170714189,
+   "centroid_mm": [
+    5.389256359938914,
+    16.586425671043635,
+    35.88276642213023
+   ],
+   "Jz_g_mm2": 2650.019075846591,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage2.planet.2",
+   "name": "Planet gear 2",
+   "node": "stage2.planet.2",
+   "body": "planet2.2",
+   "group": "gears",
+   "count": 1,
+   "volume_mm3": 926.2872828935272,
+   "density_g_cm3": 7.85,
+   "mass_g": 7.2713551707141875,
+   "centroid_mm": [
+    -14.109256383879583,
+    10.25097476534578,
+    35.88276642213023
+   ],
+   "Jz_g_mm2": 2650.019066332788,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage2.planet.3",
+   "name": "Planet gear 2",
+   "node": "stage2.planet.3",
+   "body": "planet2.3",
+   "group": "gears",
+   "count": 1,
+   "volume_mm3": 926.2872828935272,
+   "density_g_cm3": 7.85,
+   "mass_g": 7.2713551707141875,
+   "centroid_mm": [
+    -14.109256357020685,
+    -10.2509747758029,
+    35.88276642213023
+   ],
+   "Jz_g_mm2": 2650.0190623806125,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage2.planet.4",
+   "name": "Planet gear 2",
+   "node": "stage2.planet.4",
+   "body": "planet2.4",
+   "group": "gears",
+   "count": 1,
+   "volume_mm3": 926.2872828935272,
+   "density_g_cm3": 7.85,
+   "mass_g": 7.2713551707141875,
+   "centroid_mm": [
+    5.389256347221697,
+    -16.586425645178135,
+    35.88276642213023
+   ],
+   "Jz_g_mm2": 2650.0190686108276,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "dowel.ring2",
+   "name": "Shear dowels, ring 2",
+   "node": "stage2.ring",
+   "body": "fixed",
+   "group": "fasteners",
+   "count": 3,
+   "volume_mm3": 100.72731445572273,
+   "density_g_cm3": 7.85,
+   "mass_g": 0.7907094184774235,
+   "centroid_mm": [
+    1.6598916715340866,
+    5.10862127097477,
+    26.207766422130234
+   ],
+   "Jz_g_mm2": 538.4526674915134,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage2.ring",
+   "name": "Ring gear 2 with torque-sensing neck",
+   "node": "stage2.ring",
+   "body": "fixed",
+   "group": "gears",
+   "count": 1,
+   "volume_mm3": 6809.3930377359375,
+   "density_g_cm3": 7.85,
+   "mass_g": 53.453735346227106,
+   "centroid_mm": [
+    -0.0042567380082003765,
+    -0.013100926519387586,
+    32.91129532416475
+   ],
+   "Jz_g_mm2": 41105.20939750919,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "screw.ring2",
+   "name": "M3x5 countersunk screws, ring 2",
+   "node": "stage2.ring",
+   "body": "fixed",
+   "group": "fasteners",
+   "count": 10,
+   "volume_mm3": 440.90289397724246,
+   "density_g_cm3": 7.85,
+   "mass_g": 3.4610877177213535,
+   "centroid_mm": [
+    -1.0314002405026996e-15,
+    1.0314002405026996e-15,
+    26.637801492270516
+   ],
+   "Jz_g_mm2": 1801.237962989894,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "gauge",
+   "name": "Strain gauges on the neck",
+   "node": "stage2.ring",
+   "body": "fixed",
+   "group": "electronics",
+   "count": 4,
+   "volume_mm3": 2.6453429526551955,
+   "density_g_cm3": 1.4,
+   "mass_g": 0.0037034801337172737,
+   "centroid_mm": [
+    9.66461297027921e-13,
+    -1.6116082076546885e-14,
+    30.63276642213023
+   ],
+   "Jz_g_mm2": 3.2281875966024867,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage2.carrier",
+   "name": "Carrier 2, output carrier",
+   "node": "stage2.carrier",
+   "body": "output",
+   "group": "structure",
+   "count": 1,
+   "volume_mm3": 11228.610752397863,
+   "density_g_cm3": 2.81,
+   "mass_g": 31.552396214237994,
+   "centroid_mm": [
+    -0.00513254140480311,
+    -2.6211070369176395e-14,
+    40.08929152672081
+   ],
+   "Jz_g_mm2": 12926.710987996981,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage2.pin",
+   "name": "Planet pins 2",
+   "node": "stage2.carrier",
+   "body": "output",
+   "group": "gears",
+   "count": 5,
+   "volume_mm3": 2108.911878446658,
+   "density_g_cm3": 7.85,
+   "mass_g": 16.554958245806265,
+   "centroid_mm": [
+    3.0188378080073144e-15,
+    -8.625250880020899e-16,
+    36.13276642213023
+   ],
+   "Jz_g_mm2": 5285.00238714746,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage2.needles.0",
+   "name": "Needle cage K 9x12x5",
+   "node": "stage2.planet.0",
+   "body": "planet2.0",
+   "group": "bearings",
+   "count": 1,
+   "volume_mm3": 124.17071827036716,
+   "density_g_cm3": 7.81,
+   "mass_g": 0.9697733096915674,
+   "centroid_mm": [
+    17.44,
+    1.4818392493168283e-16,
+    35.88276642213023
+   ],
+   "Jz_g_mm2": 321.9788622177812,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage2.washer.0",
+   "name": "Thrust washers 2",
+   "node": "stage2.carrier",
+   "body": "output",
+   "group": "gears",
+   "count": 2,
+   "volume_mm3": 70.36463827286664,
+   "density_g_cm3": 8.8,
+   "mass_g": 0.6192088168012265,
+   "centroid_mm": [
+    17.44,
+    -2.868776053952785e-16,
+    35.88276642213023
+   ],
+   "Jz_g_mm2": 212.54268331644099,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage2.needles.1",
+   "name": "Needle cage K 9x12x5",
+   "node": "stage2.planet.1",
+   "body": "planet2.1",
+   "group": "bearings",
+   "count": 1,
+   "volume_mm3": 124.17071827036716,
+   "density_g_cm3": 7.81,
+   "mass_g": 0.9697733096915674,
+   "centroid_mm": [
+    5.389256381899085,
+    16.58642564418748,
+    35.88276642213023
+   ],
+   "Jz_g_mm2": 321.9788622177812,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage2.washer.1",
+   "name": "Thrust washers 2",
+   "node": "stage2.carrier",
+   "body": "output",
+   "group": "gears",
+   "count": 2,
+   "volume_mm3": 70.36463827286664,
+   "density_g_cm3": 8.8,
+   "mass_g": 0.6192088168012265,
+   "centroid_mm": [
+    5.38925638189908,
+    16.586425644187475,
+    35.88276642213023
+   ],
+   "Jz_g_mm2": 212.54268331644093,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage2.needles.2",
+   "name": "Needle cage K 9x12x5",
+   "node": "stage2.planet.2",
+   "body": "planet2.2",
+   "group": "bearings",
+   "count": 1,
+   "volume_mm3": 124.17071827036717,
+   "density_g_cm3": 7.81,
+   "mass_g": 0.9697733096915675,
+   "centroid_mm": [
+    -14.109256381899081,
+    10.250974799980733,
+    35.88276642213024
+   ],
+   "Jz_g_mm2": 321.9788622177813,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage2.washer.2",
+   "name": "Thrust washers 2",
+   "node": "stage2.carrier",
+   "body": "output",
+   "group": "gears",
+   "count": 2,
+   "volume_mm3": 70.36463827286664,
+   "density_g_cm3": 8.8,
+   "mass_g": 0.6192088168012265,
+   "centroid_mm": [
+    -14.109256381899085,
+    10.250974799980733,
+    35.88276642213023
+   ],
+   "Jz_g_mm2": 212.54268331644099,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage2.needles.3",
+   "name": "Needle cage K 9x12x5",
+   "node": "stage2.planet.3",
+   "body": "planet2.3",
+   "group": "bearings",
+   "count": 1,
+   "volume_mm3": 124.1707182703672,
+   "density_g_cm3": 7.81,
+   "mass_g": 0.9697733096915677,
+   "centroid_mm": [
+    -14.109256381899087,
+    -10.250974799980733,
+    35.88276642213024
+   ],
+   "Jz_g_mm2": 321.97886221778134,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage2.washer.3",
+   "name": "Thrust washers 2",
+   "node": "stage2.carrier",
+   "body": "output",
+   "group": "gears",
+   "count": 2,
+   "volume_mm3": 70.36463827286666,
+   "density_g_cm3": 8.8,
+   "mass_g": 0.6192088168012266,
+   "centroid_mm": [
+    -14.109256381899089,
+    -10.250974799980728,
+    35.882766422130224
+   ],
+   "Jz_g_mm2": 212.54268331644104,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage2.needles.4",
+   "name": "Needle cage K 9x12x5",
+   "node": "stage2.planet.4",
+   "body": "planet2.4",
+   "group": "bearings",
+   "count": 1,
+   "volume_mm3": 124.17071827036717,
+   "density_g_cm3": 7.81,
+   "mass_g": 0.9697733096915675,
+   "centroid_mm": [
+    5.38925638189908,
+    -16.586425644187482,
+    35.88276642213023
+   ],
+   "Jz_g_mm2": 321.97886221778134,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "stage2.washer.4",
+   "name": "Thrust washers 2",
+   "node": "stage2.carrier",
+   "body": "output",
+   "group": "gears",
+   "count": 2,
+   "volume_mm3": 70.36463827286664,
+   "density_g_cm3": 8.8,
+   "mass_g": 0.6192088168012265,
+   "centroid_mm": [
+    5.389256381899077,
+    -16.586425644187482,
+    35.88276642213023
+   ],
+   "Jz_g_mm2": 212.54268331644099,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "tube",
+   "name": "Output-angle tube",
+   "node": "stage2.carrier",
+   "body": "output",
+   "group": "electronics",
+   "count": 1,
+   "volume_mm3": 207.9964968493002,
+   "density_g_cm3": 2.81,
+   "mass_g": 0.5844701561465335,
+   "centroid_mm": [
+    7.51548243528737e-16,
+    -8.296111103167693e-17,
+    22.716383211065118
+   ],
+   "Jz_g_mm2": 1.8264692379579286,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "tube.magnet",
+   "name": "Output-angle magnet",
+   "node": "stage2.carrier",
+   "body": "output",
+   "group": "electronics",
+   "count": 1,
+   "volume_mm3": 13.762689096846168,
+   "density_g_cm3": 7.6,
+   "mass_g": 0.10459643713603087,
+   "centroid_mm": [
+    1.6133809560219932e-17,
+    -2.8758284432709913e-17,
+    4.8
+   ],
+   "Jz_g_mm2": 0.11455401795138158,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "tube.bush",
+   "name": "PTFE steady ring, bonded to the tube, runs in the hollow sun",
+   "node": "stage2.carrier",
+   "body": "output",
+   "group": "electronics",
+   "count": 1,
+   "volume_mm3": 29.361482020082896,
+   "density_g_cm3": 2.15,
+   "mass_g": 0.06312718634317822,
+   "centroid_mm": [
+    -2.8737292556894467e-16,
+    -7.313047218181604e-17,
+    4.8
+   ],
+   "Jz_g_mm2": 0.4000062053533802,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "obrg.in",
+   "name": "Output bearing, inner ring",
+   "node": "obrg.in",
+   "body": "output",
+   "group": "bearings",
+   "count": 1,
+   "volume_mm3": 3824.3822121307967,
+   "density_g_cm3": 8.291966461715875,
+   "mass_g": 31.711649039771334,
+   "centroid_mm": [
+    -9.5125921137071e-15,
+    -5.208176501855763e-15,
+    44.83276642213022
+   ],
+   "Jz_g_mm2": 22413.051338383346,
+   "src": "CRBS 508 V UU: 84 g total, shared by drawn volume"
+  },
+  {
+   "id": "obrg.out",
+   "name": "Output bearing, outer ring",
+   "node": "obrg.out",
+   "body": "fixed",
+   "group": "bearings",
+   "count": 1,
+   "volume_mm3": 4535.521502777798,
+   "density_g_cm3": 8.291966461715875,
+   "mass_g": 37.608392187424684,
+   "centroid_mm": [
+    3.1081691198788326e-14,
+    -8.441038469161099e-15,
+    44.83276642213022
+   ],
+   "Jz_g_mm2": 37342.16376241893,
+   "src": "CRBS 508 V UU: 84 g total, shared by drawn volume"
+  },
+  {
+   "id": "obrg.balls",
+   "name": "Output bearing, crossed rollers",
+   "node": "obrg.balls",
+   "body": "cage",
+   "group": "bearings",
+   "count": 1,
+   "volume_mm3": 1770.3832788737818,
+   "density_g_cm3": 8.291966461715875,
+   "mass_g": 14.679958772803982,
+   "centroid_mm": [
+    -1.4127508205266254e-15,
+    -3.2268513059755876e-15,
+    44.83276642213023
+   ],
+   "Jz_g_mm2": 12375.174371685463,
+   "src": "CRBS 508 V UU: 84 g total, shared by drawn volume"
+  },
+  {
+   "id": "output",
+   "name": "Output flange, clamps the inner ring",
+   "node": "output",
+   "body": "output",
+   "group": "structure",
+   "count": 1,
+   "volume_mm3": 2611.708924754283,
+   "density_g_cm3": 2.81,
+   "mass_g": 7.338902078559536,
+   "centroid_mm": [
+    -4.497839582203462e-15,
+    3.3218582367279156e-15,
+    49.8387871123465
+   ],
+   "Jz_g_mm2": 3347.322413926602,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "screw.output",
+   "name": "M3x8 countersunk screws, output flange",
+   "node": "output",
+   "body": "output",
+   "group": "fasteners",
+   "count": 5,
+   "volume_mm3": 341.962360343249,
+   "density_g_cm3": 7.85,
+   "mass_g": 2.6844045286945044,
+   "centroid_mm": [
+    -9.973627296948832e-16,
+    -3.3245424323162775e-16,
+    47.413727607247374
+   ],
+   "Jz_g_mm2": 515.5874050523203,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "lock",
+   "name": "Front lock ring, M68x0.75",
+   "node": "housing",
+   "body": "fixed",
+   "group": "structure",
+   "count": 1,
+   "volume_mm3": 1501.4010583512202,
+   "density_g_cm3": 2.81,
+   "mass_g": 4.21893697396693,
+   "centroid_mm": [
+    1.576879397003077e-14,
+    -4.117302147036846e-16,
+    49.84895294898838
+   ],
+   "Jz_g_mm2": 4360.99337564767,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "screw.cover",
+   "name": "M2x3 countersunk screws, rear cover",
+   "node": "cover",
+   "body": "fixed",
+   "group": "fasteners",
+   "count": 6,
+   "volume_mm3": 100.76030117858544,
+   "density_g_cm3": 7.85,
+   "mass_g": 0.7909683642518957,
+   "centroid_mm": [
+    5.641449876182876e-16,
+    1.692434962854863e-15,
+    1.9500000000000075
+   ],
+   "Jz_g_mm2": 882.9810757319245,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "screw.pcb",
+   "name": "M1.6x2 screws, sensor board",
+   "node": "encoder",
+   "body": "fixed",
+   "group": "fasteners",
+   "count": 4,
+   "volume_mm3": 31.441059277126648,
+   "density_g_cm3": 7.85,
+   "mass_g": 0.24681231532544418,
+   "centroid_mm": [
+    -1.8079358700920604e-15,
+    -9.039679350460302e-16,
+    2.147482014388489
+   ],
+   "Jz_g_mm2": 143.96583295402016,
+   "src": "CAD volume x density"
+  },
+  {
+   "id": "wire.phase",
+   "name": "Phase leads, 3 x 150 mm, 1.5 mm2 silicone",
+   "node": null,
+   "body": "fixed",
+   "group": "electronics",
+   "count": 1,
+   "volume_mm3": null,
+   "density_g_cm3": null,
+   "mass_g": 9.0,
+   "centroid_mm": null,
+   "Jz_g_mm2": null,
+   "src": "assumed, not drawn"
+  },
+  {
+   "id": "wire.signal",
+   "name": "Signal cable 150 mm and connector",
+   "node": null,
+   "body": "fixed",
+   "group": "electronics",
+   "count": 1,
+   "volume_mm3": null,
+   "density_g_cm3": null,
+   "mass_g": 4.0,
+   "centroid_mm": null,
+   "Jz_g_mm2": null,
+   "src": "assumed, not drawn"
+  },
+  {
+   "id": "grease",
+   "name": "Gear and bearing grease",
+   "node": null,
+   "body": "fixed",
+   "group": "other",
+   "count": 1,
+   "volume_mm3": null,
+   "density_g_cm3": null,
+   "mass_g": 5.0,
+   "centroid_mm": null,
+   "Jz_g_mm2": null,
+   "src": "assumed, not drawn"
+  },
+  {
+   "id": "insul",
+   "name": "Slot liners, varnish, lead sleeves",
+   "node": null,
+   "body": "fixed",
+   "group": "motor",
+   "count": 1,
+   "volume_mm3": null,
+   "density_g_cm3": null,
+   "mass_g": 5.0,
+   "centroid_mm": null,
+   "Jz_g_mm2": null,
+   "src": "assumed, not drawn"
+  },
+  {
+   "id": "glue",
+   "name": "Magnet adhesive, retaining compound",
+   "node": null,
+   "body": "fixed",
+   "group": "other",
+   "count": 1,
+   "volume_mm3": null,
+   "density_g_cm3": null,
+   "mass_g": 2.0,
+   "centroid_mm": null,
+   "Jz_g_mm2": null,
+   "src": "assumed, not drawn"
+  },
+  {
+   "id": "wave",
+   "name": "Wave spring, front rotor bearing",
+   "node": null,
+   "body": "fixed",
+   "group": "bearings",
+   "count": 1,
+   "volume_mm3": null,
+   "density_g_cm3": null,
+   "mass_g": 0.4,
+   "centroid_mm": null,
+   "Jz_g_mm2": null,
+   "src": "assumed, not drawn"
+  },
+  {
+   "id": "potting",
+   "name": "Thermally conductive epoxy in the slots and end turns",
+   "node": null,
+   "body": "fixed",
+   "group": "motor",
+   "count": 1,
+   "volume_mm3": null,
+   "density_g_cm3": null,
+   "mass_g": 7.633942900531009,
+   "centroid_mm": null,
+   "Jz_g_mm2": null,
+   "src": "assumed, not drawn"
+  }
+ ]
+}

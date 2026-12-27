@@ -1,0 +1,158 @@
+{
+ "design": "v3.2",
+ "sun_moves_per_um_of_shift": 1.837,
+ "tilt": [
+  {
+   "shift_um": 5.0,
+   "pivot": "carrier 1 turns in the stage-1 planets",
+   "torque_Nm": 290,
+   "side_spring_assumed_N_per_um": 50.0,
+   "free_um": 4.2,
+   "loaded_um": 3.3
+  },
+  {
+   "shift_um": 5.0,
+   "pivot": "carrier 1 turns in the stage-1 planets",
+   "torque_Nm": 290,
+   "side_spring_assumed_N_per_um": 130.0,
+   "free_um": 4.2,
+   "loaded_um": 3.7
+  },
+  {
+   "shift_um": 5.0,
+   "pivot": "carrier 1 turns in the stage-1 planets",
+   "torque_Nm": 290,
+   "side_spring_assumed_N_per_um": 260.0,
+   "free_um": 4.2,
+   "loaded_um": 3.9
+  },
+  {
+   "shift_um": 5.0,
+   "pivot": "carrier 1 turns in its own bearing",
+   "torque_Nm": 290,
+   "side_spring_assumed_N_per_um": 50.0,
+   "free_um": 8.1,
+   "loaded_um": 4.0
+  },
+  {
+   "shift_um": 5.0,
+   "pivot": "carrier 1 turns in its own bearing",
+   "torque_Nm": 290,
+   "side_spring_assumed_N_per_um": 130.0,
+   "free_um": 8.1,
+   "loaded_um": 5.5
+  },
+  {
+   "shift_um": 5.0,
+   "pivot": "carrier 1 turns in its own bearing",
+   "torque_Nm": 290,
+   "side_spring_assumed_N_per_um": 260.0,
+   "free_um": 8.1,
+   "loaded_um": 6.3
+  },
+  {
+   "shift_um": 11.7,
+   "pivot": "carrier 1 turns in the stage-1 planets",
+   "torque_Nm": 290,
+   "side_spring_assumed_N_per_um": 50.0,
+   "free_um": 9.9,
+   "loaded_um": 7.7
+  },
+  {
+   "shift_um": 11.7,
+   "pivot": "carrier 1 turns in the stage-1 planets",
+   "torque_Nm": 290,
+   "side_spring_assumed_N_per_um": 130.0,
+   "free_um": 9.9,
+   "loaded_um": 8.8
+  },
+  {
+   "shift_um": 11.7,
+   "pivot": "carrier 1 turns in the stage-1 planets",
+   "torque_Nm": 290,
+   "side_spring_assumed_N_per_um": 260.0,
+   "free_um": 9.9,
+   "loaded_um": 9.2
+  },
+  {
+   "shift_um": 11.7,
+   "pivot": "carrier 1 turns in its own bearing",
+   "torque_Nm": 290,
+   "side_spring_assumed_N_per_um": 50.0,
+   "free_um": 19.0,
+   "loaded_um": 9.4
+  },
+  {
+   "shift_um": 11.7,
+   "pivot": "carrier 1 turns in its own bearing",
+   "torque_Nm": 290,
+   "side_spring_assumed_N_per_um": 130.0,
+   "free_um": 19.0,
+   "loaded_um": 13.1
+  },
+  {
+   "shift_um": 11.7,
+   "pivot": "carrier 1 turns in its own bearing",
+   "torque_Nm": 290,
+   "side_spring_assumed_N_per_um": 260.0,
+   "free_um": 19.0,
+   "loaded_um": 14.8
+  }
+ ],
+ "dents": [
+  {
+   "extra_lean_um": 0,
+   "honest_Nm": 329,
+   "pessimistic_Nm": 286,
+   "honest_with_8um_crown_Nm": 344
+  },
+  {
+   "extra_lean_um": 2.5,
+   "honest_Nm": 313,
+   "pessimistic_Nm": 270,
+   "honest_with_8um_crown_Nm": 331
+  },
+  {
+   "extra_lean_um": 4,
+   "honest_Nm": 304,
+   "pessimistic_Nm": 260,
+   "honest_with_8um_crown_Nm": 324
+  },
+  {
+   "extra_lean_um": 5,
+   "honest_Nm": 297,
+   "pessimistic_Nm": 254,
+   "honest_with_8um_crown_Nm": 319
+  },
+  {
+   "extra_lean_um": 6.5,
+   "honest_Nm": 288,
+   "pessimistic_Nm": 244,
+   "honest_with_8um_crown_Nm": 311
+  },
+  {
+   "extra_lean_um": 8,
+   "honest_Nm": 279,
+   "pessimistic_Nm": 234,
+   "honest_with_8um_crown_Nm": 304
+  },
+  {
+   "extra_lean_um": 9,
+   "honest_Nm": 273,
+   "pessimistic_Nm": 228,
+   "honest_with_8um_crown_Nm": 299
+  },
+  {
+   "extra_lean_um": 10,
+   "honest_Nm": 268,
+   "pessimistic_Nm": 222,
+   "honest_with_8um_crown_Nm": 294
+  },
+  {
+   "extra_lean_um": 19,
+   "honest_Nm": 221,
+   "pessimistic_Nm": 177,
+   "honest_with_8um_crown_Nm": 249
+  }
+ ]
+}

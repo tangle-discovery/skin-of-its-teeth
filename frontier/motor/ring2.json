@@ -1,0 +1,187 @@
+{
+ "design": "v3",
+ "tooth_zone_density_kg_m3": 5935.693865811423,
+ "pressure_Pa": {
+  "no current": 49489.7,
+  "full current": 103592.0
+ },
+ "rows": [
+  {
+   "tooth_zone_GPa": 0.2,
+   "held_at_thigh_pads": true,
+   "rear_cover": false,
+   "mesh_mm": 0.6,
+   "ring_note_Hz": 3354,
+   "main_note_Hz": 5617,
+   "notes_Hz": [
+    3354,
+    4149,
+    5617,
+    5707,
+    6198
+   ],
+   "knee_rad_s_at_ring_note": 27.34,
+   "bend_um_full_current": 4.0,
+   "bend_um_no_current": 1.91,
+   "bend_um_rear_front_ends": [
+    4.49,
+    3.99
+   ]
+  },
+  {
+   "tooth_zone_GPa": 0.2,
+   "held_at_thigh_pads": false,
+   "rear_cover": false,
+   "mesh_mm": 0.6,
+   "ring_note_Hz": 1623,
+   "main_note_Hz": 5313,
+   "notes_Hz": [
+    1623,
+    3331,
+    4060,
+    5313,
+    6195
+   ],
+   "knee_rad_s_at_ring_note": 13.23,
+   "bend_um_full_current": 8.67,
+   "bend_um_no_current": 4.14,
+   "bend_um_rear_front_ends": [
+    11.32,
+    6.57
+   ]
+  },
+  {
+   "tooth_zone_GPa": 0.2,
+   "held_at_thigh_pads": true,
+   "rear_cover": true,
+   "mesh_mm": 0.6,
+   "ring_note_Hz": 3373,
+   "main_note_Hz": 5693,
+   "notes_Hz": [
+    3373,
+    4323,
+    5693,
+    5720,
+    6183
+   ],
+   "knee_rad_s_at_ring_note": 27.49,
+   "bend_um_full_current": 3.81,
+   "bend_um_no_current": 1.82,
+   "bend_um_rear_front_ends": [
+    4.16,
+    3.91
+   ]
+  },
+  {
+   "tooth_zone_GPa": 3.0,
+   "held_at_thigh_pads": true,
+   "rear_cover": false,
+   "mesh_mm": 0.6,
+   "ring_note_Hz": 5691,
+   "main_note_Hz": 18061,
+   "notes_Hz": [
+    5691,
+    5728,
+    9807,
+    14192,
+    18061
+   ],
+   "knee_rad_s_at_ring_note": 46.39,
+   "bend_um_full_current": 1.03,
+   "bend_um_no_current": 0.49,
+   "bend_um_rear_front_ends": [
+    1.26,
+    0.84
+   ]
+  },
+  {
+   "tooth_zone_GPa": 10.0,
+   "held_at_thigh_pads": true,
+   "rear_cover": false,
+   "mesh_mm": 0.6,
+   "ring_note_Hz": 5707,
+   "main_note_Hz": 6137,
+   "notes_Hz": [
+    5707,
+    6137,
+    12886,
+    14212,
+    20269
+   ],
+   "knee_rad_s_at_ring_note": 46.52,
+   "bend_um_full_current": 0.82,
+   "bend_um_no_current": 0.39,
+   "bend_um_rear_front_ends": [
+    0.98,
+    0.68
+   ]
+  },
+  {
+   "tooth_zone_GPa": 10.0,
+   "held_at_thigh_pads": true,
+   "rear_cover": false,
+   "mesh_mm": 0.35,
+   "ring_note_Hz": 5700,
+   "main_note_Hz": 6102,
+   "notes_Hz": [
+    5700,
+    6102,
+    12828,
+    14198,
+    20239
+   ],
+   "knee_rad_s_at_ring_note": 46.46,
+   "bend_um_full_current": 0.83,
+   "bend_um_no_current": 0.39,
+   "bend_um_rear_front_ends": [
+    0.98,
+    0.69
+   ]
+  },
+  {
+   "tooth_zone_GPa": 30.0,
+   "held_at_thigh_pads": true,
+   "rear_cover": false,
+   "mesh_mm": 0.6,
+   "ring_note_Hz": 5708,
+   "main_note_Hz": 6660,
+   "notes_Hz": [
+    5708,
+    6660,
+    14216,
+    16570,
+    20550
+   ],
+   "knee_rad_s_at_ring_note": 46.53,
+   "bend_um_full_current": 0.69,
+   "bend_um_no_current": 0.33,
+   "bend_um_rear_front_ends": [
+    0.78,
+    0.61
+   ]
+  },
+  {
+   "tooth_zone_GPa": 30.0,
+   "held_at_thigh_pads": true,
+   "rear_cover": true,
+   "mesh_mm": 0.6,
+   "ring_note_Hz": 5709,
+   "main_note_Hz": 7607,
+   "notes_Hz": [
+    5709,
+    6104,
+    7607,
+    14219,
+    15077
+   ],
+   "knee_rad_s_at_ring_note": 46.53,
+   "bend_um_full_current": 0.57,
+   "bend_um_no_current": 0.27,
+   "bend_um_rear_front_ends": [
+    0.63,
+    0.53
+   ]
+  }
+ ],
+ "note": "tooth zone 0.2 GPa = coils loose; 3 to 30 = potted, guessed: resin alone is about 3 to 10, copper wire and cobalt-iron teeth stiffen it"
+}

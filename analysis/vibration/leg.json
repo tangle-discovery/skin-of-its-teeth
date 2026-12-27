@@ -1,0 +1,640 @@
+{
+ "leg": {
+  "L": 0.42,
+  "shank": {
+   "D": 0.04,
+   "t": 0.002,
+   "m": 2.5
+  },
+  "thigh": {
+   "D": 0.05,
+   "t": 0.0025,
+   "m": 4.0
+  },
+  "foot_kg": 1.5,
+  "hip_kg": 1.5,
+  "body_kg": 20.0,
+  "knee_fixed_kg": 0.55,
+  "knee_out_kg": 0.37,
+  "sole_N_m": [
+   150000.0,
+   300000.0
+  ],
+  "stiffer": 1.0,
+  "note": "assumed; stiffer: factor on the bending stiffness of the bare tubes, same mass"
+ },
+ "rows": [
+  {
+   "case": "swing, foot in the air",
+   "tube_stiffer": 1.0,
+   "gear_stiffness": 15000.0,
+   "Hz_two_inertias": 118.8,
+   "Hz": [
+    96.4,
+    227.4,
+    1345.0
+   ],
+   "share_of_strain_in_gear": [
+    0.43,
+    0.15,
+    0.06
+   ],
+   "all_Hz": [
+    59.8,
+    96.4,
+    227.4,
+    428.6,
+    567.6,
+    787.7
+   ]
+  },
+  {
+   "case": "swing, foot in the air",
+   "tube_stiffer": 1.0,
+   "gear_stiffness": 40000.0,
+   "Hz_two_inertias": 194.0,
+   "Hz": [
+    112.8,
+    245.0,
+    1404.2
+   ],
+   "share_of_strain_in_gear": [
+    0.22,
+    0.14,
+    0.11
+   ],
+   "all_Hz": [
+    60.6,
+    112.8,
+    245.0,
+    440.0,
+    584.1,
+    796.8
+   ]
+  },
+  {
+   "case": "swing, foot in the air",
+   "tube_stiffer": 1.0,
+   "gear_stiffness": 120000.0,
+   "Hz_two_inertias": 335.9,
+   "Hz": [
+    5297.3,
+    4125.5,
+    5829.2
+   ],
+   "share_of_strain_in_gear": [
+    0.15,
+    0.09,
+    0.09
+   ],
+   "all_Hz": [
+    60.9,
+    121.7,
+    259.6,
+    449.8,
+    602.3,
+    807.2
+   ]
+  },
+  {
+   "case": "squat, foot on the ground",
+   "tube_stiffer": 1.0,
+   "gear_stiffness": 15000.0,
+   "Hz_two_inertias": 118.8,
+   "Hz": [
+    99.6,
+    229.3,
+    62.3
+   ],
+   "share_of_strain_in_gear": [
+    0.39,
+    0.15,
+    0.07
+   ],
+   "all_Hz": [
+    22.3,
+    41.1,
+    62.3,
+    99.6,
+    229.3,
+    429.7,
+    565.5,
+    764.6
+   ]
+  },
+  {
+   "case": "squat, foot on the ground",
+   "tube_stiffer": 1.0,
+   "gear_stiffness": 40000.0,
+   "Hz_two_inertias": 194.0,
+   "Hz": [
+    115.2,
+    246.7,
+    1408.1
+   ],
+   "share_of_strain_in_gear": [
+    0.21,
+    0.14,
+    0.11
+   ],
+   "all_Hz": [
+    22.3,
+    41.3,
+    63.5,
+    115.2,
+    246.7,
+    441.0,
+    580.2,
+    776.7
+   ]
+  },
+  {
+   "case": "squat, foot on the ground",
+   "tube_stiffer": 1.0,
+   "gear_stiffness": 120000.0,
+   "Hz_two_inertias": 335.9,
+   "Hz": [
+    5297.7,
+    4128.0,
+    5826.5
+   ],
+   "share_of_strain_in_gear": [
+    0.15,
+    0.1,
+    0.09
+   ],
+   "all_Hz": [
+    22.3,
+    41.3,
+    63.9,
+    123.9,
+    261.0,
+    450.7,
+    595.7,
+    790.7
+   ]
+  },
+  {
+   "case": "standing",
+   "tube_stiffer": 1.0,
+   "gear_stiffness": 15000.0,
+   "Hz_two_inertias": 118.8,
+   "Hz": [
+    104.8,
+    245.9,
+    629.3
+   ],
+   "share_of_strain_in_gear": [
+    0.32,
+    0.14,
+    0.12
+   ],
+   "all_Hz": [
+    16.1,
+    38.4,
+    63.1,
+    104.8,
+    245.9,
+    456.4,
+    497.8,
+    629.3
+   ]
+  },
+  {
+   "case": "standing",
+   "tube_stiffer": 1.0,
+   "gear_stiffness": 40000.0,
+   "Hz_two_inertias": 194.0,
+   "Hz": [
+    118.3,
+    670.7,
+    1426.0
+   ],
+   "share_of_strain_in_gear": [
+    0.17,
+    0.13,
+    0.12
+   ],
+   "all_Hz": [
+    16.1,
+    38.5,
+    65.0,
+    118.3,
+    262.5,
+    464.9,
+    498.1,
+    670.7
+   ]
+  },
+  {
+   "case": "standing",
+   "tube_stiffer": 1.0,
+   "gear_stiffness": 120000.0,
+   "Hz_two_inertias": 335.9,
+   "Hz": [
+    5298.2,
+    4160.6,
+    6973.3
+   ],
+   "share_of_strain_in_gear": [
+    0.15,
+    0.13,
+    0.1
+   ],
+   "all_Hz": [
+    16.1,
+    38.5,
+    65.6,
+    125.7,
+    274.8,
+    470.8,
+    498.4,
+    712.4
+   ]
+  },
+  {
+   "case": "swing, foot in the air",
+   "tube_stiffer": 8.0,
+   "gear_stiffness": 15000.0,
+   "Hz_two_inertias": 118.8,
+   "Hz": [
+    115.2,
+    188.5,
+    584.9
+   ],
+   "share_of_strain_in_gear": [
+    0.81,
+    0.09,
+    0.04
+   ],
+   "all_Hz": [
+    115.2,
+    188.5,
+    584.9
+   ]
+  },
+  {
+   "case": "swing, foot in the air",
+   "tube_stiffer": 8.0,
+   "gear_stiffness": 40000.0,
+   "Hz_two_inertias": 194.0,
+   "Hz": [
+    210.3,
+    155.6,
+    602.2
+   ],
+   "share_of_strain_in_gear": [
+    0.41,
+    0.35,
+    0.09
+   ],
+   "all_Hz": [
+    155.6,
+    210.3,
+    602.2
+   ]
+  },
+  {
+   "case": "swing, foot in the air",
+   "tube_stiffer": 8.0,
+   "gear_stiffness": 120000.0,
+   "Hz_two_inertias": 335.9,
+   "Hz": [
+    272.7,
+    643.3,
+    3804.2
+   ],
+   "share_of_strain_in_gear": [
+    0.43,
+    0.15,
+    0.06
+   ],
+   "all_Hz": [
+    169.1,
+    272.7,
+    643.3
+   ]
+  },
+  {
+   "case": "squat, foot on the ground",
+   "tube_stiffer": 8.0,
+   "gear_stiffness": 15000.0,
+   "Hz_two_inertias": 118.8,
+   "Hz": [
+    115.8,
+    192.8,
+    588.2
+   ],
+   "share_of_strain_in_gear": [
+    0.79,
+    0.09,
+    0.04
+   ],
+   "all_Hz": [
+    23.1,
+    41.7,
+    115.8,
+    192.8,
+    588.2
+   ]
+  },
+  {
+   "case": "squat, foot on the ground",
+   "tube_stiffer": 8.0,
+   "gear_stiffness": 40000.0,
+   "Hz_two_inertias": 194.0,
+   "Hz": [
+    214.7,
+    155.9,
+    605.8
+   ],
+   "share_of_strain_in_gear": [
+    0.39,
+    0.36,
+    0.09
+   ],
+   "all_Hz": [
+    23.1,
+    41.9,
+    155.9,
+    214.7,
+    605.8
+   ]
+  },
+  {
+   "case": "squat, foot on the ground",
+   "tube_stiffer": 8.0,
+   "gear_stiffness": 120000.0,
+   "Hz_two_inertias": 335.9,
+   "Hz": [
+    275.5,
+    647.3,
+    3808.3
+   ],
+   "share_of_strain_in_gear": [
+    0.41,
+    0.15,
+    0.07
+   ],
+   "all_Hz": [
+    23.1,
+    41.9,
+    170.7,
+    275.5,
+    647.3
+   ]
+  },
+  {
+   "case": "standing",
+   "tube_stiffer": 8.0,
+   "gear_stiffness": 15000.0,
+   "Hz_two_inertias": 118.8,
+   "Hz": [
+    115.6,
+    221.3,
+    629.1
+   ],
+   "share_of_strain_in_gear": [
+    0.77,
+    0.1,
+    0.04
+   ],
+   "all_Hz": [
+    16.2,
+    38.8,
+    115.6,
+    221.3,
+    629.1
+   ]
+  },
+  {
+   "case": "standing",
+   "tube_stiffer": 8.0,
+   "gear_stiffness": 40000.0,
+   "Hz_two_inertias": 194.0,
+   "Hz": [
+    156.1,
+    242.9,
+    649.9
+   ],
+   "share_of_strain_in_gear": [
+    0.42,
+    0.29,
+    0.09
+   ],
+   "all_Hz": [
+    16.2,
+    38.9,
+    156.1,
+    242.9,
+    649.9
+   ]
+  },
+  {
+   "case": "standing",
+   "tube_stiffer": 8.0,
+   "gear_stiffness": 120000.0,
+   "Hz_two_inertias": 335.9,
+   "Hz": [
+    293.3,
+    694.8,
+    1779.9
+   ],
+   "share_of_strain_in_gear": [
+    0.32,
+    0.14,
+    0.12
+   ],
+   "all_Hz": [
+    16.2,
+    38.9,
+    177.7,
+    293.3,
+    694.8
+   ]
+  },
+  {
+   "case": "swing, foot in the air",
+   "tube_stiffer": 200.0,
+   "gear_stiffness": 15000.0,
+   "Hz_two_inertias": 118.8,
+   "Hz": [
+    125.0,
+    913.8,
+    2869.7
+   ],
+   "share_of_strain_in_gear": [
+    0.99,
+    0.0,
+    0.0
+   ],
+   "all_Hz": [
+    125.0
+   ]
+  },
+  {
+   "case": "swing, foot in the air",
+   "tube_stiffer": 200.0,
+   "gear_stiffness": 40000.0,
+   "Hz_two_inertias": 194.0,
+   "Hz": [
+    203.1,
+    915.3,
+    2873.7
+   ],
+   "share_of_strain_in_gear": [
+    0.98,
+    0.01,
+    0.0
+   ],
+   "all_Hz": [
+    203.1
+   ]
+  },
+  {
+   "case": "swing, foot in the air",
+   "tube_stiffer": 200.0,
+   "gear_stiffness": 120000.0,
+   "Hz_two_inertias": 335.9,
+   "Hz": [
+    345.9,
+    920.3,
+    2886.1
+   ],
+   "share_of_strain_in_gear": [
+    0.95,
+    0.02,
+    0.01
+   ],
+   "all_Hz": [
+    345.9
+   ]
+  },
+  {
+   "case": "squat, foot on the ground",
+   "tube_stiffer": 200.0,
+   "gear_stiffness": 15000.0,
+   "Hz_two_inertias": 118.8,
+   "Hz": [
+    126.1,
+    41.8,
+    926.9
+   ],
+   "share_of_strain_in_gear": [
+    0.98,
+    0.01,
+    0.0
+   ],
+   "all_Hz": [
+    23.3,
+    41.8,
+    126.1
+   ]
+  },
+  {
+   "case": "squat, foot on the ground",
+   "tube_stiffer": 200.0,
+   "gear_stiffness": 40000.0,
+   "Hz_two_inertias": 194.0,
+   "Hz": [
+    204.0,
+    928.5,
+    2887.8
+   ],
+   "share_of_strain_in_gear": [
+    0.98,
+    0.01,
+    0.0
+   ],
+   "all_Hz": [
+    23.3,
+    41.9,
+    204.0
+   ]
+  },
+  {
+   "case": "squat, foot on the ground",
+   "tube_stiffer": 200.0,
+   "gear_stiffness": 120000.0,
+   "Hz_two_inertias": 335.9,
+   "Hz": [
+    346.8,
+    934.0,
+    2900.6
+   ],
+   "share_of_strain_in_gear": [
+    0.94,
+    0.02,
+    0.01
+   ],
+   "all_Hz": [
+    23.3,
+    42.0,
+    346.8
+   ]
+  },
+  {
+   "case": "standing",
+   "tube_stiffer": 200.0,
+   "gear_stiffness": 15000.0,
+   "Hz_two_inertias": 118.8,
+   "Hz": [
+    128.3,
+    38.8,
+    1058.2
+   ],
+   "share_of_strain_in_gear": [
+    0.98,
+    0.01,
+    0.0
+   ],
+   "all_Hz": [
+    16.2,
+    38.8,
+    128.3
+   ]
+  },
+  {
+   "case": "standing",
+   "tube_stiffer": 200.0,
+   "gear_stiffness": 40000.0,
+   "Hz_two_inertias": 194.0,
+   "Hz": [
+    207.6,
+    1061.0,
+    3079.8
+   ],
+   "share_of_strain_in_gear": [
+    0.97,
+    0.01,
+    0.01
+   ],
+   "all_Hz": [
+    16.2,
+    38.9,
+    207.6
+   ]
+  },
+  {
+   "case": "standing",
+   "tube_stiffer": 200.0,
+   "gear_stiffness": 120000.0,
+   "Hz_two_inertias": 335.9,
+   "Hz": [
+    351.2,
+    1070.3,
+    3095.8
+   ],
+   "share_of_strain_in_gear": [
+    0.93,
+    0.03,
+    0.02
+   ],
+   "all_Hz": [
+    16.2,
+    39.0,
+    351.2
+   ]
+  }
+ ]
+}

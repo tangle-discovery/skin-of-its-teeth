@@ -1,0 +1,341 @@
+{
+ "src": "Magnetic pull on the magnet ring of the rotor.  The stator feels the pull tooth by tooth (forces.py folds it onto the 36 teeth); the magnet ring is smooth, so here the stress in the",
+ "cases": {
+  "no current": [
+   {
+    "mesh_h": 1.2,
+    "nodes": 11379,
+    "span_deg": 180.0,
+    "waves": [
+     {
+      "lobes": 0,
+      "per_electrical_turn": 0,
+      "per_rotor_turn_seen_by_rotor": 0,
+      "radial_Pa": 354670,
+      "tangential_Pa": 58,
+      "phase_t_minus_r_deg": 0.0
+     },
+     {
+      "lobes": 2,
+      "per_electrical_turn": -2,
+      "per_rotor_turn_seen_by_rotor": -36,
+      "radial_Pa": 49490,
+      "tangential_Pa": 56153,
+      "phase_t_minus_r_deg": 89.9
+     },
+     {
+      "lobes": 4,
+      "per_electrical_turn": -4,
+      "per_rotor_turn_seen_by_rotor": -72,
+      "radial_Pa": 25574,
+      "tangential_Pa": 24776,
+      "phase_t_minus_r_deg": 90.0
+     }
+    ]
+   },
+   {
+    "mesh_h": 0.8,
+    "nodes": 22134,
+    "span_deg": 180.0,
+    "waves": [
+     {
+      "lobes": 0,
+      "per_electrical_turn": 0,
+      "per_rotor_turn_seen_by_rotor": 0,
+      "radial_Pa": 366516,
+      "tangential_Pa": 21,
+      "phase_t_minus_r_deg": 0.0
+     },
+     {
+      "lobes": 2,
+      "per_electrical_turn": -2,
+      "per_rotor_turn_seen_by_rotor": -36,
+      "radial_Pa": 40700,
+      "tangential_Pa": 51359,
+      "phase_t_minus_r_deg": 90.0
+     },
+     {
+      "lobes": 4,
+      "per_electrical_turn": -4,
+      "per_rotor_turn_seen_by_rotor": -72,
+      "radial_Pa": 27562,
+      "tangential_Pa": 26718,
+      "phase_t_minus_r_deg": 90.0
+     }
+    ]
+   }
+  ],
+  "walking, 40 % of peak current": [
+   {
+    "mesh_h": 1.2,
+    "nodes": 11379,
+    "span_deg": 180.0,
+    "waves": [
+     {
+      "lobes": 0,
+      "per_electrical_turn": 0,
+      "per_rotor_turn_seen_by_rotor": 0,
+      "radial_Pa": 351797,
+      "tangential_Pa": 46247,
+      "phase_t_minus_r_deg": 0.0
+     },
+     {
+      "lobes": 2,
+      "per_electrical_turn": -2,
+      "per_rotor_turn_seen_by_rotor": -36,
+      "radial_Pa": 64382,
+      "tangential_Pa": 70882,
+      "phase_t_minus_r_deg": 87.7
+     },
+     {
+      "lobes": 4,
+      "per_electrical_turn": -4,
+      "per_rotor_turn_seen_by_rotor": -72,
+      "radial_Pa": 24789,
+      "tangential_Pa": 23502,
+      "phase_t_minus_r_deg": 95.7
+     },
+     {
+      "lobes": 4,
+      "per_electrical_turn": 2,
+      "per_rotor_turn_seen_by_rotor": 30,
+      "radial_Pa": 8998,
+      "tangential_Pa": 8784,
+      "phase_t_minus_r_deg": -104.6
+     },
+     {
+      "lobes": 2,
+      "per_electrical_turn": 4,
+      "per_rotor_turn_seen_by_rotor": 66,
+      "radial_Pa": 1461,
+      "tangential_Pa": 355,
+      "phase_t_minus_r_deg": -80.3
+     },
+     {
+      "lobes": 0,
+      "per_electrical_turn": 6,
+      "per_rotor_turn_seen_by_rotor": 102,
+      "radial_Pa": 993,
+      "tangential_Pa": 479,
+      "phase_t_minus_r_deg": -92.2
+     },
+     {
+      "lobes": 2,
+      "per_electrical_turn": -8,
+      "per_rotor_turn_seen_by_rotor": -138,
+      "radial_Pa": 391,
+      "tangential_Pa": 273,
+      "phase_t_minus_r_deg": 111.6
+     }
+    ]
+   },
+   {
+    "mesh_h": 0.8,
+    "nodes": 22134,
+    "span_deg": 180.0,
+    "waves": [
+     {
+      "lobes": 0,
+      "per_electrical_turn": 0,
+      "per_rotor_turn_seen_by_rotor": 0,
+      "radial_Pa": 363843,
+      "tangential_Pa": 46746,
+      "phase_t_minus_r_deg": 0.0
+     },
+     {
+      "lobes": 2,
+      "per_electrical_turn": -2,
+      "per_rotor_turn_seen_by_rotor": -36,
+      "radial_Pa": 59402,
+      "tangential_Pa": 67232,
+      "phase_t_minus_r_deg": 83.6
+     },
+     {
+      "lobes": 4,
+      "per_electrical_turn": -4,
+      "per_rotor_turn_seen_by_rotor": -72,
+      "radial_Pa": 26436,
+      "tangential_Pa": 25698,
+      "phase_t_minus_r_deg": 94.3
+     },
+     {
+      "lobes": 4,
+      "per_electrical_turn": 2,
+      "per_rotor_turn_seen_by_rotor": 30,
+      "radial_Pa": 9613,
+      "tangential_Pa": 9097,
+      "phase_t_minus_r_deg": -102.4
+     },
+     {
+      "lobes": 2,
+      "per_electrical_turn": 4,
+      "per_rotor_turn_seen_by_rotor": 66,
+      "radial_Pa": 1220,
+      "tangential_Pa": 257,
+      "phase_t_minus_r_deg": -108.6
+     },
+     {
+      "lobes": 0,
+      "per_electrical_turn": 6,
+      "per_rotor_turn_seen_by_rotor": 102,
+      "radial_Pa": 996,
+      "tangential_Pa": 403,
+      "phase_t_minus_r_deg": -84.3
+     },
+     {
+      "lobes": 2,
+      "per_electrical_turn": -8,
+      "per_rotor_turn_seen_by_rotor": -138,
+      "radial_Pa": 477,
+      "tangential_Pa": 257,
+      "phase_t_minus_r_deg": 96.1
+     }
+    ]
+   }
+  ],
+  "peak current": [
+   {
+    "mesh_h": 1.2,
+    "nodes": 11379,
+    "span_deg": 180.0,
+    "waves": [
+     {
+      "lobes": 0,
+      "per_electrical_turn": 0,
+      "per_rotor_turn_seen_by_rotor": 0,
+      "radial_Pa": 334200,
+      "tangential_Pa": 105392,
+      "phase_t_minus_r_deg": 0.0
+     },
+     {
+      "lobes": 2,
+      "per_electrical_turn": -2,
+      "per_rotor_turn_seen_by_rotor": -36,
+      "radial_Pa": 103592,
+      "tangential_Pa": 112431,
+      "phase_t_minus_r_deg": 99.1
+     },
+     {
+      "lobes": 4,
+      "per_electrical_turn": -4,
+      "per_rotor_turn_seen_by_rotor": -72,
+      "radial_Pa": 26470,
+      "tangential_Pa": 24040,
+      "phase_t_minus_r_deg": 87.2
+     },
+     {
+      "lobes": 4,
+      "per_electrical_turn": 2,
+      "per_rotor_turn_seen_by_rotor": 30,
+      "radial_Pa": 21970,
+      "tangential_Pa": 16618,
+      "phase_t_minus_r_deg": -121.0
+     },
+     {
+      "lobes": 2,
+      "per_electrical_turn": 4,
+      "per_rotor_turn_seen_by_rotor": 66,
+      "radial_Pa": 6232,
+      "tangential_Pa": 3938,
+      "phase_t_minus_r_deg": -77.8
+     },
+     {
+      "lobes": 0,
+      "per_electrical_turn": 6,
+      "per_rotor_turn_seen_by_rotor": 102,
+      "radial_Pa": 2791,
+      "tangential_Pa": 981,
+      "phase_t_minus_r_deg": -111.0
+     },
+     {
+      "lobes": 2,
+      "per_electrical_turn": -8,
+      "per_rotor_turn_seen_by_rotor": -138,
+      "radial_Pa": 1113,
+      "tangential_Pa": 681,
+      "phase_t_minus_r_deg": 93.6
+     },
+     {
+      "lobes": 4,
+      "per_electrical_turn": 8,
+      "per_rotor_turn_seen_by_rotor": 132,
+      "radial_Pa": 322,
+      "tangential_Pa": 95,
+      "phase_t_minus_r_deg": 39.5
+     }
+    ]
+   },
+   {
+    "mesh_h": 0.8,
+    "nodes": 22134,
+    "span_deg": 180.0,
+    "waves": [
+     {
+      "lobes": 0,
+      "per_electrical_turn": 0,
+      "per_rotor_turn_seen_by_rotor": 0,
+      "radial_Pa": 345472,
+      "tangential_Pa": 106796,
+      "phase_t_minus_r_deg": 0.0
+     },
+     {
+      "lobes": 2,
+      "per_electrical_turn": -2,
+      "per_rotor_turn_seen_by_rotor": -36,
+      "radial_Pa": 101181,
+      "tangential_Pa": 111614,
+      "phase_t_minus_r_deg": 96.2
+     },
+     {
+      "lobes": 4,
+      "per_electrical_turn": -4,
+      "per_rotor_turn_seen_by_rotor": -72,
+      "radial_Pa": 27422,
+      "tangential_Pa": 24296,
+      "phase_t_minus_r_deg": 88.5
+     },
+     {
+      "lobes": 4,
+      "per_electrical_turn": 2,
+      "per_rotor_turn_seen_by_rotor": 30,
+      "radial_Pa": 22797,
+      "tangential_Pa": 16538,
+      "phase_t_minus_r_deg": -122.6
+     },
+     {
+      "lobes": 2,
+      "per_electrical_turn": 4,
+      "per_rotor_turn_seen_by_rotor": 66,
+      "radial_Pa": 7032,
+      "tangential_Pa": 4267,
+      "phase_t_minus_r_deg": -73.4
+     },
+     {
+      "lobes": 0,
+      "per_electrical_turn": 6,
+      "per_rotor_turn_seen_by_rotor": 102,
+      "radial_Pa": 3294,
+      "tangential_Pa": 1281,
+      "phase_t_minus_r_deg": -107.2
+     },
+     {
+      "lobes": 2,
+      "per_electrical_turn": -8,
+      "per_rotor_turn_seen_by_rotor": -138,
+      "radial_Pa": 1273,
+      "tangential_Pa": 459,
+      "phase_t_minus_r_deg": 87.0
+     },
+     {
+      "lobes": 4,
+      "per_electrical_turn": 8,
+      "per_rotor_turn_seen_by_rotor": 132,
+      "radial_Pa": 537,
+      "tangential_Pa": 111,
+      "phase_t_minus_r_deg": -44.9
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+outer_radius_mm,held,ndof,post_mm2,carrier_g,pin_tilt_um_over_face
+26.44,face,71727,19.5,40.7,11.0
+26.44,seat,71727,19.5,40.7,11.31
+28.5,face,75705,27.3,45.0,10.21
+28.5,seat,75705,27.3,45.0,10.03

@@ -1,0 +1,125 @@
+{
+ "gaits": {
+  "planets, 22.7 to 1": {
+   "walk": {
+    "asked_rms": 14.4,
+    "with_rotor_rms": 14.1,
+    "asked_peak": 37.4,
+    "with_rotor_peak": 37.1,
+    "rotor_peak": 3.9
+   },
+   "squat": {
+    "asked_rms": 36.1,
+    "with_rotor_rms": 36.1,
+    "asked_peak": 57.9,
+    "with_rotor_peak": 57.8,
+    "rotor_peak": 0.1
+   },
+   "run": {
+    "asked_rms": 38.7,
+    "with_rotor_rms": 37.8,
+    "asked_peak": 103.7,
+    "with_rotor_peak": 102.3,
+    "rotor_peak": 4.4
+   }
+  },
+  "0.05": {
+   "walk": {
+    "asked_rms": 14.4,
+    "with_rotor_rms": 13.7,
+    "asked_peak": 37.4,
+    "with_rotor_peak": 36.8,
+    "rotor_peak": 8.3
+   },
+   "squat": {
+    "asked_rms": 36.1,
+    "with_rotor_rms": 36.1,
+    "asked_peak": 57.9,
+    "with_rotor_peak": 57.7,
+    "rotor_peak": 0.2
+   },
+   "run": {
+    "asked_rms": 38.7,
+    "with_rotor_rms": 36.9,
+    "asked_peak": 103.7,
+    "with_rotor_peak": 101.2,
+    "rotor_peak": 9.2
+   }
+  },
+  "cycloid, 56 to 1": {
+   "walk": {
+    "asked_rms": 14.4,
+    "with_rotor_rms": 13.4,
+    "asked_peak": 37.4,
+    "with_rotor_peak": 36.6,
+    "rotor_peak": 15.1
+   },
+   "squat": {
+    "asked_rms": 36.1,
+    "with_rotor_rms": 36.0,
+    "asked_peak": 57.9,
+    "with_rotor_peak": 57.6,
+    "rotor_peak": 0.3
+   },
+   "run": {
+    "asked_rms": 38.7,
+    "with_rotor_rms": 35.7,
+    "asked_peak": 103.7,
+    "with_rotor_peak": 99.6,
+    "rotor_peak": 16.8
+   }
+  },
+  "cycloid, 62 to 1": {
+   "walk": {
+    "asked_rms": 14.4,
+    "with_rotor_rms": 13.3,
+    "asked_peak": 37.4,
+    "with_rotor_peak": 36.5,
+    "rotor_peak": 19.8
+   },
+   "squat": {
+    "asked_rms": 36.1,
+    "with_rotor_rms": 36.0,
+    "asked_peak": 57.9,
+    "with_rotor_peak": 57.5,
+    "rotor_peak": 0.4
+   },
+   "run": {
+    "asked_rms": 38.7,
+    "with_rotor_rms": 35.1,
+    "asked_peak": 103.7,
+    "with_rotor_peak": 98.5,
+    "rotor_peak": 22.0
+   }
+  }
+ },
+ "ring": [
+  {
+   "name": "planets",
+   "ratio": 22.67,
+   "must_hold_Nm": 7.702315369916405,
+   "must_slip_by_Nm": 10.959294440623912,
+   "window": 1.4228571428571428,
+   "energy_J": 1.0640921092723408,
+   "slip_deg_rotor": 5.7589344268518055
+  },
+  {
+   "name": "cycloid",
+   "ratio": 56.0,
+   "must_hold_Nm": 4.212654815064454,
+   "must_slip_by_Nm": 4.9950049950049955,
+   "window": 1.1857142857142857,
+   "energy_J": 4.10306703151623,
+   "slip_deg_rotor": 65.8247587102423
+  },
+  {
+   "name": "cycloid",
+   "ratio": 62.0,
+   "must_hold_Nm": 3.8480334624989903,
+   "must_slip_by_Nm": 5.475201898069992,
+   "window": 1.4228571428571428,
+   "energy_J": 5.3655491950596845,
+   "slip_deg_rotor": 79.41769194207347
+  }
+ ]
+}

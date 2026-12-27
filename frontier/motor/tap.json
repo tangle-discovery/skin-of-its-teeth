@@ -1,0 +1,94 @@
+[
+ {
+  "tooth_zone_GPa": 0.2,
+  "held_at_thigh_pads": false,
+  "rear_cover": false,
+  "bare_stator_in_the_hand": true,
+  "mesh_mm": 0.6,
+  "ring_note_Hz": 342,
+  "main_note_Hz": 342,
+  "notes_Hz": [
+   342,
+   911,
+   3345,
+   5166,
+   6374
+  ],
+  "knee_rad_s_at_ring_note": 2.79,
+  "bend_um_full_current": 259.03,
+  "bend_um_no_current": 123.75,
+  "bend_um_rear_front_ends": [
+   262.02,
+   262.02
+  ]
+ },
+ {
+  "tooth_zone_GPa": 3.0,
+  "held_at_thigh_pads": false,
+  "rear_cover": false,
+  "bare_stator_in_the_hand": true,
+  "mesh_mm": 0.6,
+  "ring_note_Hz": 971,
+  "main_note_Hz": 971,
+  "notes_Hz": [
+   971,
+   1819,
+   7464,
+   17488,
+   24255
+  ],
+  "knee_rad_s_at_ring_note": 7.91,
+  "bend_um_full_current": 32.3,
+  "bend_um_no_current": 15.43,
+  "bend_um_rear_front_ends": [
+   32.67,
+   32.67
+  ]
+ },
+ {
+  "tooth_zone_GPa": 10.0,
+  "held_at_thigh_pads": false,
+  "rear_cover": false,
+  "bare_stator_in_the_hand": true,
+  "mesh_mm": 0.6,
+  "ring_note_Hz": 1660,
+  "main_note_Hz": 1660,
+  "notes_Hz": [
+   1660,
+   2530,
+   10690,
+   24462,
+   42537
+  ],
+  "knee_rad_s_at_ring_note": 13.54,
+  "bend_um_full_current": 11.25,
+  "bend_um_no_current": 5.37,
+  "bend_um_rear_front_ends": [
+   11.38,
+   11.38
+  ]
+ },
+ {
+  "tooth_zone_GPa": 30.0,
+  "held_at_thigh_pads": false,
+  "rear_cover": false,
+  "bare_stator_in_the_hand": true,
+  "mesh_mm": 0.6,
+  "ring_note_Hz": 2598,
+  "main_note_Hz": 2598,
+  "notes_Hz": [
+   2598,
+   3385,
+   16216,
+   31043,
+   69074
+  ],
+  "knee_rad_s_at_ring_note": 21.18,
+  "bend_um_full_current": 4.75,
+  "bend_um_no_current": 2.27,
+  "bend_um_rear_front_ends": [
+   4.8,
+   4.8
+  ]
+ }
+]

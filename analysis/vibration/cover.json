@@ -1,0 +1,224 @@
+{
+ "src": "computed; loss factor assumed",
+ "Hz_per_knee_rad_s": 368.0,
+ "rows": [
+  {
+   "mesh_mm": 1.2,
+   "Hz": 1727,
+   "knee_rad_s": 4.69,
+   "load": "no current",
+   "squeeze_Pa": 300.0,
+   "loss_factor": 0.01,
+   "cover_um": 0.29,
+   "dBA_1m_if_held_there": 52.0
+  },
+  {
+   "mesh_mm": 1.2,
+   "Hz": 1727,
+   "knee_rad_s": 4.69,
+   "load": "no current",
+   "squeeze_Pa": 300.0,
+   "loss_factor": 0.03,
+   "cover_um": 0.1,
+   "dBA_1m_if_held_there": 42.5
+  },
+  {
+   "mesh_mm": 1.2,
+   "Hz": 1727,
+   "knee_rad_s": 4.69,
+   "load": "no current",
+   "squeeze_Pa": 300.0,
+   "loss_factor": 0.1,
+   "cover_um": 0.03,
+   "dBA_1m_if_held_there": 31.9
+  },
+  {
+   "mesh_mm": 1.2,
+   "Hz": 1727,
+   "knee_rad_s": 4.69,
+   "load": "walking, 40 % of peak current",
+   "squeeze_Pa": 996,
+   "loss_factor": 0.01,
+   "cover_um": 0.96,
+   "dBA_1m_if_held_there": 62.5
+  },
+  {
+   "mesh_mm": 1.2,
+   "Hz": 1727,
+   "knee_rad_s": 4.69,
+   "load": "walking, 40 % of peak current",
+   "squeeze_Pa": 996,
+   "loss_factor": 0.03,
+   "cover_um": 0.32,
+   "dBA_1m_if_held_there": 52.9
+  },
+  {
+   "mesh_mm": 1.2,
+   "Hz": 1727,
+   "knee_rad_s": 4.69,
+   "load": "walking, 40 % of peak current",
+   "squeeze_Pa": 996,
+   "loss_factor": 0.1,
+   "cover_um": 0.1,
+   "dBA_1m_if_held_there": 42.3
+  },
+  {
+   "mesh_mm": 1.2,
+   "Hz": 1727,
+   "knee_rad_s": 4.69,
+   "load": "peak current",
+   "squeeze_Pa": 3294,
+   "loss_factor": 0.01,
+   "cover_um": 3.16,
+   "dBA_1m_if_held_there": 72.9
+  },
+  {
+   "mesh_mm": 1.2,
+   "Hz": 1727,
+   "knee_rad_s": 4.69,
+   "load": "peak current",
+   "squeeze_Pa": 3294,
+   "loss_factor": 0.03,
+   "cover_um": 1.05,
+   "dBA_1m_if_held_there": 63.3
+  },
+  {
+   "mesh_mm": 1.2,
+   "Hz": 1727,
+   "knee_rad_s": 4.69,
+   "load": "peak current",
+   "squeeze_Pa": 3294,
+   "loss_factor": 0.1,
+   "cover_um": 0.32,
+   "dBA_1m_if_held_there": 52.7
+  },
+  {
+   "mesh_mm": 0.8,
+   "Hz": 1716,
+   "knee_rad_s": 4.66,
+   "load": "no current",
+   "squeeze_Pa": 300.0,
+   "loss_factor": 0.01,
+   "cover_um": 0.28,
+   "dBA_1m_if_held_there": 51.9
+  },
+  {
+   "mesh_mm": 0.8,
+   "Hz": 1716,
+   "knee_rad_s": 4.66,
+   "load": "no current",
+   "squeeze_Pa": 300.0,
+   "loss_factor": 0.03,
+   "cover_um": 0.09,
+   "dBA_1m_if_held_there": 42.3
+  },
+  {
+   "mesh_mm": 0.8,
+   "Hz": 1716,
+   "knee_rad_s": 4.66,
+   "load": "no current",
+   "squeeze_Pa": 300.0,
+   "loss_factor": 0.1,
+   "cover_um": 0.03,
+   "dBA_1m_if_held_there": 31.7
+  },
+  {
+   "mesh_mm": 0.8,
+   "Hz": 1716,
+   "knee_rad_s": 4.66,
+   "load": "walking, 40 % of peak current",
+   "squeeze_Pa": 996,
+   "loss_factor": 0.01,
+   "cover_um": 0.94,
+   "dBA_1m_if_held_there": 62.3
+  },
+  {
+   "mesh_mm": 0.8,
+   "Hz": 1716,
+   "knee_rad_s": 4.66,
+   "load": "walking, 40 % of peak current",
+   "squeeze_Pa": 996,
+   "loss_factor": 0.03,
+   "cover_um": 0.31,
+   "dBA_1m_if_held_there": 52.7
+  },
+  {
+   "mesh_mm": 0.8,
+   "Hz": 1716,
+   "knee_rad_s": 4.66,
+   "load": "walking, 40 % of peak current",
+   "squeeze_Pa": 996,
+   "loss_factor": 0.1,
+   "cover_um": 0.09,
+   "dBA_1m_if_held_there": 42.2
+  },
+  {
+   "mesh_mm": 0.8,
+   "Hz": 1716,
+   "knee_rad_s": 4.66,
+   "load": "peak current",
+   "squeeze_Pa": 3294,
+   "loss_factor": 0.01,
+   "cover_um": 3.12,
+   "dBA_1m_if_held_there": 72.7
+  },
+  {
+   "mesh_mm": 0.8,
+   "Hz": 1716,
+   "knee_rad_s": 4.66,
+   "load": "peak current",
+   "squeeze_Pa": 3294,
+   "loss_factor": 0.03,
+   "cover_um": 1.04,
+   "dBA_1m_if_held_there": 63.1
+  },
+  {
+   "mesh_mm": 0.8,
+   "Hz": 1716,
+   "knee_rad_s": 4.66,
+   "load": "peak current",
+   "squeeze_Pa": 3294,
+   "loss_factor": 0.1,
+   "cover_um": 0.31,
+   "dBA_1m_if_held_there": 52.5
+  }
+ ],
+ "sweep": [
+  {
+   "gait": "walk",
+   "loss_factor": 0.01,
+   "share_of_full_note": 0.39,
+   "dB": -8.1
+  },
+  {
+   "gait": "walk",
+   "loss_factor": 0.03,
+   "share_of_full_note": 0.75,
+   "dB": -2.5
+  },
+  {
+   "gait": "walk",
+   "loss_factor": 0.1,
+   "share_of_full_note": 1.0,
+   "dB": 0.0
+  },
+  {
+   "gait": "run",
+   "loss_factor": 0.01,
+   "share_of_full_note": 0.32,
+   "dB": -10.0
+  },
+  {
+   "gait": "run",
+   "loss_factor": 0.03,
+   "share_of_full_note": 0.66,
+   "dB": -3.6
+  },
+  {
+   "gait": "run",
+   "loss_factor": 0.1,
+   "share_of_full_note": 0.98,
+   "dB": -0.2
+  }
+ ]
+}

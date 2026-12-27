@@ -1,0 +1,55 @@
+What page/build.mjs reads. Every file is optional; a missing one shows as "not computed yet". Arrays in one block share one length.
+Any object may carry "src": {"tag":"published|measured|computed|assumed","from":"script or link, inputs"}; it is shown beside the numbers.
+
+data/gait.json
+{ "src":{...},
+  "cycles": { "walk": { "name":"Walking", "period_s":1.1, "src":{...},
+      "t":[s], "angle_deg":[knee], "speed_rpm":[knee], "torque_Nm":[knee], "motor_torque_Nm":[], "current_A":[],
+      "winding_C":[], "magnet_C":[], "housing_C":[],                       one settled cycle
+      "stress_MPa": { "stage1":[], "stage2":[] },                          tooth root stress, same order as design.json gear.stages
+      "contact_MPa": { "stage1":[], "stage2":[] },                         optional
+      "long": { "t_s":[], "winding_C":[], "magnet_C":[], "housing_C":[] }  many cycles from cold
+    }, "squat": {...} },
+  "limits": { "winding_C":155, "magnet_C":120, "stress_MPa":{"stage1":..,"stage2":..} } }
+Positive motor torque = motoring in the +theta direction. The field picks its level from motor_torque_Nm (mean torque of each solved level).
+field.json may contain negative levels (braking current); the page sorts levels by "level" and uses them if present.
+
+data/search.json  (columnar, to stay small)
+{ "src":{...}, "axes": { "mass_kg":{"name":"Mass","unit":"kg","better":"low"}, "torque_Nm":{"name":"Peak torque","unit":"N·m","better":"high"}, ... },
+  "cols": { "mass_kg":[], "torque_Nm":[], "heat_W":[], "cost_usd":[], "type":["outrunner / two-stage", ...], "slots":[], "poles":[], "ratio":[] , ...any more },
+  "defaults": {"x":"mass_kg","y":"torque_Nm"}, "winner": index or null, "tried": total number tried (if the file is a sample), "references":[{"name":"","url":"","mass_kg":..,"torque_Nm":..}] }
+
+../validation/errors.json
+{ "src":{...}, "rows":[ {"motor":"TQ ILM-E70x10","url":"","quantity":"Torque constant","unit":"N·m/A","published":0.1,"computed":0.11,"note":""} ] }
+
+../parts.csv  columns used: id,name,count,material,process,supplier part,link,mass_g,why  (id may be a page part id or a prefix of one, e.g. "stage1.planet", "rbrg", "coil"; "mass" and "why it exists" also work)
+../build.json { "steps":[ {"id":"s1","name":"","text":"","parts":["stator","coil"],"after":["s0"],"minutes":5,"src":{...},"critical":true} ] }   parts = same ids or prefixes
+data/weak.json { "items":[ {"title":"","text":"","number":"0.8","unit":"","src":{...},"status":"open|fixed"} ] }
+
+../cad/out/page.glb  optional mesh in mm, axis z, output side +z, origin at the rear face. Node name = page part id (see window.__m.mach.parts); a node replaces that procedural part.
+
+Also read, when present: data/atlas.json (every motor; packed by src/atlas-pack.js at build time), ../analysis/gear/winner_check.json (stress_factors, used only if its teeth match design.json),
+../analysis/thermal/duty.json (peak_output_claimed, peak_output_worst, peak_hold), ../cad/out/masses.json (total_g), ../faults.md (headings "## N. Title. Open|Fixed", shown as revisions).
+The field is solved in the browser (src/solve/); data/field.json is embedded only with --field. data/search.json is not used by the page.
+With --remix everything is read from the --data folder: winner_check.json, duty.json, design.json there, masses.json in ../cad/. A missing file only removes its numbers.
+Source map: sheet.js (page), atlas*.js + sizing.js (the sheet of motors), solid.js (any design -> solids and motion), body.js (CAD solids), draw.js + ink.js (drawing style), flux.js + solve/ (field), notes.js (marks and leaders), sections.js (notes and proof).
+
+NOTES IN THE MARGIN (../frontier.jsonl, rows as in ../frontier/README.md)
+  where      words for people. A row whose `where` is already a part id needs nothing more. For any other row, src/places.js says where it stands on the drawing: "<part>", "@<moment>" or "<part>@<moment>".
+             part: a part id or its beginning (stage2.ring, stage1.planet, rotor, obrg, coil, stator, magN, housing ...). moment: apart, still, push, cut, hold, fast, walk, squat, run, map, step.<id of a build.json step>.
+             The order in places.js is the order in which notes are offered. The build names every row that has no place yet. Only one note shows at a time.
+  page_line  one sentence, about 90 letters. Without it the first sentence of claim is used.
+  side_a, side_b  {text, who, source}. test  the calculation, one or two sentences. our_model.text  shown between the two sides.
+  kind: craft, settled, disputed, open, ours. An `ours` row needs our_model.file.
+  The build stops on a bad kind, a missing where, a dispute without two sides, a row (not open) without source words, or the word TEST in capitals anywhere in a row.
+THE EDGE (../frontier/edge/result.json, as result.py writes it). Optional keys to add: question, page_line, verdict, prediction_held (true or false).
+LOOKING AT A MADE-UP ROW: node build.mjs --draft --frontier FILE --edge FILE --out FILE. page/index.html is written only with --publish, and a draft cannot be published.
+JOINT NAME: design.json joint.name, else "knee" (remix pages: "joint").
+SLOW MACHINES: the page times the first second it draws, on the sheet and again on the first opened motor. Under 20 frames per second it goes to one pixel per pixel and leaves out hatching.
+data/delivered.json  what the motor can give. cases.fresh|low|worst: drive_Nm and brake_Nm over speed, full_torque_to (rad/s). cycles.<movement>: low_up, low_down, fresh_up, fresh_down (N·m, all positive, same samples as gait.json) and least.<case> {least_ratio, at_s}. A movement opens at least.low.at_s.
+data/built.json  the motor as it would be built, with the tougher magnet (page/built.py); drawn on the map as the step from the summit.
+../analysis/thermal/duty.json  worst_case_hold_s {"settled walking": s, "settled squatting": s, "settled running": s} is used for the hold time when present, else worst_case_140 (walking), else the peak_hold row nearest the peak torque.
+data/breaks.json  what gives when the machine is loaded (analysis/breaks.py). hold {limit_C, part, torque_factor, motor_max_Nm, what, sentence, src, check:[{torque_Nm,start,seconds}]}; hit [{torque_Nm, part, what, sentence, src}] in any order; last {part, what, sentence, src}. The browser runs the five-node heat network of analysis/thermal/network.py itself (src/heat.js) from duty.json; the build stops when it differs from a check row by more than 5 %. A `what` with the word break, crack, snap, shear or tear shakes the picture more. Without this file the word "load" is not offered.
+WORST CASE: the build draws the "can give" line and the ratio from cases.worst of delivered.json (hot, low battery, every error against us) and stops if a movement has no least.worst.
+READ FROM ELSEWHERE (not with --remix): ../validation/benchmarks.json (the machines to compare with), ../validation/saturation/same_loss.json (first row of "Can it be trusted?"), ../analysis/vibration/buzz_trace.json (green buzz on the squat curve, drawn 6 times larger), ../analysis/vibration/tap_rotor.json (the two notes of the magnet ring).
+The survey average beside the headline is read out of source.note of the row edge-every-size ("140 N·m their average weighs X kg, Y N·m per kilogram"). If that wording changes, the sentence disappears.

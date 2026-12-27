@@ -1,0 +1,705 @@
+{
+ "design": "v3",
+ "J_reflected": 0.027433748595241746,
+ "gear_ratio": 22.6705,
+ "stopped": {
+  "speeds_rad_s": {
+   "walk_fastest_swing": 7.130849644162233,
+   "run_fastest_swing": 9.496172776227331,
+   "motor_no_load": 13.709814259443268
+  },
+  "stiffness_assumed": [
+   15000.0,
+   25000.0,
+   50000.0
+  ],
+  "gear_Nm": {
+   "walk_fastest_swing": [
+    145,
+    187,
+    264
+   ],
+   "run_fastest_swing": [
+    193,
+    249,
+    352
+   ],
+   "motor_no_load": [
+    278,
+    359,
+    508
+   ]
+  },
+  "Nm_per_rad_s": [
+   20.3,
+   26.2,
+   37.0
+  ],
+  "ms_to_peak": [
+   2.12,
+   1.65,
+   1.16
+  ],
+  "speed_that_makes_290": [
+   14.3,
+   11.1,
+   7.8
+  ],
+  "same_while_motor_pushes_145": [
+   7.1,
+   5.5,
+   3.9
+  ]
+ },
+ "landing": {
+  "drop_m": [
+   0.02,
+   0.05,
+   0.1,
+   0.2
+  ],
+  "knee_deg": [
+   10,
+   20,
+   30,
+   45,
+   60
+  ],
+  "assumed": "52 kg on one leg, sole 200 kN/m, foot 2 kg, gear+leg 25 kNm/rad",
+  "motor_limp_gear_Nm": [
+   [
+    42,
+    36,
+    33,
+    29,
+    27
+   ],
+   [
+    63,
+    54,
+    51,
+    46,
+    42
+   ],
+   [
+    87,
+    75,
+    69,
+    64,
+    59
+   ],
+   [
+    120,
+    105,
+    95,
+    91,
+    83
+   ]
+  ],
+  "motor_holding_gear_Nm": [
+   [
+    105,
+    139,
+    144,
+    146,
+    147
+   ],
+   [
+    159,
+    165,
+    157,
+    148,
+    148
+   ],
+   [
+    199,
+    188,
+    175,
+    173,
+    166
+   ],
+   [
+    276,
+    218,
+    204,
+    196,
+    195
+   ]
+  ],
+  "by_hand_v_sqrt_ksole_J": [
+   46,
+   73,
+   104,
+   147
+  ],
+  "limp_10cm_30deg": {
+   "k=15000,sole=50000": 35,
+   "k=15000,sole=200000": 71,
+   "k=15000,sole=800000": 169,
+   "k=15000,sole=2000000": 242,
+   "k=25000,sole=50000": 34,
+   "k=25000,sole=200000": 69,
+   "k=25000,sole=800000": 165,
+   "k=25000,sole=2000000": 262,
+   "k=50000,sole=50000": 33,
+   "k=50000,sole=200000": 71,
+   "k=50000,sole=800000": 148,
+   "k=50000,sole=2000000": 265
+  },
+  "holding_10cm_30deg": {
+   "k=15000,sole=50000": 162,
+   "k=15000,sole=200000": 178,
+   "k=15000,sole=800000": 239,
+   "k=15000,sole=2000000": 304,
+   "k=25000,sole=50000": 161,
+   "k=25000,sole=200000": 175,
+   "k=25000,sole=800000": 232,
+   "k=25000,sole=2000000": 329,
+   "k=50000,sole=50000": 161,
+   "k=50000,sole=200000": 178,
+   "k=50000,sole=800000": 230,
+   "k=50000,sole=2000000": 331
+  },
+  "drop_cm_that_reaches_290_holding_30deg": {
+   "sole=200000": "over 60",
+   "sole=800000": 18,
+   "sole=2000000": 10
+  }
+ },
+ "hold": {
+  "stand": {
+   "10": {
+    "knee_Nm": 6.3,
+    "winding_W": 0.7
+   },
+   "20": {
+    "knee_Nm": 12.4,
+    "winding_W": 3.1
+   },
+   "30": {
+    "knee_Nm": 18.5,
+    "winding_W": 7.3
+   },
+   "45": {
+    "knee_Nm": 27.2,
+    "winding_W": 16.2
+   },
+   "60": {
+    "knee_Nm": 35.2,
+    "winding_W": 27.8
+   },
+   "90": {
+    "knee_Nm": 48.4,
+    "winding_W": 53.7
+   }
+  },
+  "one_leg_30deg": {
+   "knee_Nm": 37.0,
+   "winding_W": 30.9
+  },
+  "two_legs_145_Nm_W": 604,
+  "walk_total_loss_W": 7.2,
+  "brake_breakeven_standing_share": {
+   "3 W brake, knee 20 deg": 0.49,
+   "3 W brake, knee 30 deg": 0.29,
+   "3 W brake, knee 60 deg": 0.1,
+   "8 W brake, knee 20 deg": 0.72,
+   "8 W brake, knee 30 deg": 0.52,
+   "8 W brake, knee 60 deg": 0.22
+  },
+  "walk_mean_W": {
+   "motoring": 5.4,
+   "braking": 15.0
+  },
+  "worm_heat_walking_W": 20.4,
+  "worm_note": "just self-locking: 50% at best driving, absorbs everything braking; motor and seal loss left out",
+  "worm_wins_when_standing_share_exceeds": {
+   "30": 0.64,
+   "60": 0.32
+  },
+  "our_free_knee_Nm": {
+   "drag": 0.27,
+   "rotor_peak": 4.6,
+   "load_rms": 14.4
+  }
+ },
+ "rotor": {
+  "walk": {
+   "peak_rotor_J": 0.7,
+   "pumped_in_per_stride_J": 1.3,
+   "knee_losses_J": 8.0,
+   "knee_motoring_work_J": 6.0,
+   "share_if_thrown_away": 0.085,
+   "torque_rms_load": 14.4,
+   "torque_rms_with_rotor": 15.0,
+   "copper_change": 0.074
+  },
+  "run": {
+   "peak_rotor_J": 1.24,
+   "pumped_in_per_stride_J": 2.61,
+   "knee_losses_J": 31.7,
+   "knee_motoring_work_J": 14.0,
+   "share_if_thrown_away": 0.054,
+   "torque_rms_load": 38.7,
+   "torque_rms_with_rotor": 39.9,
+   "copper_change": 0.061
+  }
+ },
+ "ratio": {
+  "motors": 13951,
+  "solved": 13951,
+  "actuators_in_envelope": 825158,
+  "chosen_family": {
+   "by_ratio": [
+    {
+     "ratio": "4-7",
+     "designs": 0
+    },
+    {
+     "ratio": "7-10",
+     "designs": 0
+    },
+    {
+     "ratio": "10-13",
+     "designs": 5240,
+     "lightest_g": 1051,
+     "best": {
+      "ratio": 12.4,
+      "mass_g": 1051,
+      "J": 0.0131,
+      "run_W_no_inertia": 47.2,
+      "run_W": 48.4,
+      "walk_W_no_inertia": 8.2,
+      "walk_W": 8.4,
+      "tripped_gear_Nm": 172
+     }
+    },
+    {
+     "ratio": "13-16",
+     "designs": 22579,
+     "lightest_g": 984,
+     "best": {
+      "ratio": 15.3,
+      "mass_g": 984,
+      "J": 0.0164,
+      "run_W_no_inertia": 41.3,
+      "run_W": 42.6,
+      "walk_W_no_inertia": 7.6,
+      "walk_W": 7.8,
+      "tripped_gear_Nm": 192
+     }
+    },
+    {
+     "ratio": "16-19",
+     "designs": 48746,
+     "lightest_g": 944,
+     "best": {
+      "ratio": 18.6,
+      "mass_g": 944,
+      "J": 0.0199,
+      "run_W_no_inertia": 37.1,
+      "run_W": 38.5,
+      "walk_W_no_inertia": 7.2,
+      "walk_W": 7.4,
+      "tripped_gear_Nm": 212
+     }
+    },
+    {
+     "ratio": "19-22",
+     "designs": 75419,
+     "lightest_g": 926,
+     "best": {
+      "ratio": 21.6,
+      "mass_g": 926,
+      "J": 0.0233,
+      "run_W_no_inertia": 34.5,
+      "run_W": 36.0,
+      "walk_W_no_inertia": 7.0,
+      "walk_W": 7.2,
+      "tripped_gear_Nm": 229
+     }
+    },
+    {
+     "ratio": "22-25",
+     "designs": 83199,
+     "lightest_g": 926,
+     "best": {
+      "ratio": 22.7,
+      "mass_g": 926,
+      "J": 0.0245,
+      "run_W_no_inertia": 33.8,
+      "run_W": 35.3,
+      "walk_W_no_inertia": 6.9,
+      "walk_W": 7.2,
+      "tripped_gear_Nm": 235
+     }
+    },
+    {
+     "ratio": "25-28",
+     "designs": 74985,
+     "lightest_g": 948,
+     "best": {
+      "ratio": 25.0,
+      "mass_g": 948,
+      "J": 0.0273,
+      "run_W_no_inertia": 32.5,
+      "run_W": 34.1,
+      "walk_W_no_inertia": 6.9,
+      "walk_W": 7.2,
+      "tripped_gear_Nm": 248
+     }
+    },
+    {
+     "ratio": "28-31",
+     "designs": 68317,
+     "lightest_g": 960,
+     "best": {
+      "ratio": 29.1,
+      "mass_g": 960,
+      "J": 0.0323,
+      "run_W_no_inertia": 30.9,
+      "run_W": 32.6,
+      "walk_W_no_inertia": 6.9,
+      "walk_W": 7.2,
+      "tripped_gear_Nm": 270
+     }
+    },
+    {
+     "ratio": "31-34",
+     "designs": 30815,
+     "lightest_g": 974,
+     "best": {
+      "ratio": 32.2,
+      "mass_g": 974,
+      "J": 0.0359,
+      "run_W_no_inertia": 29.9,
+      "run_W": 31.8,
+      "walk_W_no_inertia": 6.9,
+      "walk_W": 7.2,
+      "tripped_gear_Nm": 285
+     }
+    },
+    {
+     "ratio": "34-37",
+     "designs": 17883,
+     "lightest_g": 1002,
+     "best": {
+      "ratio": 34.8,
+      "mass_g": 1002,
+      "J": 0.039,
+      "run_W_no_inertia": 29.2,
+      "run_W": 31.1,
+      "walk_W_no_inertia": 6.9,
+      "walk_W": 7.3,
+      "tripped_gear_Nm": 296
+     }
+    },
+    {
+     "ratio": "37-40",
+     "designs": 0
+    }
+   ],
+   "best": {
+    "0 g per W, running_without_inertia": {
+     "ratio": 22.7,
+     "mass_g": 926,
+     "heat_W": 33.8,
+     "J": 0.0245
+    },
+    "0 g per W, running_with_inertia": {
+     "ratio": 22.7,
+     "mass_g": 926,
+     "heat_W": 35.3,
+     "J": 0.0245
+    },
+    "0 g per W, walking_with_inertia": {
+     "ratio": 22.7,
+     "mass_g": 926,
+     "heat_W": 7.2,
+     "J": 0.0245
+    },
+    "0 g per W, running, gear grown when trip passes 290": {
+     "ratio": 22.7,
+     "mass_g": 926,
+     "heat_W": 35.3,
+     "J": 0.0245
+    },
+    "6 g per W, running_without_inertia": {
+     "ratio": 22.7,
+     "mass_g": 926,
+     "heat_W": 33.8,
+     "J": 0.0245
+    },
+    "6 g per W, running_with_inertia": {
+     "ratio": 22.7,
+     "mass_g": 926,
+     "heat_W": 35.3,
+     "J": 0.0245
+    },
+    "6 g per W, walking_with_inertia": {
+     "ratio": 22.7,
+     "mass_g": 926,
+     "heat_W": 7.2,
+     "J": 0.0245
+    },
+    "6 g per W, running, gear grown when trip passes 290": {
+     "ratio": 22.7,
+     "mass_g": 926,
+     "heat_W": 35.3,
+     "J": 0.0245
+    },
+    "15 g per W, running_without_inertia": {
+     "ratio": 32.2,
+     "mass_g": 1025,
+     "heat_W": 26.1,
+     "J": 0.0475
+    },
+    "15 g per W, running_with_inertia": {
+     "ratio": 30.6,
+     "mass_g": 968,
+     "heat_W": 32.1,
+     "J": 0.0339
+    },
+    "15 g per W, walking_with_inertia": {
+     "ratio": 22.7,
+     "mass_g": 926,
+     "heat_W": 7.2,
+     "J": 0.0245
+    },
+    "15 g per W, running, gear grown when trip passes 290": {
+     "ratio": 30.6,
+     "mass_g": 968,
+     "heat_W": 32.1,
+     "J": 0.0339
+    }
+   }
+  },
+  "stiffness_assumed": 25000.0,
+  "note": "J_refl from the search leaves out the 10% hub allowance of duty.py",
+  "all_makeable": {
+   "by_ratio": [
+    {
+     "ratio": "4-7",
+     "designs": 0
+    },
+    {
+     "ratio": "7-10",
+     "designs": 0
+    },
+    {
+     "ratio": "10-13",
+     "designs": 6560,
+     "lightest_g": 1051,
+     "best": {
+      "ratio": 12.4,
+      "mass_g": 1051,
+      "J": 0.0131,
+      "run_W_no_inertia": 47.2,
+      "run_W": 48.4,
+      "walk_W_no_inertia": 8.2,
+      "walk_W": 8.4,
+      "tripped_gear_Nm": 172
+     }
+    },
+    {
+     "ratio": "13-16",
+     "designs": 28427,
+     "lightest_g": 984,
+     "best": {
+      "ratio": 15.3,
+      "mass_g": 984,
+      "J": 0.0164,
+      "run_W_no_inertia": 41.3,
+      "run_W": 42.6,
+      "walk_W_no_inertia": 7.6,
+      "walk_W": 7.8,
+      "tripped_gear_Nm": 192
+     }
+    },
+    {
+     "ratio": "16-19",
+     "designs": 56201,
+     "lightest_g": 944,
+     "best": {
+      "ratio": 18.6,
+      "mass_g": 944,
+      "J": 0.0199,
+      "run_W_no_inertia": 37.1,
+      "run_W": 38.5,
+      "walk_W_no_inertia": 7.2,
+      "walk_W": 7.4,
+      "tripped_gear_Nm": 212
+     }
+    },
+    {
+     "ratio": "19-22",
+     "designs": 84891,
+     "lightest_g": 926,
+     "best": {
+      "ratio": 21.6,
+      "mass_g": 926,
+      "J": 0.0233,
+      "run_W_no_inertia": 34.5,
+      "run_W": 36.0,
+      "walk_W_no_inertia": 7.0,
+      "walk_W": 7.2,
+      "tripped_gear_Nm": 229
+     }
+    },
+    {
+     "ratio": "22-25",
+     "designs": 93738,
+     "lightest_g": 926,
+     "best": {
+      "ratio": 22.7,
+      "mass_g": 926,
+      "J": 0.0245,
+      "run_W_no_inertia": 33.8,
+      "run_W": 35.3,
+      "walk_W_no_inertia": 6.9,
+      "walk_W": 7.2,
+      "tripped_gear_Nm": 235
+     }
+    },
+    {
+     "ratio": "25-28",
+     "designs": 85893,
+     "lightest_g": 948,
+     "best": {
+      "ratio": 25.0,
+      "mass_g": 948,
+      "J": 0.0273,
+      "run_W_no_inertia": 32.5,
+      "run_W": 34.1,
+      "walk_W_no_inertia": 6.9,
+      "walk_W": 7.2,
+      "tripped_gear_Nm": 248
+     }
+    },
+    {
+     "ratio": "28-31",
+     "designs": 81842,
+     "lightest_g": 960,
+     "best": {
+      "ratio": 29.1,
+      "mass_g": 960,
+      "J": 0.0323,
+      "run_W_no_inertia": 30.9,
+      "run_W": 32.6,
+      "walk_W_no_inertia": 6.9,
+      "walk_W": 7.2,
+      "tripped_gear_Nm": 270
+     }
+    },
+    {
+     "ratio": "31-34",
+     "designs": 41590,
+     "lightest_g": 974,
+     "best": {
+      "ratio": 32.2,
+      "mass_g": 974,
+      "J": 0.0359,
+      "run_W_no_inertia": 29.9,
+      "run_W": 31.8,
+      "walk_W_no_inertia": 6.9,
+      "walk_W": 7.2,
+      "tripped_gear_Nm": 285
+     }
+    },
+    {
+     "ratio": "34-37",
+     "designs": 28386,
+     "lightest_g": 1001,
+     "best": {
+      "ratio": 34.8,
+      "mass_g": 1002,
+      "J": 0.039,
+      "run_W_no_inertia": 29.2,
+      "run_W": 31.1,
+      "walk_W_no_inertia": 6.9,
+      "walk_W": 7.3,
+      "tripped_gear_Nm": 296
+     }
+    },
+    {
+     "ratio": "37-40",
+     "designs": 0
+    }
+   ],
+   "best": {
+    "0 g per W, running_without_inertia": {
+     "ratio": 22.7,
+     "mass_g": 926,
+     "heat_W": 33.8,
+     "J": 0.0245
+    },
+    "0 g per W, running_with_inertia": {
+     "ratio": 22.7,
+     "mass_g": 926,
+     "heat_W": 35.3,
+     "J": 0.0245
+    },
+    "0 g per W, walking_with_inertia": {
+     "ratio": 22.7,
+     "mass_g": 926,
+     "heat_W": 7.2,
+     "J": 0.0245
+    },
+    "0 g per W, running, gear grown when trip passes 290": {
+     "ratio": 22.7,
+     "mass_g": 926,
+     "heat_W": 35.3,
+     "J": 0.0245
+    },
+    "6 g per W, running_without_inertia": {
+     "ratio": 22.7,
+     "mass_g": 926,
+     "heat_W": 33.8,
+     "J": 0.0245
+    },
+    "6 g per W, running_with_inertia": {
+     "ratio": 22.7,
+     "mass_g": 926,
+     "heat_W": 35.3,
+     "J": 0.0245
+    },
+    "6 g per W, walking_with_inertia": {
+     "ratio": 22.7,
+     "mass_g": 926,
+     "heat_W": 7.2,
+     "J": 0.0245
+    },
+    "6 g per W, running, gear grown when trip passes 290": {
+     "ratio": 22.7,
+     "mass_g": 926,
+     "heat_W": 35.3,
+     "J": 0.0245
+    },
+    "15 g per W, running_without_inertia": {
+     "ratio": 32.2,
+     "mass_g": 1025,
+     "heat_W": 26.1,
+     "J": 0.0475
+    },
+    "15 g per W, running_with_inertia": {
+     "ratio": 30.6,
+     "mass_g": 968,
+     "heat_W": 32.1,
+     "J": 0.0339
+    },
+    "15 g per W, walking_with_inertia": {
+     "ratio": 22.7,
+     "mass_g": 926,
+     "heat_W": 7.2,
+     "J": 0.0245
+    },
+    "15 g per W, running, gear grown when trip passes 290": {
+     "ratio": 30.6,
+     "mass_g": 968,
+     "heat_W": 32.1,
+     "J": 0.0339
+    }
+   }
+  }
+ }
+}

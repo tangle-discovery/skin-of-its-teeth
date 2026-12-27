@@ -1,0 +1,699 @@
+{
+ "spec": {
+  "torque": 60.0,
+  "diameter": 70.0,
+  "length": 60.0,
+  "speed": 12.0,
+  "mass_robot": 35.0,
+  "out": "my-ankle",
+  "minutes": 6.0,
+  "workers": 2,
+  "seed": 1,
+  "w_heat": 3.0,
+  "w_cost": 0.7,
+  "w_len": 0.0,
+  "safety_blind": 0.83,
+  "copper_limit": 60.0,
+  "hold_s": 3.0,
+  "radial_N": 1166.6666666666667,
+  "tilt_Nm": 35.0,
+  "cad": true,
+  "page": true,
+  "resume": true
+ },
+ "verdict": "All 45 checks pass",
+ "checks": [
+  {
+   "group": "Size",
+   "name": "Parts weighed in another metal than the parts list says",
+   "value": 0,
+   "limit": 0,
+   "ok": true,
+   "unit": "parts",
+   "src": "check_materials.py: 51 weights and 0 stiffnesses compared with parts.csv, 0 mismatched. Not compared: encoder, ring.rotor, coilA, coilB, coilC, rbrg.in, rbrg.out, rbrg.balls, rbrg2.in, rbrg2.out, cbrg.in, cbrg.out, gauge",
+   "hint": "See log/materials.txt"
+  },
+  {
+   "group": "Torque",
+   "name": "Peak torque at 60 A/mm2 and the worst blind error (x0.83)",
+   "value": 60.058297334840255,
+   "limit": 60.0,
+   "ok": true,
+   "unit": "N\u00b7m",
+   "src": "analysis/thermal/duty.py",
+   "hint": "Longer stack: raise --length or --diameter, or lower --torque."
+  },
+  {
+   "group": "Torque",
+   "name": "Same at the median blind error (x0.87)",
+   "value": 62.95267311001328,
+   "limit": 60.0,
+   "ok": true,
+   "unit": "N\u00b7m",
+   "src": "analysis/thermal/duty.py",
+   "hint": "As above."
+  },
+  {
+   "group": "Torque",
+   "name": "Torque change on a mesh 0.7 as coarse",
+   "value": 0.1018167877132603,
+   "limit": "within 3",
+   "ok": true,
+   "unit": "%",
+   "src": "remix_checks.py magnets()",
+   "hint": "Mesh error; re-run duty.py with a smaller h."
+  },
+  {
+   "group": "Magnets",
+   "name": "Lowest flux density in the magnets at peak current, 100 C",
+   "value": 0.2841065713355503,
+   "limit": -0.099,
+   "ok": true,
+   "unit": "T",
+   "src": "remix_checks.py magnets(); knee from the grade minimum, analysis/search/system.py",
+   "hint": "Thicker magnets, a higher-coercivity grade (N45UH), or lower --copper-limit."
+  },
+  {
+   "group": "Magnets",
+   "name": "Lowest flux density with all phases shorted at speed, 100 C",
+   "value": 0.13889662137537082,
+   "limit": -0.099,
+   "ok": true,
+   "unit": "T",
+   "src": "remix_checks.py settle(), same method as analysis/search/finalize.py",
+   "hint": "Thicker magnets: raise MAKE[\"hm\"] in analysis/search/system.py."
+  },
+  {
+   "group": "Heat",
+   "name": "Walking, winding, for ever",
+   "value": 35.8,
+   "limit": 155,
+   "ok": true,
+   "unit": "C",
+   "src": "analysis/thermal/duty.py; housing to thigh 1.5 K/W is assumed",
+   "hint": "Raise --w-heat (more copper and magnet), or lower --mass-robot."
+  },
+  {
+   "group": "Heat",
+   "name": "Walking, magnets, for ever",
+   "value": 35.0,
+   "limit": 100,
+   "ok": true,
+   "unit": "C",
+   "src": "analysis/thermal/duty.py",
+   "hint": "As above; or a UH magnet grade."
+  },
+  {
+   "group": "Heat",
+   "name": "Squatting, winding, for ever",
+   "value": 83.8,
+   "limit": 155,
+   "ok": true,
+   "unit": "C",
+   "src": "analysis/thermal/duty.py; housing to thigh 1.5 K/W is assumed",
+   "hint": "Raise --w-heat (more copper and magnet), or lower --mass-robot."
+  },
+  {
+   "group": "Heat",
+   "name": "Squatting, magnets, for ever",
+   "value": 76.6,
+   "limit": 100,
+   "ok": true,
+   "unit": "C",
+   "src": "analysis/thermal/duty.py",
+   "hint": "As above; or a UH magnet grade."
+  },
+  {
+   "group": "Heat",
+   "name": "Running, winding, for ever (not required)",
+   "value": 99.6,
+   "limit": 155,
+   "ok": null,
+   "unit": "C",
+   "src": "analysis/thermal/duty.py",
+   "hint": ""
+  },
+  {
+   "group": "Heat",
+   "name": "Peak 60 N\u00b7m held from settled walking until 155 C",
+   "value": 25.4,
+   "limit": 3.0,
+   "ok": true,
+   "unit": "s",
+   "src": "analysis/thermal/duty.py peak_hold",
+   "hint": "Lower --copper-limit (heavier motor), or accept a shorter peak with --hold-s."
+  },
+  {
+   "group": "Heat",
+   "name": "Same 60 N\u00b7m held if our worst torque error (x0.83) is the true one",
+   "value": 20.1,
+   "limit": 3.0,
+   "ok": true,
+   "unit": "s",
+   "src": "analysis/thermal/duty.py worst_case_140 (named after our machine, computed for this torque)",
+   "hint": "Lower --copper-limit (heavier motor), or accept a shorter peak with --hold-s."
+  },
+  {
+   "group": "Torque",
+   "name": "Current for the peak at the worst torque error",
+   "value": 24.85670226672286,
+   "limit": "-",
+   "ok": null,
+   "unit": "A",
+   "src": "analysis/thermal/duty.py worst_case_140",
+   "hint": ""
+  },
+  {
+   "group": "Heat",
+   "name": "Torque it can hold for ever at stall, winding 125 C",
+   "value": 25.39779094126167,
+   "limit": "-",
+   "ok": null,
+   "unit": "N\u00b7m",
+   "src": "analysis/thermal/duty.py",
+   "hint": ""
+  },
+  {
+   "group": "Torque",
+   "name": "Current for the peak",
+   "value": 23.613065259152027,
+   "limit": "-",
+   "ok": null,
+   "unit": "A",
+   "src": "analysis/thermal/duty.py; size the drive for this",
+   "hint": ""
+  },
+  {
+   "group": "Speed",
+   "name": "No-load joint speed on 48 V",
+   "value": 12.239654609161567,
+   "limit": 12.0,
+   "ok": true,
+   "unit": "rad/s",
+   "src": "analysis/thermal/duty.py; whole turns, so within 10% is accepted",
+   "hint": "Turns are whole numbers: try --speed a little higher."
+  },
+  {
+   "group": "Speed",
+   "name": "Full torque up to this joint speed",
+   "value": 7.0,
+   "limit": "-",
+   "ok": null,
+   "unit": "rad/s",
+   "src": "analysis/em/drive.py, winding at 100 C, with field weakening",
+   "hint": ""
+  },
+  {
+   "group": "Speed",
+   "name": "Share of the torque-speed envelope used in walking",
+   "value": 0.34637131233322777,
+   "limit": 1,
+   "ok": true,
+   "unit": "",
+   "src": "analysis/em/drive.py against analysis/thermal/gait.py",
+   "hint": "Raise --speed (fewer turns, more current) or --torque."
+  },
+  {
+   "group": "Speed",
+   "name": "Share of the torque-speed envelope used in squatting",
+   "value": 0.5363089486598658,
+   "limit": 1,
+   "ok": true,
+   "unit": "",
+   "src": "analysis/em/drive.py against analysis/thermal/gait.py",
+   "hint": "Raise --speed (fewer turns, more current) or --torque."
+  },
+  {
+   "group": "Winding",
+   "name": "Copper fill with round wire that passes the slot opening",
+   "value": 0.45296973560955195,
+   "limit": 0.418,
+   "ok": true,
+   "unit": "",
+   "src": "analysis/em/drive.py: 12 turns, 2 strands of 0.45 mm",
+   "hint": "A wider slot opening or another turn count (--speed)."
+  },
+  {
+   "group": "Gears",
+   "name": "Stage 1, tooth root at peak, highest stress 527 MPa",
+   "value": 2.5521130377368837,
+   "limit": 1.4,
+   "ok": true,
+   "unit": "safety",
+   "src": "analysis/gear/winner_check.py, ISO 6336 method",
+   "hint": "Gears are sized for --torque and --mass-robot; delete gears.csv and re-run, or allow a larger --diameter."
+  },
+  {
+   "group": "Gears",
+   "name": "Stage 1, tooth flank at peak",
+   "value": 1.5515833298354036,
+   "limit": 1.0,
+   "ok": true,
+   "unit": "safety",
+   "src": "analysis/gear/winner_check.py, ISO 6336 method",
+   "hint": "Gears are sized for --torque and --mass-robot; delete gears.csv and re-run, or allow a larger --diameter."
+  },
+  {
+   "group": "Gears",
+   "name": "Stage 1, tooth root over 10 million cycles",
+   "value": 2.068426526162158,
+   "limit": 1.4,
+   "ok": true,
+   "unit": "safety",
+   "src": "analysis/gear/winner_check.py, ISO 6336 method",
+   "hint": "Gears are sized for --torque and --mass-robot; delete gears.csv and re-run, or allow a larger --diameter."
+  },
+  {
+   "group": "Gears",
+   "name": "Stage 1, tooth flank over 10 million cycles",
+   "value": 1.162929823437157,
+   "limit": 1.0,
+   "ok": true,
+   "unit": "safety",
+   "src": "analysis/gear/winner_check.py, ISO 6336 method",
+   "hint": "Gears are sized for --torque and --mass-robot; delete gears.csv and re-run, or allow a larger --diameter."
+  },
+  {
+   "group": "Bearings",
+   "name": "Stage 1, planet needles at peak",
+   "value": 7.1139495777777775,
+   "limit": 1.5,
+   "ok": true,
+   "unit": "static safety",
+   "src": "analysis/gear/winner_check.py, ISO 6336 method",
+   "hint": "Gears are sized for --torque and --mass-robot; delete gears.csv and re-run, or allow a larger --diameter."
+  },
+  {
+   "group": "Bearings",
+   "name": "Stage 1, planet needles, life over need",
+   "value": 934.379629278737,
+   "limit": 1,
+   "ok": true,
+   "unit": "x",
+   "src": "analysis/gear/winner_check.py, ISO 6336 method",
+   "hint": "Gears are sized for --torque and --mass-robot; delete gears.csv and re-run, or allow a larger --diameter."
+  },
+  {
+   "group": "Gears",
+   "name": "Stage 1, one landing at twice the peak (120 N\u00b7m)",
+   "value": 1.1895865892950646,
+   "limit": 1.0,
+   "ok": true,
+   "unit": "safety",
+   "src": "analysis/gear/winner_check.py, ISO 6336 method",
+   "hint": "Gears are sized for --torque and --mass-robot; delete gears.csv and re-run, or allow a larger --diameter."
+  },
+  {
+   "group": "Gears",
+   "name": "Stage 2, tooth root at peak, highest stress 624 MPa",
+   "value": 2.1754599648444035,
+   "limit": 1.4,
+   "ok": true,
+   "unit": "safety",
+   "src": "analysis/gear/winner_check.py, ISO 6336 method",
+   "hint": "Gears are sized for --torque and --mass-robot; delete gears.csv and re-run, or allow a larger --diameter."
+  },
+  {
+   "group": "Gears",
+   "name": "Stage 2, tooth flank at peak",
+   "value": 1.391291938348585,
+   "limit": 1.0,
+   "ok": true,
+   "unit": "safety",
+   "src": "analysis/gear/winner_check.py, ISO 6336 method",
+   "hint": "Gears are sized for --torque and --mass-robot; delete gears.csv and re-run, or allow a larger --diameter."
+  },
+  {
+   "group": "Gears",
+   "name": "Stage 2, tooth root over 10 million cycles",
+   "value": 1.970131592266801,
+   "limit": 1.4,
+   "ok": true,
+   "unit": "safety",
+   "src": "analysis/gear/winner_check.py, ISO 6336 method",
+   "hint": "Gears are sized for --torque and --mass-robot; delete gears.csv and re-run, or allow a larger --diameter."
+  },
+  {
+   "group": "Gears",
+   "name": "Stage 2, tooth flank over 10 million cycles",
+   "value": 1.1587020873101699,
+   "limit": 1.0,
+   "ok": true,
+   "unit": "safety",
+   "src": "analysis/gear/winner_check.py, ISO 6336 method",
+   "hint": "Gears are sized for --torque and --mass-robot; delete gears.csv and re-run, or allow a larger --diameter."
+  },
+  {
+   "group": "Bearings",
+   "name": "Stage 2, planet needles at peak",
+   "value": 2.5129918128654976,
+   "limit": 1.5,
+   "ok": true,
+   "unit": "static safety",
+   "src": "analysis/gear/winner_check.py, ISO 6336 method",
+   "hint": "Gears are sized for --torque and --mass-robot; delete gears.csv and re-run, or allow a larger --diameter."
+  },
+  {
+   "group": "Bearings",
+   "name": "Stage 2, planet needles, life over need",
+   "value": 128.38301087939507,
+   "limit": 1,
+   "ok": true,
+   "unit": "x",
+   "src": "analysis/gear/winner_check.py, ISO 6336 method",
+   "hint": "Gears are sized for --torque and --mass-robot; delete gears.csv and re-run, or allow a larger --diameter."
+  },
+  {
+   "group": "Gears",
+   "name": "Stage 2, one landing at twice the peak (120 N\u00b7m)",
+   "value": 1.0468032616729226,
+   "limit": 1.0,
+   "ok": true,
+   "unit": "safety",
+   "src": "analysis/gear/winner_check.py, ISO 6336 method",
+   "hint": "Gears are sized for --torque and --mass-robot; delete gears.csv and re-run, or allow a larger --diameter."
+  },
+  {
+   "group": "Tolerances",
+   "name": "Lost motion at the output, median",
+   "value": 13.9,
+   "limit": "-",
+   "ok": null,
+   "unit": "arcmin",
+   "src": "analysis/gear/winner_check.py, ISO 6336 method; worst 8.0 to 19.8",
+   "hint": ""
+  },
+  {
+   "group": "Gears",
+   "name": "Ring 1, wall 1.8 mm, bending fatigue at the root as planets pass",
+   "value": 1.57,
+   "limit": 1.4,
+   "ok": true,
+   "unit": "safety",
+   "src": "analysis/gear/rim.py: ring theory with two factors fitted to six finite-element points of one 80 mm machine; within 6% on three rings it was not fitted to; carrier lean taken from our machine, not solved for this one",
+   "hint": "The ring bends between planets. Thicker wall: gear.stages[0].rim_mm; needs a larger --diameter."
+  },
+  {
+   "group": "Gears",
+   "name": "Ring 1, same, one landing at twice the peak",
+   "value": 1.87,
+   "limit": 1.0,
+   "ok": true,
+   "unit": "safety",
+   "src": "analysis/gear/rim.py: ring theory with two factors fitted to six finite-element points of one 80 mm machine; within 6% on three rings it was not fitted to; carrier lean taken from our machine, not solved for this one",
+   "hint": "The ring bends between planets. Thicker wall: gear.stages[0].rim_mm; needs a larger --diameter."
+  },
+  {
+   "group": "Gears",
+   "name": "Ring 1, fatigue if it only ever runs (1.4 wanted, not required)",
+   "value": 1.2,
+   "limit": 1.4,
+   "ok": null,
+   "unit": "safety",
+   "src": "analysis/gear/rim.py: ring theory with two factors fitted to six finite-element points of one 80 mm machine; within 6% on three rings it was not fitted to; carrier lean taken from our machine, not solved for this one",
+   "hint": ""
+  },
+  {
+   "group": "Gears",
+   "name": "Ring 1, fatigue with the pessimistic load share",
+   "value": 0.96,
+   "limit": 1.4,
+   "ok": null,
+   "unit": "safety",
+   "src": "analysis/gear/rim.py: ring theory with two factors fitted to six finite-element points of one 80 mm machine; within 6% on three rings it was not fitted to; carrier lean taken from our machine, not solved for this one",
+   "hint": ""
+  },
+  {
+   "group": "Gears",
+   "name": "Ring 2, wall 2.6 mm, bending fatigue at the root as planets pass",
+   "value": 1.74,
+   "limit": 1.4,
+   "ok": true,
+   "unit": "safety",
+   "src": "analysis/gear/rim.py: ring theory with two factors fitted to six finite-element points of one 80 mm machine; within 6% on three rings it was not fitted to; carrier lean taken from our machine, not solved for this one",
+   "hint": "The ring bends between planets. Thicker wall: gear.stages[1].rim_mm; needs a larger --diameter."
+  },
+  {
+   "group": "Gears",
+   "name": "Ring 2, same, one landing at twice the peak",
+   "value": 2.09,
+   "limit": 1.0,
+   "ok": true,
+   "unit": "safety",
+   "src": "analysis/gear/rim.py: ring theory with two factors fitted to six finite-element points of one 80 mm machine; within 6% on three rings it was not fitted to; carrier lean taken from our machine, not solved for this one",
+   "hint": "The ring bends between planets. Thicker wall: gear.stages[1].rim_mm; needs a larger --diameter."
+  },
+  {
+   "group": "Gears",
+   "name": "Ring 2, fatigue if it only ever runs (1.4 wanted, not required)",
+   "value": 1.33,
+   "limit": 1.4,
+   "ok": null,
+   "unit": "safety",
+   "src": "analysis/gear/rim.py: ring theory with two factors fitted to six finite-element points of one 80 mm machine; within 6% on three rings it was not fitted to; carrier lean taken from our machine, not solved for this one",
+   "hint": ""
+  },
+  {
+   "group": "Gears",
+   "name": "Ring 2, fatigue with the pessimistic load share",
+   "value": 1.31,
+   "limit": 1.4,
+   "ok": null,
+   "unit": "safety",
+   "src": "analysis/gear/rim.py: ring theory with two factors fitted to six finite-element points of one 80 mm machine; within 6% on three rings it was not fitted to; carrier lean taken from our machine, not solved for this one",
+   "hint": ""
+  },
+  {
+   "group": "Bearings",
+   "name": "Output bearing, rated peak: 1167 N and 35 N\u00b7m of tilt",
+   "value": 4.13,
+   "limit": 1.5,
+   "ok": true,
+   "unit": "static safety",
+   "src": "analysis/gear/bearing.py, CRBS 508 V UU",
+   "hint": "A larger --diameter takes a larger bearing; or lower --tilt-Nm / --radial-N if your joint is gentler."
+  },
+  {
+   "group": "Bearings",
+   "name": "Output bearing, shock x2: 2333 N and 70 N\u00b7m of tilt",
+   "value": 2.06,
+   "limit": 1.0,
+   "ok": true,
+   "unit": "static safety",
+   "src": "analysis/gear/bearing.py, CRBS 508 V UU",
+   "hint": "A larger --diameter takes a larger bearing; or lower --tilt-Nm / --radial-N if your joint is gentler."
+  },
+  {
+   "group": "Tolerances",
+   "name": "Air gap left, everything at its worst",
+   "value": 0.257,
+   "limit": 0.05,
+   "ok": true,
+   "unit": "mm",
+   "src": "tolerances/stack.py, assumed shop tolerances",
+   "hint": "Larger air gap: raise MAKE[\"g\"] in analysis/search/system.py."
+  },
+  {
+   "group": "Tolerances",
+   "name": "Air gap left, 1 in 740 machines",
+   "value": 0.3177649167194868,
+   "limit": 0.1,
+   "ok": true,
+   "unit": "mm",
+   "src": "tolerances/stack.py, assumed shop tolerances",
+   "hint": "As above."
+  },
+  {
+   "group": "Tolerances",
+   "name": "Cogging at the joint, peak to peak, 95% of machines",
+   "value": 1.3009300305092713,
+   "limit": 3,
+   "ok": true,
+   "unit": "% of peak torque",
+   "src": "tolerances/stack.py, assumed shop tolerances; magnets +-1% (sigma)",
+   "hint": "Another slot/pole pair, or sorted magnets."
+  },
+  {
+   "group": "Tolerances",
+   "name": "Side pull on a rotor off centre by the worst stack",
+   "value": 23.667384914726675,
+   "limit": "-",
+   "ok": null,
+   "unit": "N",
+   "src": "tolerances/stack.py, assumed shop tolerances",
+   "hint": ""
+  },
+  {
+   "group": "Size",
+   "name": "Outside diameter",
+   "value": 70.0,
+   "limit": 70.0,
+   "ok": true,
+   "unit": "mm",
+   "src": "cad/actuator.py",
+   "hint": "Raise --diameter."
+  },
+  {
+   "group": "Size",
+   "name": "Length",
+   "value": 50.85276642213024,
+   "limit": 60.0,
+   "ok": true,
+   "unit": "mm",
+   "src": "cad/actuator.py",
+   "hint": "Raise --length, or --w-len to favour short machines."
+  },
+  {
+   "group": "Size",
+   "name": "Mass, every part",
+   "value": 659.0914788387278,
+   "limit": "-",
+   "ok": null,
+   "unit": "g",
+   "src": "cad/actuator.py, volumes x density, bought parts at catalogue mass",
+   "hint": ""
+  },
+  {
+   "group": "Size",
+   "name": "Peak torque per kilogram, at the worst blind error",
+   "value": 91.03440406438834,
+   "limit": "-",
+   "ok": null,
+   "unit": "N\u00b7m/kg",
+   "src": "cad/actuator.py; peak for the seconds listed under Heat",
+   "hint": ""
+  },
+  {
+   "group": "Size",
+   "name": "CAD mass against the quick estimate of the search",
+   "value": 4.059375404529231,
+   "limit": "within 15",
+   "ok": true,
+   "unit": "%",
+   "src": "cad/actuator.py and analysis/search/system.py",
+   "hint": "A large gap usually means a solid that failed to build, so do not trust the mass. Look for parts with next to no volume in cad/masses.json."
+  },
+  {
+   "group": "Size",
+   "name": "Housing solid built whole: its diameter in the CAD mesh",
+   "value": 70.0030111963719,
+   "limit": 66.9,
+   "ok": true,
+   "unit": "mm",
+   "src": "cad/actuator.py page.glb",
+   "hint": "The housing solid failed. Mass and section are wrong until it is repaired; change --diameter or --length slightly, or report it."
+  },
+  {
+   "group": "Size",
+   "name": "Parts checked with a mesh 1 to 3% off in volume",
+   "value": 3,
+   "limit": "-",
+   "ok": null,
+   "unit": "parts",
+   "src": "cad/check.py: cbrg.in, rbrg.balls, rbrg2.in; small round bearing parts, coarse facets",
+   "hint": ""
+  },
+  {
+   "group": "Size",
+   "name": "Parts left out of the interference check",
+   "value": 0,
+   "limit": 0,
+   "ok": true,
+   "unit": "parts",
+   "src": "cad/check.py: none",
+   "hint": "These have no watertight mesh, so nothing is known about them. Look at them in cad/actuator.step."
+  },
+  {
+   "group": "Size",
+   "name": "Parts that cut into each other, three rotor angles",
+   "value": 0,
+   "limit": 0,
+   "ok": true,
+   "unit": "pairs",
+   "src": "cad/check.py: none",
+   "hint": "Look at cad/clearance.json for the pair and its volume."
+  }
+ ],
+ "advice": [],
+ "search": {
+  "archive": 1498,
+  "makeable": 1457,
+  "seeds": 48,
+  "solved": 86,
+  "failed": 0,
+  "workers": 2,
+  "similarity": {
+   "archive_motor": "evolve_4:492",
+   "scale": 0.8701,
+   "T_archive": [
+    127.176,
+    345.52,
+    588.78
+   ],
+   "T_scaled": [
+    96.29518326571869,
+    261.45507917098973,
+    446.38660592985076
+   ],
+   "error_pct": [
+    0.007,
+    -0.056,
+    0.136
+   ]
+  }
+ },
+ "seconds": {
+  "motor search": {
+   "clock": 0.4225764274597168,
+   "processor": 0.07000000000000117
+  },
+  "choice": {
+   "clock": 0.005851268768310547,
+   "processor": 0.0
+  },
+  "gears checked": {
+   "clock": 10.12075161933899,
+   "processor": 1.419999999999999
+  },
+  "tolerances": {
+   "clock": 116.08933639526367,
+   "processor": 15.62
+  },
+  "bearing": {
+   "clock": 4.266888380050659,
+   "processor": 0.17999999999999972
+  },
+  "heat and torque": {
+   "clock": 92.8780791759491,
+   "processor": 10.560000000000002
+  },
+  "drive and winding": {
+   "clock": 31.05528974533081,
+   "processor": 3.3799999999999955
+  },
+  "magnets": {
+   "clock": 28.51482343673706,
+   "processor": 3.420000000000016
+  },
+  "cad and overlap check": {
+   "clock": 541.2949016094208,
+   "processor": 108.72
+  },
+  "parts list": {
+   "clock": 0.05928468704223633,
+   "processor": 0.04999999999998295
+  },
+  "materials": {
+   "clock": 0.04203939437866211,
+   "processor": 0.060000000000002274
+  },
+  "drawings": {
+   "clock": 36.42004132270813,
+   "processor": 4.6200000000000045
+  },
+  "page": {
+   "clock": 86.57132983207703,
+   "processor": 9.22999999999999
+  }
+ }
+}

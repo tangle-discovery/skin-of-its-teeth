@@ -1,0 +1,103 @@
+{
+ "kind": "computed",
+ "version": "v3",
+ "Br_100C": 1.26768,
+ "knee_T": -0.12921535041102605,
+ "NI_steady_short_2D": 507.83267044827426,
+ "NI_peak": 473.5812030553363,
+ "note": "Sudden three-phase short at 100 C on the machine in design.json, 2D FEniCSx (uses check_fenics.py). Writes check_design_short.json.\nRun: python check_short.py\nSteady short current = d flux / inductance. The 2D value (508 A-t, check_design.json) has no end turns, so it is divided by the ratio of true\nto 2D inductance seen on 21 bought motors (validation/errors.json, LK): 1.26 smallest, 1.85 median. First swing = twice the steady current on -d\n(assumed: upper limit without damping, not a transient solve).",
+ "cases": {
+  "factor_1.26_steady": {
+   "NI_d": -403.0418019430748,
+   "p01_T": 0.1968777431689232,
+   "side_share_below_knee": 0.0016985508687386837,
+   "main_share_below_knee": 0.0,
+   "worst_residual": 8.309683476933158e-07
+  },
+  "factor_1.26_first_swing": {
+   "NI_d": -806.0836038861496,
+   "p01_T": 0.04117648777609362,
+   "side_share_below_knee": 0.00679457411786164,
+   "main_share_below_knee": 0.0,
+   "worst_residual": 6.827015010395935e-07,
+   "torque_loss_at_peak": {
+    "magnet_share_zeroed": 0.008424540278747481,
+    "loss_percent_stress": 0.6934770400042645,
+    "loss_percent_lambda_i": 1.3849360838142588,
+    "before": [
+     [
+      564.0149638867022,
+      569.5356122186708
+     ],
+     [
+      578.839315565439,
+      571.7068602661041
+     ]
+    ],
+    "after": [
+     [
+      563.7078162052912,
+      560.7799654747522
+     ],
+     [
+      571.2210312181433,
+      564.6570282047671
+     ]
+    ]
+   }
+  },
+  "factor_1.85_steady": {
+   "NI_d": -274.50414618825636,
+   "p01_T": 0.23784598323051503,
+   "side_share_below_knee": 0.0008805270223293664,
+   "main_share_below_knee": 0.0,
+   "worst_residual": 5.087980309211594e-07
+  },
+  "factor_1.85_first_swing": {
+   "NI_d": -549.0082923765127,
+   "p01_T": 0.14825171594014203,
+   "side_share_below_knee": 0.002864823725559747,
+   "main_share_below_knee": 0.0,
+   "worst_residual": 5.149444023799913e-07,
+   "torque_loss_at_peak": {
+    "magnet_share_zeroed": 0.005161512475520359,
+    "loss_percent_stress": 0.3256493973962993,
+    "loss_percent_lambda_i": 0.8266845084006103,
+    "before": [
+     [
+      564.0149638867022,
+      569.5356122186708
+     ],
+     [
+      578.839315565439,
+      571.7068602661041
+     ]
+    ],
+    "after": [
+     [
+      564.5580528975773,
+      564.3027302305711
+     ],
+     [
+      574.5745284804104,
+      567.505267530884
+     ]
+    ]
+   }
+  }
+ },
+ "peak_q_one_position": {
+  "Bmag_p01_points": 0.255741587565496,
+  "below_knee_main": 0.0,
+  "below_knee_side": 0.0010410609813093473,
+  "Bmag_min": -0.4848261633401868,
+  "conv": 8.289857134829967e-07
+ },
+ "superseded_first_swing_at_factor_1": {
+  "Bmag_p01_points": -0.03980642773163697,
+  "below_knee_main": 0.0,
+  "below_knee_side": 0.014180698230250185,
+  "Bmag_min": -0.69132313269361,
+  "conv": 7.479535772274312e-07
+ }
+}

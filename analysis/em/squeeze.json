@@ -1,0 +1,37 @@
+{
+ "src": "analysis/em/squeeze.py, computed; magnetostriction 65 ppm assumed; stress along the flux in the yoke only, teeth untouched",
+ "J_A_mm2": [
+  15,
+  60
+ ],
+ "rows": [
+  {
+   "MPa": 0.0,
+   "torque_kept": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "MPa": 50.0,
+   "torque_kept": [
+    0.9806,
+    0.9906
+   ]
+  },
+  {
+   "MPa": 100.0,
+   "torque_kept": [
+    0.9622,
+    0.9811
+   ]
+  },
+  {
+   "MPa": 140.0,
+   "torque_kept": [
+    0.9482,
+    0.9732
+   ]
+  }
+ ]
+}

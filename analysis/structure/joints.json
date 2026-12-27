@@ -1,0 +1,138 @@
+{
+ "design": "v3.2",
+ "loads": {
+  "torque_Nm": 350,
+  "side_N": 3000.0,
+  "tilt_at_bearing_Nm": 90.0,
+  "tilt_at_thigh_Nm": 156.90000000000003,
+  "ring2_Nm": 268.94736842105266,
+  "ring1_Nm": 65.61403508771927
+ },
+ "joints": [
+  {
+   "name": "thigh",
+   "what": "shoulder screws through the link into the bulkhead rim",
+   "n": 14,
+   "d_mm": 4.0,
+   "circle_mm": 80.0,
+   "equal_share_N": 1053.5714285714284,
+   "design_load_N": 1505.1020408163265,
+   "slip_um": 42.22748111641093,
+   "pressure_MPa": [
+    349.220523004857,
+    384.49589282356465
+   ],
+   "shear_MPa": 159.69628643574967,
+   "bending_MPa": 280.7786637983243,
+   "safety": {
+    "bearing in al, part 1": 1.675159280349236,
+    "bearing in al, part 2": 1.521472689094345,
+    "shear": 3.9762978474485595,
+    "bending": 3.917150427057488
+   },
+   "lowest": 1.521472689094345,
+   "note": "shoulder 4 mm, 3 mm deep in the rim, link at least 5 mm of 7075. The 80 mm bore of the link also bears; not counted"
+  },
+  {
+   "name": "shank",
+   "what": "shoulder screws through the shank plate and output flange into carrier 2",
+   "n": 10,
+   "d_mm": 6.0,
+   "circle_mm": 50.0,
+   "equal_share_N": 1700.0,
+   "design_load_N": 2428.571428571429,
+   "slip_um": 84.5683913115319,
+   "pressure_MPa": [
+    506.65308550739434,
+    0.0,
+    386.77799613656356
+   ],
+   "shear_MPa": 114.52419185452338,
+   "bending_MPa": 189.27883984517894,
+   "safety": {
+    "bearing in ti, part 1": 2.44743402432492,
+    "bearing in al, part 3": 1.5124955551852237,
+    "shear": 5.54468003412433,
+    "bending": 5.810751290032544
+   },
+   "lowest": 1.5124955551852237,
+   "note": "shoulder 6 mm, 4.5 mm deep in the carrier, shank plate at least 5 mm of 7075; the flange between them is taken as idle; tilt goes through the flange face"
+  },
+  {
+   "name": "ring 2",
+   "what": "dowels between ring 2 and bulkhead",
+   "n": 10,
+   "d_mm": 4.0,
+   "circle_mm": 58.929646201378446,
+   "equal_share_N": 912.7744208814258,
+   "design_load_N": 1303.963458402037,
+   "slip_um": 38.63500745583494,
+   "pressure_MPa": [
+    410.86585991211325,
+    750.5974113821936
+   ],
+   "shear_MPa": 138.35482001054612,
+   "bending_MPa": 101.22386204155698,
+   "safety": {
+    "bearing in al, part 1": 1.4238223641290984,
+    "bearing in steel, part 2": 2.131635382346533,
+    "shear": 4.336675801784606,
+    "bending": 10.266655150093712
+   },
+   "lowest": 1.4238223641290984,
+   "note": "ring 2 torque, 269 N.m; its screws not counted"
+  },
+  {
+   "name": "ring 1",
+   "what": "countersunk screws in shear",
+   "n": 10,
+   "d_mm": 2.15,
+   "circle_mm": 53.84667738273662,
+   "equal_share_N": 243.7069036640515,
+   "design_load_N": 348.1527195200736,
+   "slip_um": 11.822284315913693,
+   "pressure_MPa": [
+    237.52552696238178,
+    408.7783711841842
+   ],
+   "shear_MPa": 127.86206889487431,
+   "bending_MPa": 115.61036310620418,
+   "safety": {
+    "bearing in al, part 1": 2.4628931781831165,
+    "bearing in steel, part 2": 3.914101412374101,
+    "shear": 4.96628910738246,
+    "bending": 9.513440086645778
+   },
+   "lowest": 2.4628931781831165,
+   "note": "ring 1 torque, 66 N.m; the countersinks leave the screws no play; core diameter used"
+  }
+ ],
+ "bulkhead_web": {
+  "radius_mm": 32.86482310068922,
+  "thickness_mm": 3.0,
+  "shear_MPa": 17.191125995647692,
+  "safety": 12.955637696820261,
+  "note": "whole torque through the web between the ring 2 and thigh joints; holes ignored"
+ },
+ "friction_alone_at_0p10": {
+  "ring1": 1.0668552925296217,
+  "ring2": 0.3958238198715638,
+  "thigh": 0.1945762711864407,
+  "shank": 0.38235294117647056
+ },
+ "shank_at_90C": {
+  "plate_grows_more_um_on_radius": 25.9,
+  "radial_load_per_screw_N": 743.7767116592042,
+  "lowest_round_holes": 1.446192088783348,
+  "lowest_radial_slots": 1.2856212219074379,
+  "note": "90 C against 20 C, no play in the holes. Slots along the radius would take this load away, but then only the screws beside the side load carry it. So the plate keeps round holes; the output flange gets 0.2 mm of play"
+ },
+ "lowest": 1.4238223641290984,
+ "allowables_MPa": {
+  "bearing_7075_T73": 585.0,
+  "bearing_steel": 1600.0,
+  "shear_dowel": 600.0,
+  "shear_12p9": 635.0
+ },
+ "src": "computed; allowables, load sharing 0.7 and spring stiffness assumed; friction not counted"
+}

@@ -1,0 +1,15 @@
+# Python 3.12, pip only:  python3.12 -m venv .venv && .venv/bin/pip install -r requirements.txt
+numpy==2.5.5
+scipy==1.18.1
+numba==0.68.1
+build123d==0.13.0
+trimesh==5.2.6
+shapely==2.2.0
+networkx==3.7
+matplotlib==3.11.2
+pygltflib==1.16.5
+manifold3d==4.0.0
+fonttools==4.69.1
+brotli==1.2.1
+# Optional, x86 only: field solves about 3 times faster. Without it the solver uses SuperLU from scipy.
+# pypardiso==0.4.7

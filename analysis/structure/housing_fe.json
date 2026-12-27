@@ -1,0 +1,323 @@
+{
+ "rows": [
+  {
+   "code": "ccx",
+   "design": "v2.1",
+   "h_mm": 4.0,
+   "nodes": 63995,
+   "cases": {
+    "knee_2000N_60Nm": {
+     "raceway_shift_um": 11.707748686991383,
+     "raceway_tilt_mrad": 0.14132844883838563,
+     "vm_max_MPa": 61.296546439257085,
+     "vm_999_MPa": 42.38198698375674,
+     "at": [
+      34.9,
+      13.6,
+      31.1
+     ],
+     "vm_incl_held_edge_MPa": 61.296546439257085
+    },
+    "shock_torque": {
+     "raceway_shift_um": -0.001705395438972165,
+     "raceway_tilt_mrad": 2.8451275547797828e-05,
+     "vm_max_MPa": 64.7257404605996,
+     "vm_999_MPa": 47.13098006362907,
+     "at": [
+      32.1,
+      19.7,
+      25.3
+     ],
+     "vm_incl_held_edge_MPa": 64.7257404605996
+    },
+    "all_together": {
+     "raceway_shift_um": 11.70604358371399,
+     "raceway_tilt_mrad": 0.14135689994656822,
+     "vm_max_MPa": 73.19430886871943,
+     "vm_999_MPa": 49.675451988735844,
+     "at": [
+      32.1,
+      19.7,
+      25.3
+     ],
+     "vm_incl_held_edge_MPa": 73.19430886871943
+    }
+   }
+  },
+  {
+   "code": "ccx",
+   "design": "v2.1",
+   "h_mm": 2.8,
+   "nodes": 92974,
+   "cases": {
+    "knee_2000N_60Nm": {
+     "raceway_shift_um": 11.372960934092529,
+     "raceway_tilt_mrad": 0.1409097792022135,
+     "vm_max_MPa": 60.435572950034974,
+     "vm_999_MPa": 44.54564717907576,
+     "at": [
+      37.0,
+      -6.2,
+      32.3
+     ],
+     "vm_incl_held_edge_MPa": 60.435572950034974
+    },
+    "shock_torque": {
+     "raceway_shift_um": -0.003225261405951333,
+     "raceway_tilt_mrad": 2.547800562186519e-05,
+     "vm_max_MPa": 64.20747774089878,
+     "vm_999_MPa": 47.71852520668152,
+     "at": [
+      32.1,
+      19.7,
+      25.3
+     ],
+     "vm_incl_held_edge_MPa": 64.20747774089878
+    },
+    "all_together": {
+     "raceway_shift_um": 11.36973569150194,
+     "raceway_tilt_mrad": 0.14093525161453013,
+     "vm_max_MPa": 85.3789296456538,
+     "vm_999_MPa": 50.59614578904603,
+     "at": [
+      32.1,
+      19.7,
+      25.3
+     ],
+     "vm_incl_held_edge_MPa": 85.3789296456538
+    }
+   }
+  },
+  {
+   "code": "ccx",
+   "design": "v3",
+   "h_mm": 4.0,
+   "nodes": 66077,
+   "cases": {
+    "knee_2000N_60Nm": {
+     "raceway_shift_um": 11.537187155206759,
+     "raceway_tilt_mrad": 0.1381282451075396,
+     "vm_max_MPa": 57.630898524307256,
+     "vm_999_MPa": 41.988940108925114,
+     "at": [
+      37.0,
+      -6.0,
+      30.8
+     ],
+     "vm_incl_held_edge_MPa": 59.07783369399305
+    },
+    "shock_torque": {
+     "raceway_shift_um": -0.0015648784008226704,
+     "raceway_tilt_mrad": 2.302698610894655e-05,
+     "vm_max_MPa": 55.365932160049354,
+     "vm_999_MPa": 47.94901370360813,
+     "at": [
+      19.7,
+      17.9,
+      28.0
+     ],
+     "vm_incl_held_edge_MPa": 55.365932160049354
+    },
+    "all_together": {
+     "raceway_shift_um": 11.535619003535357,
+     "raceway_tilt_mrad": 0.1381052122595434,
+     "vm_max_MPa": 58.53804534118816,
+     "vm_999_MPa": 49.255069528115584,
+     "at": [
+      26.7,
+      3.0,
+      27.6
+     ],
+     "vm_incl_held_edge_MPa": 79.2538425045171
+    }
+   }
+  },
+  {
+   "code": "ccx",
+   "design": "v3",
+   "h_mm": 2.8,
+   "nodes": 94235,
+   "cases": {
+    "knee_2000N_60Nm": {
+     "raceway_shift_um": 11.199825524369317,
+     "raceway_tilt_mrad": 0.13758050625862306,
+     "vm_max_MPa": 63.186004804760366,
+     "vm_999_MPa": 43.98236914489551,
+     "at": [
+      36.2,
+      -9.6,
+      30.8
+     ],
+     "vm_incl_held_edge_MPa": 63.186004804760366
+    },
+    "shock_torque": {
+     "raceway_shift_um": -0.0021020126923063233,
+     "raceway_tilt_mrad": 3.838030123250702e-05,
+     "vm_max_MPa": 59.859848257775425,
+     "vm_999_MPa": 48.78468971860332,
+     "at": [
+      11.1,
+      24.5,
+      27.6
+     ],
+     "vm_incl_held_edge_MPa": 59.859848257775425
+    },
+    "all_together": {
+     "raceway_shift_um": 11.197724009875522,
+     "raceway_tilt_mrad": 0.13754213112595842,
+     "vm_max_MPa": 65.09199504782443,
+     "vm_999_MPa": 51.32082047535483,
+     "at": [
+      36.2,
+      -9.6,
+      30.8
+     ],
+     "vm_incl_held_edge_MPa": 79.89276869151738
+    }
+   }
+  },
+  {
+   "code": "fenics",
+   "design": "v3",
+   "h_mm": 3.2,
+   "nodes": 82370,
+   "cases": {
+    "knee_2000N_60Nm": {
+     "raceway_shift_um": 11.21248660239815,
+     "raceway_tilt_mrad": 0.13741930197285007,
+     "vm_max_MPa": 75.00707655242434,
+     "vm_999_MPa": 45.66536663715155,
+     "at": [
+      37.0,
+      -6.3,
+      30.8
+     ]
+    },
+    "shock_torque": {
+     "raceway_shift_um": 0.011879619421811077,
+     "raceway_tilt_mrad": 7.081356848362271e-06,
+     "vm_max_MPa": 73.28644064514044,
+     "vm_999_MPa": 55.80736578536874,
+     "at": [
+      -31.9,
+      -7.9,
+      28.0
+     ]
+    },
+    "all_together": {
+     "raceway_shift_um": 11.22436621354379,
+     "raceway_tilt_mrad": 0.13741222009036144,
+     "vm_max_MPa": 75.61939772709407,
+     "vm_999_MPa": 57.275535875357036,
+     "at": [
+      37.0,
+      6.3,
+      30.8
+     ]
+    }
+   }
+  },
+  {
+   "code": "ccx",
+   "design": "v3.1",
+   "part": "housing",
+   "E_GPa": 71.7,
+   "h_mm": 4.0,
+   "nodes": 71694,
+   "cases": {
+    "knee_2000N_60Nm": {
+     "raceway_shift_um": 11.844360781600193,
+     "raceway_tilt_mrad": 0.14122173928398943,
+     "vm_max_MPa": 97.98547529527018,
+     "vm_999_MPa": 53.16998394925844,
+     "at": [
+      33.4,
+      17.0,
+      31.5
+     ],
+     "vm_incl_held_edge_MPa": 97.98547529527018
+    },
+    "shock_torque": {
+     "raceway_shift_um": 0.0007911721218271368,
+     "raceway_tilt_mrad": 1.1704030379419012e-06,
+     "vm_max_MPa": 89.49228980230643,
+     "vm_999_MPa": 52.822552339457246,
+     "at": [
+      -21.6,
+      11.8,
+      25.9
+     ],
+     "vm_incl_held_edge_MPa": 89.49228980230643
+    },
+    "all_together": {
+     "raceway_shift_um": 11.845152092536827,
+     "raceway_tilt_mrad": 0.1412205709794353,
+     "vm_max_MPa": 100.05926636508984,
+     "vm_999_MPa": 56.778750202352114,
+     "at": [
+      33.4,
+      17.0,
+      31.5
+     ],
+     "vm_incl_held_edge_MPa": 100.05926636508984
+    }
+   }
+  },
+  {
+   "code": "ccx",
+   "design": "v3.1",
+   "part": "housing",
+   "E_GPa": 71.7,
+   "h_mm": 2.8,
+   "nodes": 102521,
+   "cases": {
+    "knee_2000N_60Nm": {
+     "raceway_shift_um": 11.587387331554622,
+     "raceway_tilt_mrad": 0.14169018207223233,
+     "vm_max_MPa": 102.14057715615083,
+     "vm_999_MPa": 55.2431880111193,
+     "at": [
+      33.3,
+      17.2,
+      31.9
+     ],
+     "vm_incl_held_edge_MPa": 102.14057715615083
+    },
+    "shock_torque": {
+     "raceway_shift_um": -0.000606277803835476,
+     "raceway_tilt_mrad": 5.539209568632329e-06,
+     "vm_max_MPa": 74.68933197726433,
+     "vm_999_MPa": 56.51776483906896,
+     "at": [
+      -21.6,
+      11.8,
+      25.8
+     ],
+     "vm_incl_held_edge_MPa": 74.68933197726433
+    },
+    "all_together": {
+     "raceway_shift_um": 11.586780021891927,
+     "raceway_tilt_mrad": 0.14169571173188988,
+     "vm_max_MPa": 105.79455091774435,
+     "vm_999_MPa": 60.20727131633355,
+     "at": [
+      33.3,
+      17.2,
+      31.9
+     ],
+     "vm_incl_held_edge_MPa": 105.79455091774435
+    }
+   }
+  }
+ ],
+ "hand": {
+  "arm_mm": 22.050000000000004,
+  "moment_Nm": 104.1,
+  "bending_MPa": 20.279949931657264,
+  "shear_MPa": 14.377140297370852,
+  "bending_tilt_mrad": 0.13321643468349015,
+  "neck_shear_at_shock_MPa": 54.739655643312695,
+  "neck_gauge_microstrain_at_peak": 171.06142388535216
+ },
+ "note": "Linear, bonded bearing ring, rigid thigh. vm_max leaves out nodes within 2 mm of the held pads. The lasting stress from the stator shrink and the bearing press is not in it. Yield of 7075-T7351 at least 386 MPa (supplier table, search excerpt); v3 and older were drawn in T6, typically 503."
+}

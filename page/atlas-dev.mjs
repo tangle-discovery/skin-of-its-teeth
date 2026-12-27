@@ -1,0 +1,10 @@
+// node page/atlas-dev.mjs [out.html]   the sheet on its own, for working on it without the rest of the page
+import fs from 'node:fs';import{execFileSync}from'node:child_process';import{fileURLToPath}from'node:url';import{pack}from'./src/atlas-pack.js';const H=fileURLToPath(new URL('.',import.meta.url)),out=process.argv[2]||H+'../scratch/page/atlas-dev.out.html';
+const entry=`import {View} from './view.js';import {createAtlas} from './atlas.js';
+const h=document.getElementById('h'),view=new View(),size=()=>view.size(innerWidth,innerHeight,Math.min(devicePixelRatio,2.5));view.calm=matchMedia('(prefers-reduced-motion: reduce)').matches;size();addEventListener('resize',size);
+const data=JSON.parse(document.getElementById('d').textContent),t0=performance.now(),at=createAtlas(h,{data,view,winner:'evolve_1:191',onpick:i=>{window.picked=i;view.to({...at.place(i.id),h:150,tilt:0},1.2)},onchange:s=>{window.state=s}});
+window.at=at;window.view=view;window.made=performance.now()-t0;at.attach(h);window.__frames=0;if(!location.hash)at.intro();else{at.setCut(1);view.to(at.home(),0)}
+let l=0;const lp=t=>{if(!window.__hold){const dt=Math.min(.05,(t-l)/1e3);l=t;view.step(dt);at.frame({t:t/1e3,dt:view.calm?0:dt});window.__frames++}requestAnimationFrame(lp)};requestAnimationFrame(lp)`;
+fs.writeFileSync(H+'src/.atlas-dev-entry.js',entry);const js=execFileSync('esbuild',[H+'src/.atlas-dev-entry.js','--bundle','--minify-syntax','--format=iife','--target=es2020',`--alias:three=${H}vendor/three/three.module.js`],{maxBuffer:1<<28}).toString();fs.unlinkSync(H+'src/.atlas-dev-entry.js');
+const css=fs.readFileSync(H+'src/sheet.css','utf8').match(/@font-face\{[^}]*Drawing Letter"[^}]*\}/)[0].replace(/FONT\(([^)]+)\)/,(_,f)=>`url(data:font/woff2;base64,${fs.readFileSync(H+'fonts/'+f).toString('base64')})`);
+fs.writeFileSync(out,fs.readFileSync(H+'atlas-dev.html','utf8').replace('/*CSS*/',()=>css).replace('%D%',()=>JSON.stringify(pack(JSON.parse(fs.readFileSync(process.env.ATLAS||H+'data/atlas.json')),console.log))).replace('/*JS*/',()=>js.replace(/<\/script/g,'<\\/script')));console.log(out);

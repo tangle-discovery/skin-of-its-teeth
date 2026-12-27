@@ -1,0 +1,77 @@
+[
+ {
+  "OD_mm": 60.0,
+  "torque_Nm": 59.0625,
+  "Nm_per_kg": 105.1041382043157,
+  "bearing": "our guess: the wide ring carried down; the maker's light one, 27 g, is too weak",
+  "motors": 32,
+  "gear_sets": 51,
+  "best": {
+   "mass_g": 561.9426695187424,
+   "motor_g": 151.4106006077907,
+   "gear_g": 214.338144,
+   "rest_g": 196.19392491095167,
+   "stack_mm": 14.390039549216088,
+   "length_mm": 47.636695299944414,
+   "ratio": 20.357,
+   "module": "0.4/0.6",
+   "motor": "evolve_27:121"
+  },
+  "saves_pct": {
+   "tooth steel": 8.124519280050603,
+   "magnets": 1.714954727810869,
+   "motor iron": 1.0698189099551225,
+   "can, bearings, sensors": 3.491351263269893
+  }
+ },
+ {
+  "OD_mm": 80.0,
+  "torque_Nm": 140.0,
+  "Nm_per_kg": 152.7510109235321,
+  "bearing": "CRBS 608",
+  "motors": 32,
+  "gear_sets": 103,
+  "best": {
+   "mass_g": 916.5242125309709,
+   "motor_g": 252.09135107838603,
+   "gear_g": 389.787477,
+   "rest_g": 274.6453844525849,
+   "stack_mm": 13.03806628637675,
+   "length_mm": 47.10809004533174,
+   "ratio": 22.67,
+   "module": "0.5/0.8",
+   "motor": "evolve_25:90"
+  },
+  "saves_pct": {
+   "tooth steel": 7.708264672902376,
+   "magnets": 1.681816790998314,
+   "motor iron": 1.2428878096299556,
+   "can, bearings, sensors": 2.9965971514724576
+  }
+ },
+ {
+  "OD_mm": 100.0,
+  "torque_Nm": 273.4375,
+  "Nm_per_kg": 191.94744393917458,
+  "bearing": "CRBS 808",
+  "motors": 32,
+  "gear_sets": 133,
+  "best": {
+   "mass_g": 1424.5435854131429,
+   "motor_g": 379.62511461091594,
+   "gear_g": 671.7350520000001,
+   "rest_g": 373.1834188022268,
+   "stack_mm": 12.11224188904881,
+   "length_mm": 48.57477158774255,
+   "ratio": 25.32,
+   "module": "0.5/1",
+   "motor": "evolve_25:90"
+  },
+  "saves_pct": {
+   "tooth steel": 8.678205039055985,
+   "magnets": 1.484317716716288,
+   "motor iron": 1.2946816178248888,
+   "can, bearings, sensors": 2.6196700657214245
+  }
+ }
+]

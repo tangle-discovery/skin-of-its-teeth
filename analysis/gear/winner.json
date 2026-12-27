@@ -1,0 +1,260 @@
+{
+ "design": "v3.2",
+ "note": "mm unless stated. Computed by winner.py. Tooth tolerance ISO 1328 grade 6 (external), 7 (internal).",
+ "ratio_total": 22.670454545454547,
+ "ratio_exact": "(20+85)(22+73)/(20*22)",
+ "requirement": {
+  "torque": 145.0,
+  "shock": 2.0,
+  "duty_scale": 1.0
+ },
+ "pareto_row": {
+  "architecture": "two-stage planetary, stage 1 nested",
+  "ratio": "22.67",
+  "teeth": "s20 p32 r85 / s22 p25 r73",
+  "module_mm": "0.5/0.8",
+  "face_mm": "11.5/9",
+  "planets": "3/5",
+  "mass_g": "342.821",
+  "axial_mm": "39.0",
+  "axial_beside_motor_mm": "22.5",
+  "ring_OD_mm": "66.65",
+  "stage1_OD_mm": "47.647",
+  "nest_radius_mm": "24.0",
+  "eff_fwd": "0.966",
+  "eff_back": "0.965",
+  "backlash_mean_arcmin": "9.923",
+  "backlash_max_arcmin": "14.175",
+  "SH_fatigue": "1.169",
+  "SF_fatigue": "2.83",
+  "SH_peak": "1.51",
+  "SF_peak": "2.05",
+  "bearing_s0": "2.414",
+  "inertia_input_gmm2": "1168.337",
+  "centre_mm": "13.4000/19.4400",
+  "x_sun": "0.5/0.5",
+  "x_planet": "0.3843/0.3925",
+  "x_ring": "0.6967/0.7060",
+  "pin_mm": "8/10",
+  "needle_mm": "2/2",
+  "note": ""
+ },
+ "stage1": {
+  "module_mm": 0.5,
+  "pressure_angle_deg": 20,
+  "helix_deg": 0,
+  "planets": 3,
+  "planet_angles_deg": [
+   0.0,
+   120.0,
+   240.0
+  ],
+  "centre_distance_mm": 13.4,
+  "centre_distance_tol_mm": 0.008,
+  "ratio": 5.25,
+  "working_pressure_angle_deg": {
+   "sun_planet": 24.2667,
+   "planet_ring": 21.6936
+  },
+  "contact_ratio": {
+   "sun_planet": 1.364,
+   "planet_ring": 1.64
+  },
+  "sun": {
+   "teeth": 20,
+   "x": 0.5,
+   "d": 10.0,
+   "d_tip": 11.4157,
+   "d_root": 9.25,
+   "d_base": 9.3969,
+   "face_mm": 12.0,
+   "tooth_thickness_at_d": 0.9674,
+   "thickness_allowance_mm": [
+    -0.012,
+    -0.024
+   ]
+  },
+  "planet": {
+   "teeth": 32,
+   "x": 0.3843,
+   "d": 16.0,
+   "d_tip": 17.3,
+   "d_root": 15.1343,
+   "d_base": 15.0351,
+   "face_mm": 11.5,
+   "bore_mm": 11.0,
+   "tooth_thickness_at_d": 0.9253,
+   "thickness_allowance_mm": [
+    -0.012,
+    -0.024
+   ]
+  },
+  "ring": {
+   "teeth": 85,
+   "x": 0.6967,
+   "d": 42.5,
+   "d_tip": 42.1967,
+   "d_root": 44.4467,
+   "d_base": 39.9369,
+   "face_mm": 11.5,
+   "d_outer": 49.2467,
+   "tooth_thickness_at_d": 0.5318,
+   "thickness_allowance_mm": [
+    -0.015,
+    -0.032
+   ]
+  },
+  "root_fillet": {
+   "external": "trochoid from rack tip radius 0.150 mm",
+   "internal_radius_mm": 0.125
+  },
+  "pin": {
+   "d_mm": 8.0,
+   "bore_mm": 5.6,
+   "length_mm": 16.5,
+   "fit": "pressed 4-12 um into steel carrier 1",
+   "material": "100Cr6 60 HRC (or 18CrNiMo7-6 case hardened), OD superfinished Ra 0.1"
+  },
+  "needles": {
+   "d_mm": 1.5,
+   "length_mm": 9.2,
+   "count_per_planet": 10,
+   "cage": "PEEK or steel K-type cage",
+   "planet_bore_fit": "G6"
+  },
+  "carrier": {
+   "plate_thickness_mm": 2.0,
+   "plate_thickness_in_mass_sum_mm": 2.0,
+   "plate_gap_mm": 12.5,
+   "pillar_used_d_mm": 7.5,
+   "plate_OD_mm": 38.8,
+   "pillars": 3,
+   "pillar_max_round_d_mm": 10.76,
+   "pillar_pitch_radius_mm": 15.28,
+   "side_clearance_planet_mm": 0.5,
+   "material": "18CrNiMo7-6, one piece with sun 2",
+   "pin_lean_um_over_face": 3.8
+  }
+ },
+ "stage2": {
+  "module_mm": 0.8,
+  "pressure_angle_deg": 20,
+  "helix_deg": 0,
+  "planets": 5,
+  "planet_angles_deg": [
+   0.0,
+   72.0,
+   144.0,
+   216.0,
+   288.0
+  ],
+  "centre_distance_mm": 19.44,
+  "centre_distance_tol_mm": 0.008,
+  "ratio": 4.31818,
+  "working_pressure_angle_deg": {
+   "sun_planet": 24.666,
+   "planet_ring": 21.8608
+  },
+  "contact_ratio": {
+   "sun_planet": 1.343,
+   "planet_ring": 1.591
+  },
+  "sun": {
+   "teeth": 22,
+   "x": 0.5,
+   "d": 17.6,
+   "d_tip": 19.8521,
+   "d_root": 16.4,
+   "d_base": 16.5386,
+   "face_mm": 11.0,
+   "tooth_thickness_at_d": 1.5478,
+   "thickness_allowance_mm": [
+    -0.012,
+    -0.024
+   ]
+  },
+  "planet": {
+   "teeth": 25,
+   "x": 0.3925,
+   "d": 20.0,
+   "d_tip": 22.08,
+   "d_root": 18.6279,
+   "d_base": 18.7939,
+   "face_mm": 10.5,
+   "bore_mm": 14.0,
+   "tooth_thickness_at_d": 1.4852,
+   "thickness_allowance_mm": [
+    -0.012,
+    -0.024
+   ]
+  },
+  "ring": {
+   "teeth": 73,
+   "x": 0.706,
+   "d": 58.4,
+   "d_tip": 57.9296,
+   "d_root": 61.5296,
+   "d_base": 54.878,
+   "face_mm": 10.5,
+   "d_outer": 67.1296,
+   "tooth_thickness_at_d": 0.8455,
+   "thickness_allowance_mm": [
+    -0.015,
+    -0.032
+   ]
+  },
+  "root_fillet": {
+   "external": "trochoid from rack tip radius 0.240 mm",
+   "internal_radius_mm": 0.2
+  },
+  "pin": {
+   "d_mm": 10.0,
+   "bore_mm": 7.0,
+   "length_mm": 16.5,
+   "fit": "pressed 8-16 um into the Ti-6Al-4V carrier, pins sorted in two size groups, plus Loctite 648; pins cooled, never pressed in dry",
+   "material": "100Cr6 60 HRC (or 18CrNiMo7-6 case hardened), OD superfinished Ra 0.1"
+  },
+  "needles": {
+   "d_mm": 2.0,
+   "length_mm": 8.2,
+   "count_per_planet": 10,
+   "cage": "PEEK or steel K-type cage",
+   "planet_bore_fit": "G6"
+  },
+  "carrier": {
+   "plate_thickness_mm": 3.0,
+   "plate_thickness_in_mass_sum_mm": 2.5,
+   "plate_gap_mm": 11.5,
+   "pillar_used_d_mm": 6.59,
+   "plate_OD_mm": 52.88,
+   "pillars": 5,
+   "pillar_max_round_d_mm": 6.59,
+   "pillar_pitch_radius_mm": 25.27,
+   "side_clearance_planet_mm": 0.5,
+   "material": "Ti-6Al-4V, annealed",
+   "pin_lean_um_over_face": 9.3
+  }
+ },
+ "materials": {
+  "sun_planet": "18CrNiMo7-6 (or AISI 9310), case carburised and tempered, 60 +/- 2 HRC surface, core >= 30 HRC",
+  "case_depth_mm": {
+   "stage1": "0.10-0.15 (Eht550, our figure)",
+   "stage2": "0.15-0.20 (Eht550, our figure)"
+  },
+  "external_flank_finish": "ground after hardening, Ra 0.4 um, then the grinding fuzz lightly removed; no mirror finish on both faces of a mesh; tip relief 5-8 um, 5 um crown on the planets only, suns straight; stage-2 planet teeth also 8 um thicker per flank at the rear end, rear end marked",
+  "ring": "31CrMoV9, quenched and tempered, gas nitrided 700+ HV, case 0.10-0.15 mm (ring 1), 0.15-0.20 mm (ring 2); teeth run as nitrided, seat and face finished afterwards true to the teeth",
+  "internal_flank_finish": "power skived before nitriding, Ra 0.8 um",
+  "allowables_MPa": {
+   "carburised": "sigma_Hlim 1500, sigma_Flim 500 (ISO 6336-5 MQ)",
+   "nitrided": "sigma_Hlim 1250, sigma_Flim 420 (ISO 6336-5 MQ, from memory)"
+  }
+ },
+ "assembly": {
+  "stage1_carrier": "front plate is one piece with the stage-2 sun; it floats radially, centred by both planet sets",
+  "stage1_sun": "on the rotor shaft",
+  "stage2_carrier": "front plate OD ground g5 to seat the output bearing (80 mm version: IKO CRBS608, 60x76x8); rear plate carried only by the pillars; its flex is in carrier_fe.py",
+  "planet_index": "planets equally spaced, no timing marks needed",
+  "axial_stage1_mm": 16.5,
+  "axial_stage2_to_front_of_output_bearing_mm": 23.0
+ }
+}

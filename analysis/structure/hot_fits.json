@@ -1,0 +1,246 @@
+{
+ "design": "v3.2",
+ "cold_C": -20.0,
+ "hot_C": 90.0,
+ "fits": [
+  {
+   "id": "obrg.out",
+   "seat": "output bearing in housing",
+   "d_mm": 76,
+   "press_um_20C": [
+    55,
+    65
+   ],
+   "press_um_cold": [
+    91.2,
+    101.2
+   ],
+   "press_um_hot": [
+    -8.3,
+    1.7
+   ],
+   "stays_pressed": false,
+   "else_held_by": "loose above about 81 C; still clamped along the axis between the housing shoulder and the lock ring"
+  },
+  {
+   "id": "obrg.in",
+   "seat": "output bearing on carrier 2",
+   "d_mm": 60,
+   "press_um_20C": [
+    5,
+    12
+   ],
+   "press_um_cold": [
+    12.0,
+    19.0
+   ],
+   "press_um_hot": [
+    -7.2,
+    -0.2
+   ],
+   "stays_pressed": false,
+   "else_held_by": "light press to centre it; hot, the output flange holds it, if the carrier face lies below the ring (sheet 4)"
+  },
+  {
+   "id": "cbrg.out",
+   "seat": "carrier 1 bearing in bulkhead",
+   "d_mm": 27,
+   "press_um_20C": [
+    2,
+    10
+   ],
+   "press_um_cold": [
+    14.9,
+    22.9
+   ],
+   "press_um_hot": [
+    -20.5,
+    -12.5
+   ],
+   "stays_pressed": false,
+   "else_held_by": "C3 play; Loctite 641 against creep; a full press would lock the bearing"
+  },
+  {
+   "id": "rbrg.out",
+   "seat": "rear rotor bearing in cover",
+   "d_mm": 15,
+   "press_um_20C": [
+    0,
+    8
+   ],
+   "press_um_cold": [
+    7.1,
+    15.1
+   ],
+   "press_um_hot": [
+    -12.5,
+    -4.5
+   ],
+   "stays_pressed": false,
+   "else_held_by": "Loctite 641; the wave spring takes the play"
+  },
+  {
+   "id": "stage2.pin",
+   "seat": "planet pins in carrier 2",
+   "d_mm": 10,
+   "press_um_20C": [
+    8,
+    16
+   ],
+   "press_um_cold": [
+    6.8,
+    14.8
+   ],
+   "press_um_hot": [
+    10.0,
+    18.0
+   ],
+   "stays_pressed": true,
+   "else_held_by": "retaining compound, rear shoulder; pins sorted in two size groups"
+  },
+  {
+   "id": "dowel.ring2",
+   "seat": "ring 2 dowels in bulkhead",
+   "d_mm": 4.0,
+   "press_um_20C": [
+    0,
+    6
+   ],
+   "press_um_cold": [
+    1.9,
+    7.9
+   ],
+   "press_um_hot": [
+    -3.3,
+    2.7
+   ],
+   "stays_pressed": false,
+   "else_held_by": "10 dowels round the ring keep it central"
+  },
+  {
+   "id": "stage2.ring",
+   "seat": "ring 2 pilot in bulkhead",
+   "d_mm": 65.73,
+   "press_um_20C": [
+    -49,
+    0
+   ],
+   "press_um_cold": [
+    -17.7,
+    31.3
+   ],
+   "press_um_hot": [
+    -103.8,
+    -54.8
+   ],
+   "stays_pressed": false,
+   "else_held_by": "dowels and clamped face hold the centre, not the pilot"
+  },
+  {
+   "id": "stage1.ring",
+   "seat": "ring 1 seat in bulkhead",
+   "d_mm": 49.25,
+   "press_um_20C": [
+    -41,
+    0
+   ],
+   "press_um_cold": [
+    -17.6,
+    23.4
+   ],
+   "press_um_hot": [
+    -82.0,
+    -41.0
+   ],
+   "stays_pressed": false,
+   "else_held_by": "clamped face and countersinks hold the centre; a press would bend the teeth"
+  },
+  {
+   "id": "shaft",
+   "seat": "rotor web on sun shaft",
+   "d_mm": 19.0,
+   "press_um_20C": [
+    22,
+    34
+   ],
+   "press_um_cold": [
+    31.0,
+    43.0
+   ],
+   "press_um_hot": [
+    6.2,
+    18.2
+   ],
+   "stays_pressed": true,
+   "else_held_by": "shrunk on, web at 130 C; three dowels carry the torque in any case"
+  }
+ ],
+ "output_bearing_play": {
+  "share_of_outer_press": [
+   0.18,
+   0.27
+  ],
+  "share_of_inner_press": [
+   0.25,
+   0.58
+  ],
+  "closes_um_20C": [
+   11,
+   24
+  ],
+  "closes_um_cold": [
+   20,
+   38
+  ],
+  "closes_um_hot": [
+   0,
+   0
+  ],
+  "play_on_arrival_um": [
+   10,
+   15
+  ],
+  "left_um_20C": [
+   -14,
+   4
+  ],
+  "left_um_cold": [
+   -28,
+   -5
+  ],
+  "left_um_hot": [
+   10,
+   15
+  ],
+  "drag_Nm_at_tightest": 4.9,
+  "drag_Nm_at_tightest_20C": 2.5,
+  "drag_Nm_if_bearing_starts_with_zero_play": [
+   1.5,
+   6.7
+  ],
+  "outer_ring_loose_above_C": 81,
+  "outer_ring_can_shift_um_on_radius_hot": 4.2,
+  "inner_ring_can_sit_off_centre_um_on_radius_20C": 0,
+  "rollers_in_drawing": 48,
+  "note": "Hand formula, nothing measured. Drag assumes rolling friction 0.01 and rigid rollers. The maker’s play table for this bearing could not be opened; C1 is one of its play classes (search excerpt); 10 to 15 um is what we accept on arrival, not a maker’s figure; a bearing with up to 20 needs the outer seat at its tight end. Left: minus means the rollers are squeezed."
+ },
+ "output_bearing_clamp": {
+  "spanner_Nm": 60.0,
+  "clamp_cold_N": 4870.0,
+  "housing_C": 91.0,
+  "width_growth_um": 6.8,
+  "clamp_hot_N": [
+   0.0,
+   4680.0
+  ],
+  "side_load_held_by_friction_hot_N": [
+   0.0,
+   1400.0
+  ],
+  "peak_side_load_N": 2000.0,
+  "holds_centre_at_peak_side_load": false,
+  "best_case_holds": false,
+  "note": "Hand formula. Friction 0.15 and the spanner torque are assumed. Low figure: the lock ring cannot twist; high: it twists freely. The truth lies between; not solved."
+ },
+ "src": "computed by hand formula; fit bands are the designer’s choice; minus means play. Steel in steel seats and the stator (stator_fit_fe.json) are not listed. Carrier 2 is Ti-6Al-4V, 8.6 millionths per kelvin (from memory); the inner ring is pressed on because titanium grows less than steel"
+}

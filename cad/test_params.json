@@ -1,0 +1,35 @@
+{
+ "design": "v3.1",
+ "cases": {
+  "stage 1 module x1.1": {
+   "ok": false,
+   "invalid": [
+    "housing"
+   ],
+   "mass_g": 985.6,
+   "length_mm": 56.22,
+   "diameter_mm": 80.0,
+   "problems": [
+    "ring 1 screw heads do not clear its body: gear.stages[0].rim_mm at most 0.26",
+    "ring 1 screw flange runs under the end windings",
+    "ring 1 to rotor radial clearance -1.02 mm < 0.4"
+   ]
+  },
+  "stage 2 module x1.1": {
+   "ok": false,
+   "error": "RuntimeError('fuse lost material: 20999.8 mm3 became 424.8')",
+   "where": "if not ok(q, lo(r, [t]), hi(r, [t])): raise RuntimeError(f'{what} lost material: {r.volume:.1f} mm3 became {q.volume:.1f}')"
+  },
+  "stack length x0.9": {
+   "ok": false,
+   "invalid": [
+    "housing"
+   ],
+   "mass_g": 947.0,
+   "length_mm": 56.22,
+   "diameter_mm": 80.0,
+   "problems": []
+  }
+ },
+ "note": "Not passed. Three of 17 cases run, on v3.1 before the countersinks of the housing were cured, all failed. A second run on v3.2 was stopped at 04:18 UTC on 24 December, before any case had finished, to free the processors. So it is not known whether the cured housing makes these cases pass, and 14 cases, the design itself among them, were never run here. As designed, every STEP file passes the same validity test: validity.json"
+}

@@ -1,0 +1,78 @@
+group,what,value,unit,kind,note,file
+whole,outside diameter,80.0,mm,chosen,the limit was 80,design.json
+whole,length,56.22,mm,computed,the limit was 70,cad/out/masses.json
+whole,weight,997.2,g,computed,without motor drive and the 24 screws to the leg (71 g),cad/out/masses.json
+whole,"weight of housing, carriers and covers",194.9,g,computed,,cad/out/masses.json
+whole,weight of sensors and cables,22.1,g,computed,,cad/out/masses.json
+whole,weight of the motor,263.6,g,computed,,cad/out/masses.json
+whole,weight of the gears,365.9,g,computed,,cad/out/masses.json
+whole,weight of screws and dowels,17.5,g,computed,,cad/out/masses.json
+whole,weight of the bearings,123.2,g,computed,,cad/out/masses.json
+whole,weight of grease and glue,9.9,g,computed,,cad/out/masses.json
+load,"peak torque, at our worst error",140.5,N·m,computed,solver x 0.83,analysis/thermal/duty.json
+load,"peak torque, at our usual error",147.2,N·m,computed,solver x 0.87,analysis/thermal/duty.json
+load,hardest landing,290,N·m,assumed,twice the peak,design.json
+load,side load on the output,2000,N,assumed,,design.json
+load,tilting load on the output,60,N·m,assumed,,design.json
+load,time at 145 N·m after a walk,14.4,s,computed,until the winding is at 155 °C,analysis/thermal/duty.json
+load,time at 145 N·m after squats,7.2,s,computed,until the winding is at 155 °C,analysis/thermal/duty.json
+load,time at 145 N·m after a run,4.2,s,computed,until the winding is at 155 °C,analysis/thermal/duty.json
+load,"full torque up to, cool, 48 V",6.2,rad/s,computed,,analysis/em/delivered.json
+load,"full torque up to, hot, 39 V",4.5,rad/s,computed,,analysis/em/delivered.json
+motor,teeth and coils,36,,chosen,,design.json
+motor,magnet poles,34,,chosen,and as many side magnets,design.json
+motor,"bore of the stator, radius",29.558,mm,chosen,,design.json
+motor,"outside of the stator, radius",38.217,mm,chosen,,design.json
+motor,air gap,0.353,mm,chosen,,design.json
+motor,magnet thickness,2.358,mm,chosen,middle,design.json
+motor,rotor ring thickness,1.026,mm,chosen,,design.json
+motor,tooth width,2.321,mm,chosen,,design.json
+motor,yoke thickness,1.241,mm,chosen,,design.json
+motor,slot opening,2.16,mm,chosen,,design.json
+motor,tooth tip height,0.505,mm,chosen,,design.json
+motor,tooth tip slope,0.466,mm,chosen,,design.json
+motor,length of the iron,14.1,mm,chosen,,design.json
+motor,share of the pole covered by the main magnet,0.668,,chosen,,design.json
+motor,copper in the slot,0.485,,assumed,nobody has wound it,design.json
+motor,magnets,N48UH,,chosen,grade,design.json
+motor,iron of the teeth,"49 % cobalt-iron, 0.2 mm sheet",,chosen,,parts.csv
+motor,iron of the rotor ring,"49 % cobalt-iron, turned from bar",,chosen,,parts.csv
+motor,winding,"7 turns of 5 wires, 0.45 mm",,chosen,,analysis/em/drive.json
+gears 1,sun,20,teeth,chosen,,design.json
+gears 1,planets,32,teeth,chosen,,design.json
+gears 1,ring,85,teeth,chosen,,design.json
+gears 1,number of planets,3,,chosen,,design.json
+gears 1,module,0.5,mm,chosen,,design.json
+gears 1,face width,11.5,mm,chosen,,design.json
+gears 1,centre distance,13.4,mm,chosen,,design.json
+gears 1,profile shift of the sun,0.5,,chosen,,design.json
+gears 1,profile shift of the planets,0.3843,,chosen,,design.json
+gears 1,profile shift of the ring,0.6967,,chosen,,design.json
+gears 1,wall of the ring outside its tooth roots,2.4,mm,chosen,,design.json
+gears 1,ratio,5.25,to 1,computed,1 + ring / sun,design.json
+gears 2,sun,22,teeth,chosen,,design.json
+gears 2,planets,25,teeth,chosen,,design.json
+gears 2,ring,73,teeth,chosen,,design.json
+gears 2,number of planets,5,,chosen,,design.json
+gears 2,module,0.8,mm,chosen,,design.json
+gears 2,face width,10.5,mm,chosen,,design.json
+gears 2,centre distance,19.44,mm,chosen,,design.json
+gears 2,profile shift of the sun,0.5,,chosen,,design.json
+gears 2,profile shift of the planets,0.3925,,chosen,,design.json
+gears 2,profile shift of the ring,0.706,,chosen,,design.json
+gears 2,wall of the ring outside its tooth roots,2.8,mm,chosen,,design.json
+gears 2,ratio,4.3182,to 1,computed,1 + ring / sun,design.json
+gears,whole ratio,22.6705,to 1,computed,,design.json
+gears 2,crown on the planets,5,µm,chosen,"on the sheets, not in the solids",cad/out/drawings
+gears 2,taper on the planets,8,µm,chosen,"thicker at the motor side; on the sheets, not in the solids",design.json
+bearings,"output, crossed rollers, IKO CRBS 608 V UU C1",60 x 76 x 8,mm,bought,,parts.csv
+bearings,"rotor, rear, SKF W 61700",10 x 15 x 3,mm,bought,,parts.csv
+bearings,"rotor, front, SKF 618/8",8 x 16 x 4,mm,bought,,parts.csv
+bearings,"first carrier, SKF W 61704",20 x 27 x 4,mm,bought,,parts.csv
+fits,"output bearing in the housing, press on diameter",55 to 65,µm,chosen,,design.json
+fits,"output bearing on the carrier, press on diameter",5 to 12,µm,chosen,,design.json
+fits,"output bearing, play before fitting",10 to 15,µm,chosen,,design.json
+fits,"stator in the housing, press on diameter",125 to 145,µm,chosen,housing bored to the measured stator,cad/NOTES.md
+fits,"planet pins in the output carrier, press on diameter",8 to 16,µm,chosen,,cad/NOTES.md
+joints,screws to the thigh,"14, shoulder 4 mm, M3",,chosen,radial,parts.csv
+joints,screws to the shank,"10, shoulder 6 mm, M5",,chosen,along the axis,parts.csv

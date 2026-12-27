@@ -1,0 +1,120 @@
+{
+ "sharing": [
+  {
+   "planets": 3,
+   "wall_mm": 2.8,
+   "ring": "rigid",
+   "torque_Nm": 145,
+   "worst_planet_median": 1.0,
+   "worst_planet_1_in_20": 1.0,
+   "idle_planets_pct": 0.0
+  },
+  {
+   "planets": 3,
+   "wall_mm": 2.8,
+   "ring": "bends",
+   "torque_Nm": 145,
+   "worst_planet_median": 1.0,
+   "worst_planet_1_in_20": 1.0,
+   "idle_planets_pct": 0.0
+  },
+  {
+   "planets": 5,
+   "wall_mm": 2.8,
+   "ring": "rigid",
+   "torque_Nm": 145,
+   "worst_planet_median": 1.11,
+   "worst_planet_1_in_20": 1.24,
+   "idle_planets_pct": 0.0
+  },
+  {
+   "planets": 5,
+   "wall_mm": 2.8,
+   "ring": "bends",
+   "torque_Nm": 145,
+   "worst_planet_median": 1.01,
+   "worst_planet_1_in_20": 1.02,
+   "idle_planets_pct": 0.0
+  },
+  {
+   "planets": 5,
+   "wall_mm": 6.0,
+   "ring": "bends",
+   "torque_Nm": 145,
+   "worst_planet_median": 1.05,
+   "worst_planet_1_in_20": 1.1,
+   "idle_planets_pct": 0.0
+  },
+  {
+   "planets": 3,
+   "wall_mm": 2.8,
+   "ring": "rigid",
+   "torque_Nm": 45,
+   "worst_planet_median": 1.0,
+   "worst_planet_1_in_20": 1.0,
+   "idle_planets_pct": 0.0
+  },
+  {
+   "planets": 3,
+   "wall_mm": 2.8,
+   "ring": "bends",
+   "torque_Nm": 45,
+   "worst_planet_median": 1.0,
+   "worst_planet_1_in_20": 1.0,
+   "idle_planets_pct": 0.0
+  },
+  {
+   "planets": 5,
+   "wall_mm": 2.8,
+   "ring": "rigid",
+   "torque_Nm": 45,
+   "worst_planet_median": 1.37,
+   "worst_planet_1_in_20": 1.79,
+   "idle_planets_pct": 0.7
+  },
+  {
+   "planets": 5,
+   "wall_mm": 2.8,
+   "ring": "bends",
+   "torque_Nm": 45,
+   "worst_planet_median": 1.03,
+   "worst_planet_1_in_20": 1.07,
+   "idle_planets_pct": 0.0
+  },
+  {
+   "planets": 5,
+   "wall_mm": 6.0,
+   "ring": "bends",
+   "torque_Nm": 45,
+   "worst_planet_median": 1.15,
+   "worst_planet_1_in_20": 1.33,
+   "idle_planets_pct": 0.0
+  }
+ ],
+ "swing_MPa": [
+  {
+   "ring": "Black Hawk main gearbox, fillet gages (NASA TP-2698)",
+   "planets": 5,
+   "high": 400,
+   "low": -280,
+   "handbook": 330,
+   "swing_over_handbook": 2.06
+  },
+  {
+   "ring": "Black Hawk, root gages",
+   "planets": 5,
+   "high": 320,
+   "low": -480,
+   "handbook": 330,
+   "swing_over_handbook": 2.42
+  },
+  {
+   "ring": "our ring 2, 2.8 mm wall, 145 N.m",
+   "planets": 5,
+   "high": 499,
+   "low": -1042,
+   "handbook": 716,
+   "swing_over_handbook": 2.15
+  }
+ ]
+}

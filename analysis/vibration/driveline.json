@@ -1,0 +1,133 @@
+{
+ "src": "computed; crown, lead and position errors assumed",
+ "J_knee_kg_m2": 0.02693230417389365,
+ "J_rotor_only": 0.026440881029666127,
+ "inertias": {
+  "rotor": 5.14464564151568e-05,
+  "carrier1": 1.4971653024778484e-05,
+  "planet1": 4.962338641221033e-07,
+  "mp1": 0.011683391958127428,
+  "planet2": 1.0171336286076049e-06,
+  "mp2": 0.01516003608582102,
+  "ring2": 6.398422945083941e-05,
+  "carrier2": 7.547184952902881e-05
+ },
+ "fixed_side": [
+  {
+   "h_mm": 0.8,
+   "nodes": 1179,
+   "K_Nm_per_rad": 1631626
+  },
+  {
+   "h_mm": 0.4,
+   "nodes": 4159,
+   "K_Nm_per_rad": 1628848
+  }
+ ],
+ "parts_secant_Nm_per_rad": {
+  "5.0": {
+   "stage 2 teeth, needles, rim": 149927,
+   "stage 1 teeth, needles, rim": 597768,
+   "housing side": 1628848,
+   "rotor_shaft": 2631799,
+   "rotor_web": 20374923,
+   "carrier1_to_sun2": 807312,
+   "carrier2": 890000,
+   "carrier1": 11188017
+  },
+  "40.0": {
+   "stage 2 teeth, needles, rim": 244787,
+   "stage 1 teeth, needles, rim": 884962,
+   "housing side": 1628848,
+   "rotor_shaft": 2631799,
+   "rotor_web": 20374923,
+   "carrier1_to_sun2": 807312,
+   "carrier2": 890000,
+   "carrier1": 11188017
+  },
+  "145.0": {
+   "stage 2 teeth, needles, rim": 290590,
+   "stage 1 teeth, needles, rim": 993193,
+   "housing side": 1628848,
+   "rotor_shaft": 2631799,
+   "rotor_web": 20374923,
+   "carrier1_to_sun2": 807312,
+   "carrier2": 890000,
+   "carrier1": 11188017
+  }
+ },
+ "curve": [
+  {
+   "T_Nm": 1.0,
+   "K_median": 60173,
+   "K_p10": 60173,
+   "K_p90": 62662,
+   "Hz_leg_fixed": 237.9,
+   "Hz_p10": 237.9,
+   "Hz_p90": 242.8
+  },
+  {
+   "T_Nm": 2.0,
+   "K_median": 68833,
+   "K_p10": 68833,
+   "K_p90": 73949,
+   "Hz_leg_fixed": 254.4,
+   "Hz_p10": 254.4,
+   "Hz_p90": 263.7
+  },
+  {
+   "T_Nm": 5.0,
+   "K_median": 81103,
+   "K_p10": 81103,
+   "K_p90": 87355,
+   "Hz_leg_fixed": 276.2,
+   "Hz_p10": 276.2,
+   "Hz_p90": 286.6
+  },
+  {
+   "T_Nm": 10.0,
+   "K_median": 94648,
+   "K_p10": 89808,
+   "K_p90": 97197,
+   "Hz_leg_fixed": 298.4,
+   "Hz_p10": 290.6,
+   "Hz_p90": 302.3
+  },
+  {
+   "T_Nm": 20.0,
+   "K_median": 102914,
+   "K_p10": 95881,
+   "K_p90": 120013,
+   "Hz_leg_fixed": 311.1,
+   "Hz_p10": 300.3,
+   "Hz_p90": 336.0
+  },
+  {
+   "T_Nm": 40.0,
+   "K_median": 124936,
+   "K_p10": 101004,
+   "K_p90": 127458,
+   "Hz_leg_fixed": 342.8,
+   "Hz_p10": 308.2,
+   "Hz_p90": 346.2
+  },
+  {
+   "T_Nm": 80.0,
+   "K_median": 130384,
+   "K_p10": 127957,
+   "K_p90": 130596,
+   "Hz_leg_fixed": 350.2,
+   "Hz_p10": 346.9,
+   "Hz_p90": 350.5
+  },
+  {
+   "T_Nm": 145.0,
+   "K_median": 131986,
+   "K_p10": 131403,
+   "K_p90": 132137,
+   "Hz_leg_fixed": 352.3,
+   "Hz_p10": 351.5,
+   "Hz_p90": 352.5
+  }
+ ]
+}

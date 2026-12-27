@@ -1,0 +1,85 @@
+{
+ "design": "v3.2",
+ "items": [
+  {
+   "number": "140",
+   "unit": "N·m",
+   "title": "Peak torque, if our worst error is the true one",
+   "text": "At the same heat in the copper, our field model promises 4 to 19% more torque than eight bought motors gave at four times rated current. We take 13% off the headline (147 N·m) and size the motor so that taking 17% off still leaves 140.",
+   "src": "validation/errors.json, analysis/thermal/duty.json",
+   "status": "open"
+  },
+  {
+   "number": "14",
+   "unit": "s",
+   "title": "How long the peak lasts",
+   "text": "145 N·m from a machine already warm from walking, until the winding reaches 155 °C. After squatting it is 7 s, after running 4 s. Then it must rest.",
+   "src": "analysis/thermal/duty.json",
+   "status": "open"
+  },
+  {
+   "number": "1.5",
+   "unit": "K/W",
+   "title": "It leans on the thigh for cooling",
+   "text": "We assume the thigh carries heat away at 1.5 K/W. A maker of an 85 mm motor prints 1.1 for it on an aluminium plate and 2.4 held by its flange alone. On a poor mount, 2.5 K/W, squatting goes from 77 °C to 117 °C and running from 99 °C to 160 °C. At 4.2, our guess for the bare can in air, squatting without rest cooks it.",
+   "src": "analysis/thermal/duty.json, assumed mount",
+   "status": "open"
+  },
+  {
+   "number": ">200",
+   "unit": "°C",
+   "title": "Squatting without rest, carrying 30 kg",
+   "text": "It fails this. The limit is 155 °C. It needs pauses, water, or a bigger motor.",
+   "src": "analysis/thermal/duty.json",
+   "status": "open"
+  },
+  {
+   "number": "4.5",
+   "unit": "rad/s",
+   "title": "Full torque only when slow, hot and on a low battery",
+   "text": "Cool and on 48 V, full torque lasts to 6.2 rad/s. We first published 8.5: our sum for the winding's inductance leaves out the coil ends, and on 21 bought motors the truth was 1.8 times ours. Running still asks for less than it gives, by 1.3 times with every error against us.",
+   "src": "analysis/em/delivered.json, validation/errors.json",
+   "status": "open"
+  },
+  {
+   "number": "54",
+   "unit": "mN·m",
+   "title": "Roughness from uneven magnets",
+   "text": "With every magnet perfect the motor cogs by 0.6 mN·m. Let their strength spread by 1% and one motor in twenty is rougher than this. Our cogging values for bought maxon motors were 24 to 76% too low, so expect worse.",
+   "src": "tolerances/result.json, validation/errors.json",
+   "status": "open"
+  },
+  {
+   "number": "290",
+   "unit": "N·m",
+   "title": "The hardest landing it is built for",
+   "text": "We assumed twice the peak. On our pessimistic load factor the second sun gear dents just before that, at 286 N·m; on the honest one at 329. Our sums say that covers a trip at walking speed and a 10 cm drop onto a rubber sole. A foot that catches in a run gives 188 on a leg of ordinary tubes and 355 on a very stiff one. At the limit or beyond it are 10 cm onto a bare metal foot (254 to 383) and, far worse, a hard end stop in the leg: nothing gives but the gears, 577 at running speed. The leg needs a rubber stop. Nobody we found has measured a real fall.",
+   "src": "frontier/legs_calc.json, frontier/edge/RESULT-4.md; leg tubes assumed",
+   "status": "open"
+  },
+  {
+   "number": "1.1",
+   "unit": "million strides",
+   "title": "How long the small teeth last, at the worst rate anyone has measured",
+   "text": "We want 10 million. NASA rocked test gears in space grease and they wore 600 times faster than in oil. At that rate the first sun gear loses its hard skin after about 340 hours of walking; at the oiled rate it loses almost nothing. Nobody has measured teeth this small in grease, going back and forth. Our strength sums assume no wear.",
+   "src": "frontier/gear_wear.json, NASA TM-2017-219405",
+   "status": "open"
+  },
+  {
+   "number": "0.17",
+   "unit": "degrees",
+   "title": "The sway it must not make",
+   "text": "A robot standing still that trembles by less than this at the knee never rolls its bearings off their own footprints, and slowly dents them. Its controller must hold truly still, or shift its weight by half a degree now and then. The remedy is our guess.",
+   "src": "frontier/gear_dither.json",
+   "status": "open"
+  },
+  {
+   "number": "0",
+   "unit": "built",
+   "title": "Nobody has made one",
+   "text": "No part of this machine exists. Every number is computed, published by somebody else, or assumed. Prices and assembly times are guesses.",
+   "src": "README.md",
+   "status": "open"
+  }
+ ]
+}

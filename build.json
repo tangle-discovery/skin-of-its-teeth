@@ -1,0 +1,489 @@
+{
+ "design": "v3.2",
+ "pull_force": {
+  "design": "v3.1",
+  "side_N_at_worst_offset": 27.683942018904357,
+  "side_N_touching": 160.2037956175941,
+  "axial_N": 217.36822100267855,
+  "matches_this_design": false,
+  "src": "tolerances/result.json"
+ },
+ "total_minutes": 1915,
+ "hands_on_minutes": 1190,
+ "critical_path": [
+  "rjoin",
+  "mag",
+  "tap",
+  "bal",
+  "stator",
+  "pot",
+  "ring1",
+  "car1in",
+  "ring2",
+  "rotorin",
+  "close",
+  "blue",
+  "car2in",
+  "test"
+ ],
+ "note": "minutes = hands-on work, wait = cure or cool. Steps with no shared \"after\" can run in parallel.",
+ "fixture": {
+  "name": "Rotor guide",
+  "mandrel_mm": 6.0,
+  "span_mm": 56.2,
+  "src": "mandrel stiffness: cad/NOTES.md"
+ },
+ "steps": [
+  {
+   "id": "bearcheck",
+   "name": "Check that the output bearing still turns",
+   "text": "Before any gear or coil goes in. Warm the output bearing to about 90 C, not more, it is greased and sealed. Drop it on the bare carrier 2. The front face of the carrier must lie 0.02 to 0.04 mm below the ring, or the flange clamps the carrier and not the ring. Clamp it with the output flange, screws greased. It stays on from here. Warm the front rim of the housing to about 90 C, seat the bearing against its shoulder, screw in the lock ring, let it cool. Turn the output by hand with a torque wrench: more than 4 N·m, stop, because a knee that is hard to push back is no use. This is for a room at 20 C: in frost the housing squeezes the bearing harder, and 4 becomes 6 or 7 (computed). Then warm the rim and take the module out again.",
+   "parts": [
+    "stage2.carrier",
+    "obrg",
+    "output",
+    "lock"
+   ],
+   "after": [],
+   "minutes": 45,
+   "wait_minutes": 40,
+   "start": 0,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": false
+  },
+  {
+   "id": "wind",
+   "name": "Wind and fit the coils",
+   "text": "On the bench, both ends open: once the stack is in the housing the bulkhead hides its front. Line the slots. Wind 36 coils straight onto the teeth, passing the wire through the slot openings from the bore. Join the star point and check each phase for resistance and insulation.",
+   "parts": [
+    "coil",
+    "insul"
+   ],
+   "after": [],
+   "minutes": 150,
+   "wait_minutes": 0,
+   "start": 0,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": false
+  },
+  {
+   "id": "rjoin",
+   "name": "Join sun shaft, web and ring",
+   "text": "Heat the web to 130 C and drop it on the sun shaft, drill and fit three joint-line dowels, bond the rotor ring, turn it true on the bearing seats.",
+   "parts": [
+    "stage1.sun",
+    "shaft",
+    "rotor",
+    "dowel.web"
+   ],
+   "after": [],
+   "minutes": 60,
+   "wait_minutes": 120,
+   "start": 0,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": true
+  },
+  {
+   "id": "mag",
+   "name": "Bond the magnets",
+   "text": "Main magnets first, in a pitch jig, then the side magnets under a clamp ring: they push outward until the epoxy cures. Fill the 0.04 mm slits between the magnets with epoxy, no voids, and without glass beads, which do not fit in: empty slits leave the ring so soft that it would touch the stator while running. 68 magnets. Check polarity with a viewer film. Cure at 80 C, not at room temperature: warm magnets shrink across, and glue that set cold is torn in the slits (computed).",
+   "parts": [
+    "magN",
+    "magS",
+    "magX",
+    "glue"
+   ],
+   "after": [
+    "rjoin"
+   ],
+   "minutes": 180,
+   "wait_minutes": 480,
+   "start": 180,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": true
+  },
+  {
+   "id": "tap",
+   "name": "Tap test of the rotor",
+   "text": "Hang the finished rotor (shaft and magnets on, no bearings) on a thread through the shaft. Tap the rim lightly, on the radius, at several places, with something small and not magnetic. Record it and look at the spectrum. PASS: no note below 2,000 Hz (the web’s own notes near 2,230 and 2,300 Hz are always there). FAIL: any note below 2,000 Hz; empty slits ring near 1,250 Hz. Then heat the rotor once to 100 C, let it cool and tap it again. The notes must be the same. Computed, not measured: analysis/vibration/tap_rotor.py.",
+   "parts": [
+    "magN",
+    "magS",
+    "magX",
+    "rotor",
+    "shaft",
+    "stage1.sun"
+   ],
+   "after": [
+    "mag"
+   ],
+   "minutes": 20,
+   "wait_minutes": 90,
+   "start": 840,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": true
+  },
+  {
+   "id": "bal",
+   "name": "Finish the rotor",
+   "text": "Grind the magnet face, then seal it: grinding takes the nickel off. One thin coat of epoxy, 0.01 to 0.02 mm, cured at 80 C. Bond the encoder ring, press the front bearing on the shaft, balance.",
+   "parts": [
+    "ring.rotor",
+    "rbrg2.in"
+   ],
+   "after": [
+    "tap"
+   ],
+   "minutes": 75,
+   "wait_minutes": 90,
+   "start": 950,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": true
+  },
+  {
+   "id": "stator",
+   "name": "Shrink the wound stator into the housing",
+   "text": "First spin the wound stator with its own rotor in a dummy ring, on the same mandrel that later guides the rotor in: once it is shrunk and potted in the housing it does not come out again. Measure the stack and check that the housing is bored 0.125 to 0.145 mm smaller. Heat the housing to about 157 C, turn the three notches to the teeth on the front stop, drop the stack in one move until it stands on the stop, let it cool. If it sticks, heat again; never press. The stop teeth carry the motor torque even if the fit were lost.",
+   "parts": [
+    "housing",
+    "plate",
+    "stator",
+    "wire.phase"
+   ],
+   "after": [
+    "wind",
+    "bearcheck",
+    "bal"
+   ],
+   "minutes": 60,
+   "wait_minutes": 30,
+   "start": 1115,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": true
+  },
+  {
+   "id": "pot",
+   "name": "Pot the stator",
+   "text": "Vacuum pot against a released steel plug in the bore. Fill the slots and the rear end turns without voids: they stiffen the can against its oval note. Cure at 120 C at most, or the shrink fit lets go. Do not grind the bore afterwards: grinding smears the sheets together and adds loss. Check insulation again.",
+   "parts": [
+    "potting"
+   ],
+   "after": [
+    "stator"
+   ],
+   "minutes": 60,
+   "wait_minutes": 360,
+   "start": 1205,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": true
+  },
+  {
+   "id": "ringcheck",
+   "name": "Check both ring gears",
+   "text": "Screw each ring to a flat, round master seat. Lead slope 7 µm at most over the face, both flanks, on eight teeth; roundness 15 µm at most at the pitch circle; case depth from the coupon of the same furnace load. A ring that fails is not used.",
+   "parts": [
+    "stage1.ring",
+    "stage2.ring"
+   ],
+   "after": [],
+   "minutes": 60,
+   "wait_minutes": 0,
+   "start": 0,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": false
+  },
+  {
+   "id": "ring1",
+   "name": "Bolt ring gear 1 to the bulkhead",
+   "text": "From the rear, through the stator bore. Check runout on the pitch circle.",
+   "parts": [
+    "stage1.ring",
+    "screw.ring1"
+   ],
+   "after": [
+    "pot",
+    "ringcheck"
+   ],
+   "minutes": 15,
+   "wait_minutes": 0,
+   "start": 1625,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": true
+  },
+  {
+   "id": "car1",
+   "name": "Build carrier 1",
+   "text": "Slide each planet with its needles and washers in from the side, push the pin through. Press the carrier bearing on over sun 2. Grease.",
+   "parts": [
+    "stage1.carrier",
+    "stage2.sun",
+    "stage1.planet",
+    "stage1.pin",
+    "stage1.needles",
+    "stage1.washer",
+    "cbrg",
+    "wave"
+   ],
+   "after": [],
+   "minutes": 45,
+   "wait_minutes": 60,
+   "start": 0,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": false
+  },
+  {
+   "id": "car1in",
+   "name": "Fit carrier 1 from the rear",
+   "text": "Turn it to mesh with ring 1 until its bearing seats in the bulkhead.",
+   "parts": [
+    "grease"
+   ],
+   "after": [
+    "ring1",
+    "car1"
+   ],
+   "minutes": 10,
+   "wait_minutes": 0,
+   "start": 1640,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": true
+  },
+  {
+   "id": "gauge",
+   "name": "Gauge ring gear 2",
+   "text": "Bond four shear gauges on the neck, wire the bridge, seal it, calibrate against a torque arm. Hold the load for ten minutes, both ways. After unloading, a zero that stays on the side of the load means friction or too much sealing; a zero on the other side means that a gauge is slipping: replace it.",
+   "parts": [
+    "gauge"
+   ],
+   "after": [
+    "ringcheck"
+   ],
+   "minutes": 120,
+   "wait_minutes": 720,
+   "start": 60,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": false
+  },
+  {
+   "id": "ring2",
+   "name": "Bolt ring gear 2 to the bulkhead",
+   "text": "From the front. The 10 dowels, already pressed in its rear face, enter the reamed holes with a light push. Lead the gauge wires out through the hole between two thigh pads, along the channel outside the housing and in again at the rear; seal the hole. Tighten 20 M3 screws in a star pattern; faces must be free of oil.",
+   "parts": [
+    "stage2.ring",
+    "screw.ring2",
+    "dowel.ring2"
+   ],
+   "after": [
+    "gauge",
+    "pot",
+    "car1in"
+   ],
+   "minutes": 25,
+   "wait_minutes": 0,
+   "start": 1650,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": true
+  },
+  {
+   "id": "cover",
+   "name": "Build the rear cover",
+   "text": "Drop the board over the three bearing fingers, screw it down, press the rear bearing ring in, join the cables.",
+   "parts": [
+    "cover",
+    "encoder",
+    "screw.pcb",
+    "rbrg",
+    "wire.signal"
+   ],
+   "after": [],
+   "minutes": 25,
+   "wait_minutes": 0,
+   "start": 0,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": false
+  },
+  {
+   "id": "rotorin",
+   "name": "Guide the rotor in",
+   "text": "The magnets pull hard: about 217 N along the axis, up to 160 N sideways (computed for v3.1). Plug the output-bearing bore from the front; the plug holds a 6 mm ground mandrel on the machine axis, passing through carrier 1. A plate on the rear face carries the other end and a jacking screw. Slide the hollow sun over the mandrel and let the screw lower the rotor. Turn it by hand as sun 1 meets the planets. The rotor cannot touch the stator while the mandrel is in.",
+   "parts": [
+    "magN",
+    "magS",
+    "magX",
+    "rotor",
+    "shaft",
+    "stage1.sun",
+    "ring.rotor",
+    "rbrg2"
+   ],
+   "after": [
+    "bal",
+    "ring2",
+    "car1in"
+   ],
+   "minutes": 20,
+   "wait_minutes": 0,
+   "start": 1675,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": true
+  },
+  {
+   "id": "close",
+   "name": "Fit the rear cover",
+   "text": "Slide the rear bearing onto the shaft while the mandrel still holds it, fit six M2 screws from the side. Only then draw the mandrel out to the front.",
+   "parts": [
+    "cover",
+    "screw.cover"
+   ],
+   "after": [
+    "rotorin",
+    "cover"
+   ],
+   "minutes": 10,
+   "wait_minutes": 0,
+   "start": 1695,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": true
+  },
+  {
+   "id": "car2",
+   "name": "Build the output module",
+   "text": "Take the output flange off, leave the bearing on. Sort the pins to their holes. Set planets, needles and washers in from the side. Lay the carrier front side up, so that the bearing stays on its shoulder, and warm it to 90 C, not more. Cool each pin in liquid nitrogen. Together that gives 0.008 to 0.016 mm of room (computed); without the warm carrier only 0.0025 at the tight end. Put the retaining compound in the holes, not on the pin, and slide the pin in at once. Never press it in dry: steel seizes in titanium. All five dots face the motor. A planet put in backwards is worse than no taper: check before the pins go in. Then bond in the output-angle tube, fit the output flange again, screws greased. The bearing is already on: the planets go in behind it and the pins through its bore.",
+   "parts": [
+    "stage2.carrier",
+    "stage2.planet",
+    "stage2.pin",
+    "stage2.needles",
+    "stage2.washer",
+    "tube",
+    "obrg",
+    "output",
+    "screw.output"
+   ],
+   "after": [
+    "bearcheck"
+   ],
+   "minutes": 60,
+   "wait_minutes": 60,
+   "start": 85,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": false
+  },
+  {
+   "id": "blue",
+   "name": "Check that no planet is in backwards",
+   "text": "Fit the output module once without grease, as in the next step, with blue paste on the second sun. Turn the knee by hand against about 5 N·m. Warm the rim to about 90 C, take the module out and look at the sun from the front. The mark must sit 1.5 to 2.5 mm off the middle TOWARDS the motor. On the other side: a planet is in backwards. The size of the mark proves nothing. Clean off the paste. Computed, not measured: frontier/gear_pattern.py.",
+   "parts": [
+    "stage2.sun",
+    "stage2.planet",
+    "stage2.ring",
+    "stage2.carrier",
+    "obrg",
+    "output"
+   ],
+   "after": [
+    "close",
+    "car2"
+   ],
+   "minutes": 40,
+   "wait_minutes": 60,
+   "start": 1705,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": true
+  },
+  {
+   "id": "car2in",
+   "name": "Fit the output module from the front",
+   "text": "Grease, pass the tube through both suns, mesh with sun 2 and ring 2, warm only the front rim of the housing to about 90 C with hot air, slide the module in without force, because a push would go through the rollers, seat the bearing against its shoulder, let it cool. Screw in the lock ring with a pin spanner.",
+   "parts": [
+    "lock"
+   ],
+   "after": [
+    "close",
+    "blue"
+   ],
+   "minutes": 20,
+   "wait_minutes": 0,
+   "start": 1805,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": true
+  },
+  {
+   "id": "test",
+   "name": "Run in and calibrate",
+   "text": "Turn slowly both ways and map the encoder errors. With the motor off rock the knee both ways and take the middle as zero: the magnets alone can hold half a newton metre on ring 2. Then hang a known weight on a known arm, both ways: only this calibration counts, the first was made without screws. Measure play at the output and torque per amp. Before it goes into a leg: the end stop of the leg must give, at least a third of a millimetre at 50 mm from the axis when pushed with 290 N·m. A bare metal stop hit at running speed makes 577 N·m in the gears (computed, frontier/edge/RESULT-4.md).",
+   "parts": [],
+   "after": [
+    "car2in"
+   ],
+   "minutes": 90,
+   "wait_minutes": 0,
+   "start": 1825,
+   "src": {
+    "tag": "assumed",
+    "from": "engineer’s guess for a first prototype; nothing was timed"
+   },
+   "critical": true
+  }
+ ]
+}

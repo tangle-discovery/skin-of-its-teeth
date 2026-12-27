@@ -1,0 +1,108 @@
+{
+ "actuators": 14,
+ "exponent": 1.04,
+ "standard_error": 0.61,
+ "correlation_with_width": 0.44,
+ "correlation_with_torque_per_volume": 0.7,
+ "our_exponent": 1.18,
+ "rows": [
+  {
+   "name": "HEJ 90-48-140 (maxon)",
+   "width_mm": 108.0,
+   "peak_Nm": 140.0,
+   "Nm_per_kg": 70.5,
+   "share_of_our_torque_per_volume": 0.41
+  },
+  {
+   "name": "Rotary actuator, medium (NSK)",
+   "width_mm": 80.0,
+   "peak_Nm": 110.0,
+   "Nm_per_kg": 110.0,
+   "share_of_our_torque_per_volume": 0.79
+  },
+  {
+   "name": "Berkeley Humanoid 8518 (UC Berkeley)",
+   "width_mm": 104.0,
+   "peak_Nm": 62.6,
+   "Nm_per_kg": 73.1,
+   "share_of_our_torque_per_volume": 0.2
+  },
+  {
+   "name": "Berkeley Humanoid 10413 (UC Berkeley)",
+   "width_mm": 123.0,
+   "peak_Nm": 81.1,
+   "Nm_per_kg": 80.2,
+   "share_of_our_torque_per_volume": 0.16
+  },
+  {
+   "name": "Mini Cheetah actuator (MIT)",
+   "width_mm": 96.0,
+   "peak_Nm": 17.0,
+   "Nm_per_kg": 35.4,
+   "share_of_our_torque_per_volume": 0.07
+  },
+  {
+   "name": "3D-printed 15:1 (U. Michigan (Urs 2022))",
+   "width_mm": 90.0,
+   "peak_Nm": 38.2,
+   "Nm_per_kg": 71.3,
+   "share_of_our_torque_per_volume": 0.19
+  },
+  {
+   "name": "D151 knee (3-DOF hopping robot (2505.12231))",
+   "width_mm": 170.0,
+   "peak_Nm": 320.0,
+   "Nm_per_kg": 141.0,
+   "share_of_our_torque_per_volume": 0.24
+  },
+  {
+   "name": "D110A (3-DOF hopping robot (2505.12231))",
+   "width_mm": 131.0,
+   "peak_Nm": 176.0,
+   "Nm_per_kg": 160.0,
+   "share_of_our_torque_per_volume": 0.29
+  },
+  {
+   "name": "RobStride 04 (RobStride)",
+   "width_mm": 120.0,
+   "peak_Nm": 120.0,
+   "Nm_per_kg": 84.5,
+   "share_of_our_torque_per_volume": 0.25
+  },
+  {
+   "name": "RobStride 03 (RobStride)",
+   "width_mm": 106.0,
+   "peak_Nm": 60.0,
+   "Nm_per_kg": 68.2,
+   "share_of_our_torque_per_volume": 0.18
+  },
+  {
+   "name": "AK10-9 V2.0 KV60 (CubeMars)",
+   "width_mm": 98.0,
+   "peak_Nm": 48.0,
+   "Nm_per_kg": 50.0,
+   "share_of_our_torque_per_volume": 0.19
+  },
+  {
+   "name": "AK80-64 (CubeMars)",
+   "width_mm": 98.0,
+   "peak_Nm": 120.0,
+   "Nm_per_kg": 141.2,
+   "share_of_our_torque_per_volume": 0.47
+  },
+  {
+   "name": "RMD-X8-P20-120-E (MyActuator)",
+   "width_mm": 96.0,
+   "peak_Nm": 120.0,
+   "Nm_per_kg": 85.7,
+   "share_of_our_torque_per_volume": 0.5
+  },
+  {
+   "name": "GO-M8010-6 (Unitree)",
+   "width_mm": 96.5,
+   "peak_Nm": 23.7,
+   "Nm_per_kg": 44.7,
+   "share_of_our_torque_per_volume": 0.1
+  }
+ ]
+}

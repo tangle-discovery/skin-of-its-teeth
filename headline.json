@@ -1,0 +1,17 @@
+{
+ "solver_peak_Nm": 170.9353,
+ "claimed_peak_Nm": 148.7137,
+ "worst_case_peak_Nm": 141.8763,
+ "magnet_lowest_B_100C_T": 0.2681,
+ "knee_100C_T": -0.1292,
+ "short_circuit_NI_over_peak_NI": 1.0843,
+ "magnet_lowest_B_short_circuit_100C_T": 0.0999,
+ "hold_145Nm_from_walking_s": 14.4,
+ "squat_winding_C": 76.6,
+ "blind_Km_error_ILM70x18_pct": 0.4014,
+ "blind_Km_error_ILM85x26_pct": -6.1698,
+ "blind_Km_error_DT85L_pct": 4.1654,
+ "cad_mass_g": 997.4654,
+ "length_mm": 56.22,
+ "diameter_mm": 80.0
+}

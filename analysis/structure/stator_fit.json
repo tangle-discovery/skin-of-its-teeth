@@ -1,0 +1,179 @@
+{
+ "loss_um_per_100K": 102.4,
+ "motor_torque_Nm": 8.71009191123594,
+ "pressure_needed_MPa": 0.6033172559121778,
+ "interference_needed_um": 27.245115539768346,
+ "fits": {
+  "as it was drawn: no number; a 30 um press assumed here": {
+   "walk": {
+    "housing_C": 35.9,
+    "stator_C": 36.6,
+    "interference_um": 14.3,
+    "pressure_MPa": 0.316,
+    "housing_hoop_MPa": 10.0,
+    "yoke_hoop_MPa": -9.7,
+    "torque_by_friction_Nm": 4.6
+   },
+   "squat": {
+    "housing_C": 69.0,
+    "stator_C": 72.8,
+    "interference_um": -17.3,
+    "pressure_MPa": 0.0,
+    "housing_hoop_MPa": 0.0,
+    "yoke_hoop_MPa": -0.0,
+    "torque_by_friction_Nm": 0.0
+   },
+   "run": {
+    "housing_C": 89.3,
+    "stator_C": 94.4,
+    "interference_um": -37.1,
+    "pressure_MPa": 0.0,
+    "housing_hoop_MPa": 0.0,
+    "yoke_hoop_MPa": -0.0,
+    "torque_by_friction_Nm": 0.0
+   },
+   "winding held at its 155 C limit": {
+    "housing_C": 138.97569444444446,
+    "stator_C": 148.90625,
+    "interference_um": -84.3,
+    "pressure_MPa": 0.0,
+    "housing_hoop_MPa": 0.0,
+    "yoke_hoop_MPa": -0.0,
+    "torque_by_friction_Nm": 0.0
+   },
+   "cold store": {
+    "housing_C": -20.0,
+    "stator_C": -20.0,
+    "interference_um": 71.0,
+    "pressure_MPa": 1.572,
+    "housing_hoop_MPa": 50.0,
+    "yoke_hoop_MPa": -48.4,
+    "torque_by_friction_Nm": 22.7
+   },
+   "at rest": {
+    "housing_C": 20.0,
+    "stator_C": 20.0,
+    "interference_um": 30.0,
+    "pressure_MPa": 0.664,
+    "housing_hoop_MPa": 21.2,
+    "yoke_hoop_MPa": -20.5,
+    "torque_by_friction_Nm": 9.6
+   }
+  },
+  "proposed, loosest": {
+   "walk": {
+    "housing_C": 35.9,
+    "stator_C": 36.6,
+    "interference_um": 109.3,
+    "pressure_MPa": 2.419,
+    "housing_hoop_MPa": 77.0,
+    "yoke_hoop_MPa": -74.5,
+    "torque_by_friction_Nm": 34.9
+   },
+   "squat": {
+    "housing_C": 69.0,
+    "stator_C": 72.8,
+    "interference_um": 77.7,
+    "pressure_MPa": 1.721,
+    "housing_hoop_MPa": 54.8,
+    "yoke_hoop_MPa": -53.0,
+    "torque_by_friction_Nm": 24.8
+   },
+   "run": {
+    "housing_C": 89.3,
+    "stator_C": 94.4,
+    "interference_um": 57.9,
+    "pressure_MPa": 1.283,
+    "housing_hoop_MPa": 40.8,
+    "yoke_hoop_MPa": -39.5,
+    "torque_by_friction_Nm": 18.5
+   },
+   "winding held at its 155 C limit": {
+    "housing_C": 138.97569444444446,
+    "stator_C": 148.90625,
+    "interference_um": 10.7,
+    "pressure_MPa": 0.238,
+    "housing_hoop_MPa": 7.6,
+    "yoke_hoop_MPa": -7.3,
+    "torque_by_friction_Nm": 3.4
+   },
+   "cold store": {
+    "housing_C": -20.0,
+    "stator_C": -20.0,
+    "interference_um": 166.0,
+    "pressure_MPa": 3.675,
+    "housing_hoop_MPa": 117.0,
+    "yoke_hoop_MPa": -113.2,
+    "torque_by_friction_Nm": 53.1
+   },
+   "at rest": {
+    "housing_C": 20.0,
+    "stator_C": 20.0,
+    "interference_um": 125.0,
+    "pressure_MPa": 2.768,
+    "housing_hoop_MPa": 88.2,
+    "yoke_hoop_MPa": -85.2,
+    "torque_by_friction_Nm": 40.0
+   }
+  },
+  "proposed, tightest": {
+   "walk": {
+    "housing_C": 35.9,
+    "stator_C": 36.6,
+    "interference_um": 139.3,
+    "pressure_MPa": 3.084,
+    "housing_hoop_MPa": 98.2,
+    "yoke_hoop_MPa": -95.0,
+    "torque_by_friction_Nm": 44.5
+   },
+   "squat": {
+    "housing_C": 69.0,
+    "stator_C": 72.8,
+    "interference_um": 107.7,
+    "pressure_MPa": 2.385,
+    "housing_hoop_MPa": 76.0,
+    "yoke_hoop_MPa": -73.5,
+    "torque_by_friction_Nm": 34.4
+   },
+   "run": {
+    "housing_C": 89.3,
+    "stator_C": 94.4,
+    "interference_um": 87.9,
+    "pressure_MPa": 1.947,
+    "housing_hoop_MPa": 62.0,
+    "yoke_hoop_MPa": -60.0,
+    "torque_by_friction_Nm": 28.1
+   },
+   "winding held at its 155 C limit": {
+    "housing_C": 138.97569444444446,
+    "stator_C": 148.90625,
+    "interference_um": 40.7,
+    "pressure_MPa": 0.902,
+    "housing_hoop_MPa": 28.7,
+    "yoke_hoop_MPa": -27.8,
+    "torque_by_friction_Nm": 13.0
+   },
+   "cold store": {
+    "housing_C": -20.0,
+    "stator_C": -20.0,
+    "interference_um": 196.0,
+    "pressure_MPa": 4.34,
+    "housing_hoop_MPa": 138.2,
+    "yoke_hoop_MPa": -133.6,
+    "torque_by_friction_Nm": 62.6
+   },
+   "at rest": {
+    "housing_C": 20.0,
+    "stator_C": 20.0,
+    "interference_um": 155.0,
+    "pressure_MPa": 3.432,
+    "housing_hoop_MPa": 109.3,
+    "yoke_hoop_MPa": -105.7,
+    "torque_by_friction_Nm": 49.6
+   }
+  }
+ },
+ "warm_up_K_to_drop_in": 103.0,
+ "housing_OD_growth_um_at_rest": 117.0,
+ "src": "hand formula, computed; expansion and friction assumed"
+}

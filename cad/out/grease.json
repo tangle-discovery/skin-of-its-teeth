@@ -1,0 +1,34 @@
+{
+ "free_mm3": {
+  "gears1": 9128.0,
+  "rest1": 4613.0,
+  "gears2": 14678.0,
+  "rest2": 11973.0,
+  "bearings": 2880.0
+ },
+ "fill_low_used_high": {
+  "gears": [
+   0.2,
+   0.3,
+   0.5
+  ],
+  "bearings": [
+   0.25,
+   0.33,
+   0.5
+  ]
+ },
+ "density_g_cm3": 0.98,
+ "grams": {
+  "low": 5.371517690746685,
+  "used": 7.930259180533857,
+  "high": 13.075968239127349
+ },
+ "stage1_g": 2.68355434091103,
+ "stage2_g": 4.31524423199091,
+ "bearings_g": 0.9314606076319168,
+ "share_of_whole_chamber": 0.18700281875336067,
+ "parts_without_closed_mesh": [],
+ "src": "free space computed from the solids; fill assumed: bearings about a third of free space (usual makers\u2019 advice), gear tooth zone 30 % (range 20 to 50 %)",
+ "design": "v3.1"
+}

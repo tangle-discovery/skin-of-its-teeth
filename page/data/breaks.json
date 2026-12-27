@@ -1,0 +1,84 @@
+{
+ "design": "v3.2",
+ "src": {
+  "tag": "computed",
+  "from": "analysis/breaks.py"
+ },
+ "hold": {
+  "limit_C": 155,
+  "part": "coil",
+  "torque_factor": 0.83,
+  "motor_max_Nm": 140,
+  "what": "the winding reaches its limit",
+  "sentence": "We stop at 155 °C. The enamel is of the 180 °C class, but every ten degrees more cost it about half its life.",
+  "src": "analysis/thermal/duty.py, five-node heat network; thigh mount 1.5 K/W assumed",
+  "check": [
+   {
+    "torque_Nm": 140,
+    "start": "walk",
+    "seconds": 13.7
+   },
+   {
+    "torque_Nm": 140,
+    "start": "squat",
+    "seconds": 6.8
+   },
+   {
+    "torque_Nm": 140,
+    "start": "run",
+    "seconds": 4.0
+   },
+   {
+    "torque_Nm": 100,
+    "start": "walk",
+    "seconds": 58.3
+   },
+   {
+    "torque_Nm": 60,
+    "start": "walk",
+    "seconds": 518.0
+   }
+  ]
+ },
+ "hit": [
+  {
+   "torque_Nm": 329,
+   "pessimistic_Nm": 286,
+   "part": "stage2.sun",
+   "what": "teeth dent",
+   "sentence": "The skin of the second sun gear dents under its planets. It will run on, and you will hear it.",
+   "src": "analysis/gear/first_to_give.py"
+  },
+  {
+   "torque_Nm": 392,
+   "pessimistic_Nm": 392,
+   "part": "stage2.needles",
+   "what": "rollers dent their track",
+   "sentence": "The rollers inside the second planets press dents into their pins. Nothing breaks. It grows rough.",
+   "src": "analysis/gear/first_to_give.py, needle rating from a catalogue excerpt"
+  },
+  {
+   "torque_Nm": 419,
+   "pessimistic_Nm": 376,
+   "part": "stage2.planet",
+   "what": "a tooth breaks",
+   "sentence": "A planet tooth cracks at its foot. This is the first thing that truly breaks.",
+   "src": "analysis/gear/first_to_give.py"
+  },
+  {
+   "torque_Nm": 454,
+   "pessimistic_Nm": 351,
+   "part": "stage1.sun",
+   "what": "teeth dent",
+   "sentence": "Now the first sun gear dents too.",
+   "src": "analysis/gear/first_to_give.py"
+  }
+ ],
+ "last": {
+  "part": "magN",
+  "torque_Nm": null,
+  "what": "magnets",
+  "sentence": "The magnets go last. At 3 times the peak current, hot, 99.5% of them are unharmed; the copper would have burned long before.",
+  "src": "analysis/em/overcurrent.json"
+ }
+}
