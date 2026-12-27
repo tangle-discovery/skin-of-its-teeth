@@ -61,7 +61,7 @@ if(D.field&&D.design){const g=D.design.motor.g,f=D.field,r=f.xy.map(q=>Math.hypo
   D.fieldMatches=f.Q==g.Q&&f.p==g.p&&!!f.outrunner==!!g.outrunner&&near(g.Rsi)&&near(g.Rso); if(!D.fieldMatches)console.warn('! field.json was solved for a different design.json; the page will say so')}
 const es=['esbuild',[]],args=[path.join(here,'src/sheet.js'),'--bundle','--minify','--format=iife','--target=es2020','--legal-comments=none',`--alias:three=${path.join(here,'vendor/three/three.module.js')}`,`--alias:three-addons=${path.join(here,'vendor/three/addons')}`,mod('page-atlas','atlas.js'),mod('page-sizing','sizing.js'),mod('page-solve','solve/index.js'),'--log-level=warning'];
 let js; try{js=execFileSync(es[0],args,{maxBuffer:1<<28}).toString()}catch(e){if(e.code!='ENOENT')throw e;js=execFileSync('npx',['-y','esbuild@0.24.0',...args],{maxBuffer:1<<28}).toString()}
-const pack=b=>zlib.deflateRawSync(b,{level:draft?1:9}).toString('base64');
+const pack=b=>zlib.gzipSync(b,{level:draft?1:9}).toString('base64');
 const font=f=>'data:font/woff2;base64,'+fs.readFileSync(path.join(here,'fonts',f)).toString('base64');
 const css=fs.readFileSync(path.join(here,'src/sheet.css'),'utf8').replace(/FONT\(([^)]+)\)/g,(_,f)=>`url(${font(f)})`);
 let glb=''; const gf=arg('--cad')||path.join(root,'cad/out/page.glb'); if(!process.argv.includes('--no-cad')&&fs.existsSync(gf)) glb=pack(fs.readFileSync(gf));
